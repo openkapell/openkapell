@@ -9,7 +9,7 @@
 ### Why I Made This
 Listening to classical orchestra music as a beginner, I could hear many instruments playing at once, yet I often had no idea which instrument I was hearing—or even what it was called. I made **OpenKapell** so I could watch which seats are playing on stage, click an instrument to recognize its sound, and follow a piece through short passage notes without reading a score.
 
-Inspired by stories of Haydn working alongside the court orchestra at Esterháza, I built this as a non-developer with the help of AI agents to check public scores and refine the sound and the stage piece by piece. The web app runs in the browser with zero external JavaScript libraries and makes no AI calls at runtime.
+Inspired by stories of Haydn working alongside the court orchestra at Esterháza, I built this with the help of AI agents to check public scores and refine the sound and the stage piece by piece. The web app runs in the browser with zero external JavaScript libraries and makes no AI calls at runtime.
 
 ### How to Use It
 - **For listeners**: Open the web trial ([openkapell.app](https://openkapell.app/)), press play, and watch which seats light up. To switch between the same passage before and after conducting, open [openkapell.app/#before-after](https://openkapell.app/#before-after). Press an instrument to highlight its notes and read what to listen for—on ensemble pieces with separated tracks, you can also bring that instrument's audio forward. Follow the **Guide** as the music plays, leave personal marks or memos (stored only in your browser), or open `.orchestra` packages that bundle audio and score (rendering bare `.mid` files requires the local installed edition with `fluidsynth`).
