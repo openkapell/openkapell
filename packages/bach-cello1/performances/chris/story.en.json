@@ -1,0 +1,41 @@
+{
+ "format": "orchestra-story/0",
+ "lang": "en",
+ "entries": [
+  {
+   "atSec": 0,
+   "title": "The first low note · A low G that stays after the bow has left",
+   "body": "This is a recording by a real cellist, Chris, who gave it away without copyright for anyone to use freely. I did not touch the playing. I only made the ringing of the low string, which lingers after the bow has moved to the higher ones, a little easier to hear. Listen to how the first note stays in the room until the next low note arrives."
+  },
+  {
+   "atSec": 14,
+   "title": "The floor moves · A change after four bars",
+   "body": "The low G that has held its place for four bars moves for the first time in bar 5. The melody still ripples, but the ground under it shifts one step at a time and the colors change. Follow only the lowest notes and you will hear a second, hidden song."
+  },
+  {
+   "atSec": 66.4,
+   "title": "Down to the deepest place · The cello’s lowest string",
+   "body": "At the end of a long descent it touches C-sharp, and four beats later it reaches C, the lowest note a cello can play. This is the sound of a whole string ringing with no finger on it. It is where you can best hear why this version brings out the low notes."
+  },
+  {
+   "atSec": 76,
+   "title": "A single pause · A high D that holds its breath",
+   "body": "The notes that have been running without rest stop for the first time. Chris stays on this note for nearly three seconds, then starts walking again almost in a whisper. It is the threshold between the first half and the second."
+  },
+  {
+   "atSec": 111.6,
+   "title": "One string stays, one string walks · A conversation with oneself",
+   "body": "While the open A string keeps sounding the same note, the string beside it moves up and down. The bow crosses between the two so quickly that one player sounds like two people talking."
+  },
+  {
+   "atSec": 129.2,
+   "title": "Climbing by half steps · Toward the high G",
+   "body": "Now the D stays in place while the note above climbs a narrow staircase of half steps. The strength built up over nearly two bars opens wide on the high G at 2:16. From here until just before the last chord, the cello rings at its fullest."
+  },
+  {
+   "atSec": 147.8,
+   "title": "The last chord · A G that fades and fills again",
+   "body": "It returns to the low G where it began and spreads the chord from bottom to top. It does not simply fade. It grows quiet once, then swells again at the end. That is Chris’s own farewell, not written in the score."
+  }
+ ]
+}

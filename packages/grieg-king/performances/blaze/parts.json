@@ -1,0 +1,111 @@
+{
+ "format": "orchestra-parts/0",
+ "score": "grieg-king@1",
+ "parts": [
+  {
+   "id": "Vln. I",
+   "app": "violin1",
+   "group": "vn1"
+  },
+  {
+   "id": "Vln. II",
+   "app": "violin2",
+   "group": "vn2"
+  },
+  {
+   "id": "Vla.",
+   "app": "viola",
+   "group": "va"
+  },
+  {
+   "id": "Vc.",
+   "app": "cello",
+   "group": "vc"
+  },
+  {
+   "id": "Cb.",
+   "app": "contrabass",
+   "group": "cb"
+  },
+  {
+   "id": "Picc.",
+   "app": "piccolo",
+   "group": "fl"
+  },
+  {
+   "id": "Fl. 1",
+   "app": "flute",
+   "group": "fl"
+  },
+  {
+   "id": "Fl. 2",
+   "app": "flute",
+   "group": "fl"
+  },
+  {
+   "id": "Ob.",
+   "app": "oboe",
+   "group": "ob"
+  },
+  {
+   "id": "Cl.",
+   "app": "clarinet",
+   "group": "cl"
+  },
+  {
+   "id": "Bsn. 1",
+   "app": "bassoon",
+   "group": "bn"
+  },
+  {
+   "id": "Bsn. 2",
+   "app": "bassoon",
+   "group": "bn"
+  },
+  {
+   "id": "Hn. 1-2",
+   "app": "horn",
+   "group": "hn"
+  },
+  {
+   "id": "Hn. 3-4",
+   "app": "horn",
+   "group": "hn"
+  },
+  {
+   "id": "Tpt.",
+   "app": "trumpet",
+   "group": "br"
+  },
+  {
+   "id": "Tbn. 1-2",
+   "app": "trombone",
+   "group": "br"
+  },
+  {
+   "id": "Tbn. 3",
+   "app": "trombone",
+   "group": "br"
+  },
+  {
+   "id": "Tba.",
+   "app": "tuba",
+   "group": "br"
+  },
+  {
+   "id": "Timp.",
+   "app": "timpani",
+   "group": "pc"
+  },
+  {
+   "id": "Cym.",
+   "app": "cymbals",
+   "group": "pc"
+  },
+  {
+   "id": "B.D.",
+   "app": "bass_drum",
+   "group": "pc"
+  }
+ ]
+}

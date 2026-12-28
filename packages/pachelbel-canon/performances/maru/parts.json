@@ -1,0 +1,30 @@
+{
+ "format": "orchestra-parts/0",
+ "score": "pachelbel-canon@1",
+ "parts": [
+  {
+   "id": "Violoncello",
+   "app": "cello"
+  },
+  {
+   "id": "Contrabass",
+   "app": "contrabass"
+  },
+  {
+   "id": "Harpsichord",
+   "app": "harpsichord"
+  },
+  {
+   "id": "Violin 1",
+   "app": "violin1"
+  },
+  {
+   "id": "Violin 2",
+   "app": "violin2"
+  },
+  {
+   "id": "3rd part of the canon",
+   "app": "strings_ens"
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "format": "orchestra-about/0",
+ "lang": "en",
+ "year": 1875,
+ "lead": "Two minutes and twenty-four seconds in which a braggart dreams his way into the troll king’s hall and is chased out again.",
+ "what": "This is music for Act 2 of Henrik Ibsen’s play “Peer Gynt”. The hall swarms with trolls and goblins, and Peer walks right into the middle of them. There is only one melody from beginning to end. What changes is the instruments, the speed and the loudness, and that alone turns it into a breathless chase.",
+ "behind": "Grieg could not stand this piece once he had written it. He told a friend in a letter that it smelled so strongly of cow dung and was so utterly Norwegian that he could not bear to hear it. Even so, he hoped people would notice the irony. Today it is one of the best known of all his works.",
+ "listen": {
+  "performance": "blaze",
+  "at": [
+   {
+    "at": "5.4.94",
+    "say": "Still on tiptoe. Everyone holds back until 1:30."
+   },
+   {
+    "at": "42.1.1",
+    "say": "Just where it seems about to grow, it takes a step back."
+   },
+   {
+    "at": "49.4.88",
+    "say": "The oom is the tuba and bass drum, the pah is the trombones and cymbals."
+   }
+  ]
+ },
+ "path": [
+  {
+   "year": 1874,
+   "text": "Ibsen writes to ask for the music"
+  },
+  {
+   "year": 1875,
+   "text": "Completes 26 pieces for the play, aged thirty-two"
+  },
+  {
+   "year": 1876,
+   "text": "First performance on February 24 in Christiania (now Oslo)"
+  },
+  {
+   "year": 1888,
+   "text": "Becomes the last piece of “Peer Gynt” Suite No. 1 (Op. 46)"
+  }
+ ],
+ "near": [
+  {
+   "id": "tchaik-december",
+   "year": 1876
+  }
+ ],
+ "play": [
+  "walk",
+  "king",
+  "here"
+ ],
+ "links": [
+  {
+   "kind": "score",
+   "name": "IMSLP: Peer Gynt Suite No. 1",
+   "note": "All three versions were made from the full score engraved by Brandon Amaro (808246)",
+   "url": "https://imslp.org/wiki/Peer_Gynt_Suite_No.1%2C_Op.46_(Grieg%2C_Edvard)"
+  },
+  {
+   "kind": "text",
+   "name": "Wikipedia: In the Hall of the Mountain King",
+   "note": "The scene in the play, the key, the letter",
+   "url": "https://en.wikipedia.org/wiki/In_the_Hall_of_the_Mountain_King"
+  },
+  {
+   "kind": "text",
+   "name": "Wikipedia: Peer Gynt (Grieg)",
+   "note": "The first performance and the suites",
+   "url": "https://en.wikipedia.org/wiki/Peer_Gynt_(Grieg)"
+  },
+  {
+   "kind": "text",
+   "name": "BBC Music Magazine: a guide to Peer Gynt",
+   "note": "26 pieces completed in July 1875",
+   "url": "https://www.classical-music.com/features/works/peer-gynt"
+  },
+  {
+   "kind": "text",
+   "name": "Bergen International Festival: Grieg’s Gynt",
+   "note": "Ibsen’s letter of 1874",
+   "url": "https://www.fib.no/en/articles/griegs-gynt"
+  },
+  {
+   "kind": "text",
+   "name": "Hollywood Bowl program note",
+   "note": "Grieg’s letter to a friend",
+   "url": "https://www.hollywoodbowl.com/works/peer-gynt-suite-no-1"
+  }
+ ]
+}

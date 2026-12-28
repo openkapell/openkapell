@@ -1,0 +1,86 @@
+{
+ "format": "orchestra-parts/0",
+ "score": "poet-peasant@1",
+ "parts": [
+  {
+   "id": "Flute",
+   "app": "flute"
+  },
+  {
+   "id": "Piccolo",
+   "app": "piccolo"
+  },
+  {
+   "id": "Oboe",
+   "app": "oboe"
+  },
+  {
+   "id": "Clarinet",
+   "app": "clarinet"
+  },
+  {
+   "id": "Bassoon",
+   "app": "bassoon"
+  },
+  {
+   "id": "Horn 1, 2",
+   "app": "horn"
+  },
+  {
+   "id": "Horn 3, 4",
+   "app": "horn"
+  },
+  {
+   "id": "Trumpet",
+   "app": "trumpet"
+  },
+  {
+   "id": "Trombone",
+   "app": "trombone"
+  },
+  {
+   "id": "Tuba (ophicleide)",
+   "app": "tuba"
+  },
+  {
+   "id": "Timpani",
+   "app": "timpani"
+  },
+  {
+   "id": "Bass Drum",
+   "app": "bass_drum"
+  },
+  {
+   "id": "Cymbals",
+   "app": "cymbals"
+  },
+  {
+   "id": "Harp",
+   "app": "harp"
+  },
+  {
+   "id": "Solo Cello",
+   "app": "solo_cello"
+  },
+  {
+   "id": "Violin 1",
+   "app": "violin1"
+  },
+  {
+   "id": "Violin 2",
+   "app": "violin2"
+  },
+  {
+   "id": "Viola",
+   "app": "viola"
+  },
+  {
+   "id": "Violoncello",
+   "app": "cello"
+  },
+  {
+   "id": "Contrabass",
+   "app": "contrabass"
+  }
+ ]
+}

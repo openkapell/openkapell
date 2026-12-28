@@ -1,0 +1,84 @@
+{
+ "format": "orchestra-person/0",
+ "lang": "ko",
+ "id": "bach",
+ "name": {
+  "ko": "요한 제바스티안 바흐",
+  "short": "바흐",
+  "en": "Johann Sebastian Bach"
+ },
+ "years": [
+  1685,
+  1750
+ ],
+ "birthday": "03-31",
+ "from": "독일 아이제나흐",
+ "lead": "교회와 궁정에서 일하며 바로크 음악의 봉우리에 오른 작곡가입니다.",
+ "who": "음악가 집안에서 태어나 열 살이 되기 전에 부모를 여의고, 오르간 연주자인 맏형 집에서 자랐습니다. 스무 살에는 북스테후데의 음악을 들으려고 400킬로미터쯤 떨어진 뤼베크까지 걸어갔다고 합니다. 1717년에는 바이마르 궁정을 떠나려다 한 달쯤 갇히기도 했습니다. 마지막 스물일곱 해는 라이프치히 성 토마스 교회에서 학생들을 가르치며 곡을 썼습니다.",
+ "path": [
+  {
+   "year": 1703,
+   "text": "아른슈타트의 교회 오르간 연주자가 됨"
+  },
+  {
+   "year": 1708,
+   "text": "바이마르 궁정으로 옮김"
+  },
+  {
+   "year": 1717,
+   "text": "쾨텐 궁정의 악장이 됨"
+  },
+  {
+   "year": 1720,
+   "text": "이 무렵 무반주 첼로 모음곡을 쓴 것으로 봄",
+   "piece": "bach-cello1"
+  },
+  {
+   "year": 1723,
+   "text": "라이프치히 성 토마스 교회의 칸토르가 됨"
+  },
+  {
+   "year": 1747,
+   "text": "포츠담에서 프리드리히 대왕을 만나고 〈음악의 헌정〉을 바침"
+  },
+  {
+   "year": 1750,
+   "text": "라이프치히에서 세상을 떠남"
+  }
+ ],
+ "next": [
+  {
+   "name": "골드베르크 변주곡",
+   "note": "잔잔한 노래 하나가 서른 번 모습을 바꾸는 곡",
+   "orig": "Goldberg-Variationen, BWV 988"
+  },
+  {
+   "name": "두 대의 바이올린을 위한 협주곡",
+   "note": "느린 2악장에서 두 바이올린이 서로 기대어 노래하는 곡",
+   "orig": "Concerto for 2 Violins in D Minor, BWV 1043"
+  }
+ ],
+ "links": [
+  {
+   "name": "라이프치히 바흐 아카이브 연표",
+   "url": "https://www.bach-leipzig.de/en/node/3231"
+  },
+  {
+   "name": "위키백과",
+   "url": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach"
+  },
+  {
+   "name": "World History Encyclopedia",
+   "url": "https://www.worldhistory.org/timeline/Johann_Sebastian_Bach"
+  }
+ ],
+ "search": "Bach",
+ "face": {
+  "by": {
+   "ko": "엘리아스 고틀로프 하우스만",
+   "en": "Elias Gottlob Haussmann"
+  },
+  "year": 1748,
+  "source": "https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach.jpg"
+ }
+}

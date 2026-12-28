@@ -1,0 +1,71 @@
+{
+ "format": "orchestra-about/0",
+ "lang": "en",
+ "year": 1919,
+ "lead": "A round in which three violins play the same melody, each two bars behind the last.",
+ "what": "The cellos and basses repeat eight notes twenty-eight times, and above them three violins play exactly the same melody one after another. Each repeats what the one before has just said, yet the harmony is always new. It was once followed by a gigue, a fast dance. Today it is often heard at weddings, but nobody knows what it was written for.",
+ "behind": "The piece lay forgotten for more than two hundred years. The oldest surviving score, a copy someone made in the 19th century, is in the Berlin State Library. In 1919 the musicologist Gustav Beckmann published it. Then a slow, gentle recording made in 1968 by the Paillard Chamber Orchestra of France spread, and the whole world came to know it. That arrangement is also heard in the 1980 film “Ordinary People”.",
+ "listen": {
+  "performance": "maru",
+  "at": [
+   {
+    "atSec": 0,
+    "say": "Remember these eight notes. They never change until the end."
+   },
+   {
+    "atSec": 10.1,
+    "say": "The first violin sets off, and the second and third follow two bars apart."
+   },
+   {
+    "atSec": 79.9,
+    "say": "The part everyone knows. The three chase one another."
+   }
+  ]
+ },
+ "path": [
+  {
+   "year": 1706,
+   "text": "Pachelbel dies. He wrote it before this, but the exact year is unknown"
+  },
+  {
+   "year": 1919,
+   "text": "Gustav Beckmann publishes the score"
+  },
+  {
+   "year": 1968,
+   "text": "The Paillard Chamber Orchestra’s recording begins to spread"
+  },
+  {
+   "year": 1980,
+   "text": "Used in the film “Ordinary People”"
+  }
+ ],
+ "near": [],
+ "play": [],
+ "links": [
+  {
+   "kind": "score",
+   "name": "Mutopia 2047",
+   "note": "The score this performance was made from (CC BY 4.0)",
+   "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2047"
+  },
+  {
+   "kind": "text",
+   "name": "Wikipedia: Pachelbel’s Canon",
+   "note": "The unknown date, the copied score, the record of 1968",
+   "url": "https://en.wikipedia.org/wiki/Pachelbel%27s_Canon"
+  },
+  {
+   "kind": "text",
+   "name": "Chamber Music Society of Lincoln Center",
+   "note": "More than 150 years with no record of the piece",
+   "url": "https://www.chambermusicsociety.org/about-the-music/compositions/pachelbel-canon"
+  },
+  {
+   "kind": "text",
+   "name": "Interlude: How Did Pachelbel’s Canon Become So Popular?",
+   "note": "Beckmann and the first printed score",
+   "url": "https://interlude.hk/how-did-pachelbels-canon-become-so-popular/"
+  }
+ ]
+}

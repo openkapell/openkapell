@@ -1,0 +1,14 @@
+.venv/
+soundfonts/
+__pycache__/
+.DS_Store
+# 내 기록과 내가 넣은 음악
+data/
+imports/
+exports/
+backup/
+logs/
+work/
+audio/mine-*
+scores/
+public/fixes.json

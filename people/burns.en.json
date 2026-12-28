@@ -1,0 +1,50 @@
+{
+ "format": "orchestra-person/0",
+ "lang": "en",
+ "id": "burns",
+ "name": {
+  "ko": "로버트 번스",
+  "short": "Burns",
+  "en": "Robert Burns"
+ },
+ "years": [
+  1759,
+  1796
+ ],
+ "birthday": "01-25",
+ "from": "Alloway, Scotland",
+ "lead": "Not a composer but a poet. He wrote down an old song that might have vanished and left it to the world.",
+ "who": "He farmed, worked as an exciseman, and wrote poems and lyrics in Scots. In 1786 his book of poems came out in Kilmarnock, and two years later he sent “Auld Lang Syne” to a song collection. The Burns suppers held in his memory still end with this song.",
+ "path": [
+  {
+   "year": 1759,
+   "text": "Born in Alloway, Scotland"
+  },
+  {
+   "year": 1786,
+   "text": "His “Poems, Chiefly in the Scottish Dialect” comes out in Kilmarnock"
+  },
+  {
+   "year": 1788,
+   "text": "Sends “Auld Lang Syne” to a song collection",
+   "piece": "auld-lang-syne"
+  },
+  {
+   "year": 1796,
+   "text": "Dies in Dumfries"
+  }
+ ],
+ "next": [],
+ "links": [
+  {
+   "name": "Wikipedia: Robert Burns",
+   "url": "https://en.wikipedia.org/wiki/Robert_Burns"
+  },
+  {
+   "name": "Scottish Poetry Library",
+   "url": "https://www.scottishpoetrylibrary.org.uk/poet/robert-burns/"
+  }
+ ],
+ "search": "Robert Burns",
+ "noFace": "No portrait has been added yet"
+}

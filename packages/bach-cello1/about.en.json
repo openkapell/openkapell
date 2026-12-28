@@ -1,0 +1,67 @@
+{
+ "format": "orchestra-about/0",
+ "lang": "en",
+ "year": 1720,
+ "lead": "A prelude in which a single cello ripples on without a break, giving us melody and harmony at once.",
+ "what": "It opens the first of six suites for cello alone, with no accompaniment. It is little more than a stream of notes of nearly equal length, yet as the bow moves between low and high strings we hear a floor, a melody and harmony together. Bach’s own manuscript has not survived. The music comes down to us in copies made by others, among them his wife Anna Magdalena.",
+ "behind": "For a long time these suites were treated as exercises and rarely heard on stage. At thirteen, Pablo Casals was searching the music shops of Barcelona with his father when he found an old copy. He practiced it every day for more than ten years before he played it in public. Around the age of sixty he recorded all six, and today every cellist plays them.",
+ "listen": {
+  "performance": "chris",
+  "at": [
+   {
+    "atSec": 0,
+    "say": "One cello is playing, yet the low note stays behind like a floor."
+   },
+   {
+    "atSec": 76,
+    "say": "The running notes stop, just once. This is what divides before from after."
+   },
+   {
+    "atSec": 129.2,
+    "say": "One string stays where it is while the other climbs by half steps."
+   }
+  ]
+ },
+ "path": [
+  {
+   "year": 1720,
+   "text": "Thought to have been written around this time in Köthen. The exact year is unknown (between 1717 and 1723)"
+  },
+  {
+   "year": 1936,
+   "text": "Casals begins recording the complete suites"
+  },
+  {
+   "year": 1939,
+   "text": "Casals finishes the complete recording"
+  }
+ ],
+ "near": [],
+ "play": [],
+ "links": [
+  {
+   "kind": "text",
+   "name": "Wikipedia: Cello Suites",
+   "note": "The Köthen years, the lost manuscript, Casals’s recording",
+   "url": "https://en.wikipedia.org/wiki/Cello_Suites_(Bach)"
+  },
+  {
+   "kind": "text",
+   "name": "Gramophone, 1932: Casals in his own words",
+   "note": "The day he found the score, and the long years of practice",
+   "url": "https://gramophone.co.uk/features/article/the-story-of-my-youth-gramophone-december-1932-by-pablo-casals"
+  },
+  {
+   "kind": "text",
+   "name": "Edinburgh International Festival: Bach’s Cello Suites",
+   "note": "Anna Magdalena’s copy, and Casals",
+   "url": "https://www.eif.co.uk/news-and-blogs/get-to-know-bachs-cello-suites-from-obscurity-to-eternity"
+  },
+  {
+   "kind": "text",
+   "name": "The Strad: Casals and the Bach Cello Suites",
+   "note": "Barcelona, 1890",
+   "url": "https://www.thestrad.com/for-subscribers/pablo-casals-and-the-bach-cello-suites-journey-to-a-masterpiece/16957.article"
+  }
+ ]
+}

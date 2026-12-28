@@ -1,0 +1,76 @@
+{
+ "format": "orchestra-person/0",
+ "lang": "en",
+ "id": "satie",
+ "name": {
+  "ko": "에리크 사티",
+  "short": "Satie",
+  "en": "Erik Satie"
+ },
+ "years": [
+  1866,
+  1925
+ ],
+ "birthday": "05-17",
+ "from": "Honfleur, France",
+ "lead": "A French eccentric who opened up new music by taking things away.",
+ "who": "As a young man he lived by playing the piano in the cabarets of Montmartre. After thirty he moved to a small room in Arcueil, outside Paris, and let no one in. His friends saw it only after he died. When he was almost forty he went back to music school to study counterpoint. In 1917 he created the ballet “Parade” with Cocteau and Picasso and caused a great uproar.",
+ "path": [
+  {
+   "year": 1888,
+   "text": "Writes the three “Gymnopédies”",
+   "piece": "satie-gym1"
+  },
+  {
+   "year": 1897,
+   "text": "Debussy presents two of the “Gymnopédies” arranged for orchestra"
+  },
+  {
+   "year": 1905,
+   "text": "Enters the Schola Cantorum to study again"
+  },
+  {
+   "year": 1917,
+   "text": "Stages the ballet “Parade” with Cocteau and Picasso"
+  },
+  {
+   "year": 1925,
+   "text": "Dies in Paris on July 1"
+  }
+ ],
+ "next": [
+  {
+   "name": "Gnossienne No. 1",
+   "note": "A strange melody that flows without bar lines",
+   "orig": "Gnossienne No. 1"
+  },
+  {
+   "name": "Je te veux",
+   "note": "A sweet waltz once sung in cabarets",
+   "orig": "Je te veux"
+  }
+ ],
+ "links": [
+  {
+   "name": "Illinois Public Media: Clef Notes",
+   "url": "https://will.illinois.edu/clefnotes/entry/erik-satie-100-years-after-his-death"
+  },
+  {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Erik_Satie"
+  },
+  {
+   "name": "Larousse music dictionary (French)",
+   "url": "https://www.larousse.fr/encyclopedie/musdico/Erik_Satie/170015"
+  }
+ ],
+ "search": "Satie",
+ "face": {
+  "by": {
+   "ko": "쉬잔 발라동",
+   "en": "Suzanne Valadon"
+  },
+  "year": 1893,
+  "source": "https://commons.wikimedia.org/wiki/File:Suzanne_Valadon_-_Portrait_d%27Erik_Satie.jpg"
+ }
+}

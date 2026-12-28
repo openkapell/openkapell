@@ -1,0 +1,33 @@
+{
+ "lang": "en",
+ "all": "The whole orchestra",
+ "groups": {
+  "vn1": "First violins",
+  "vn2": "Second violins",
+  "va": "Violas",
+  "vc": "Cellos",
+  "cb": "Double basses",
+  "fl": "Flutes · Piccolo",
+  "ob": "Oboes",
+  "cl": "Clarinets",
+  "bn": "Bassoons",
+  "hn": "Horns",
+  "br": "Trumpets · Trombones · Tuba",
+  "pc": "Timpani · Cymbals · Bass drum"
+ },
+ "intro": {"title": "The long breath of the horns · The door of a dark cave", "say": "Follow the light on the floor. The instrument with the melody is waiting for you."},
+ "steps": [
+  {"no": 1, "title": "Walking on tiptoe · Low strings plucked with the fingers", "say": "The cellos and basses put down their bows and pluck the strings. It is the sound of tiptoeing so the king does not wake."},
+  {"no": 2, "title": "The bassoons take over · Same melody, different breath", "say": "The bassoons pick up that same melody just as it was. Behind them, the cellos only mark the beat."},
+  {"no": 3, "title": "Back and forth · A new lead every four bars", "say": "Stand between the cellos and the bassoons. Every four bars the melody passes from front to back."},
+  {"no": 4, "title": "The violins pluck · The melody two octaves higher", "say": "The melody has climbed two octaves. The violins, too, are still plucking without their bows."},
+  {"no": 5, "title": "Oboes and clarinets · Woodwinds an octave apart", "say": "The woodwinds take the melody. The clarinets play the same tune an octave below."},
+  {"no": 6, "title": "Quicker steps · Strings and woodwinds trade", "say": "The violins and oboes take turns. Little by little, the steps get faster."},
+  {"no": 7, "title": "A growing shadow · Trembling violins, low brass coming in", "say": "The violins tremble, and the tuba and trombones come in. It is about to burst."},
+  {"no": 8, "title": "The king rises · Oom is the tuba, pah is the trombones", "say": "The first and third beats are the tuba and bass drum, the second and fourth the trombones and cymbals. Look up."},
+  {"no": 9, "title": "The trumpets seize it · The melody moves to the brass", "say": "The trumpets and horns seize the melody twice."},
+  {"no": 10, "title": "The horns charge · One last lap", "say": "The four horns take the melody and drive it to the end."},
+  {"no": 11, "title": "All strike at once · Chords from every instrument", "say": "You are next to the conductor. Every instrument strikes at once, and the fast melody pours out in between."},
+  {"no": 12, "title": "Only the timpani remain · A drum roll and one last blow", "say": "Everything stops and only the timpani roll. Then the door closes."}
+ ]
+}

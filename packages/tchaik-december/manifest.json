@@ -1,0 +1,139 @@
+{
+ "format": "orchestra-package/0",
+ "id": "tchaik-december",
+ "title": {
+  "ko": "사계 중 12월 · 크리스마스",
+  "en": "The Seasons, Op. 37a: December (Christmas)"
+ },
+ "short": {
+  "ko": "12월 크리스마스",
+  "en": "December (Christmas)"
+ },
+ "composer": {
+  "id": "tchaikovsky",
+  "ko": "표트르 차이콥스키",
+  "en": "Pyotr Ilyich Tchaikovsky"
+ },
+ "season": {
+  "path": [
+   "겨울"
+  ],
+  "why": "제목(12월) 예외 규칙에 따라 겨울로 둔다",
+  "by": "narae"
+ },
+ "themes": [
+  "waltz",
+  "christmas"
+ ],
+ "cover": {
+  "file": "cover.webp",
+  "name": "tchaikovsky-seasons-december-maru",
+  "bg": "#7d1e25",
+  "draw": {
+   "hi": "#fbe9d8",
+   "lo": "#e8a596",
+   "r": [
+    0.09,
+    0.46
+   ],
+   "w": 5.5,
+   "a": 0.98
+  },
+  "rights": "cover"
+ },
+ "score": {
+  "id": "tchaik-december@1",
+  "grid": null,
+  "rights": "score"
+ },
+ "about": [
+  "about.en.json",
+  "about.ko.json"
+ ],
+ "appMain": "maru",
+ "performances": [
+  {
+   "id": "maru",
+   "kind": "agent",
+   "title": {
+    "ko": "마루",
+    "en": "Maru"
+   },
+   "note": {
+    "ko": "귀에 익은 왈츠 · 도슨트",
+    "en": "The familiar waltz · With commentary"
+   },
+   "by": "maru",
+   "tagline": {
+    "ko": "야마하 C5",
+    "en": "Yamaha C5"
+   },
+   "legacyId": "tchaikovsky-seasons-december-maru.mid",
+   "credit": {
+    "ko": "피아노 소리: Salamander Grand Piano V3, Alexander Holm (CC BY 3.0) · 악보: Schirmer 1909 (저작권 만료)",
+    "en": "Piano sound: Salamander Grand Piano V3, Alexander Holm (CC BY 3.0) · Score: Schirmer 1909 (copyright expired)"
+   },
+   "audio": {
+    "main": {
+     "file": "audio/main.mp3",
+     "rights": "mix",
+     "rev": "4e3e109f"
+    },
+    "small": {
+     "file": "audio/small.m4a",
+     "rights": "mix",
+     "rev": "c2649c2e"
+    }
+   },
+   "seconds": 267.79,
+   "files": [
+    "parts.json",
+    "score.mid",
+    "story.en.json",
+    "story.ko.json"
+   ]
+  }
+ ],
+ "rights": {
+  "tables": {
+   "status": "open",
+   "license": "CC0-1.0",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-28",
+   "note": "우리가 만든 목차와 표"
+  },
+  "story": {
+   "status": "open",
+   "license": "CC-BY-4.0",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-28",
+   "note": "앱 해설과 곡 이야기"
+  },
+  "score": {
+   "status": "open",
+   "license": "Public Domain",
+   "credit": "Louis Oesterle 편집, Schirmer 1909",
+   "source": "https://imslp.org/wiki/The_Seasons,_Op.37a_(Tchaikovsky,_Pyotr)",
+   "checkedAt": "2026-12-28",
+   "note": "IMSLP #27034. 인쇄 악보를 보고 우리가 옮김. 악보의 음을 연주로 바꿈(빠르기, 세기, 호흡은 우리가 정함)"
+  },
+  "mix": {
+   "status": "open",
+   "license": "CC-BY-3.0",
+   "credit": "Alexander Holm",
+   "source": "https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html",
+   "checkedAt": "2026-12-27",
+   "note": "Salamander Grand Piano V3. 음마다 뽑아 연주로 엮음."
+  },
+  "cover": {
+   "status": "open",
+   "license": "CC-BY-4.0",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-28",
+   "note": "악보의 음표로 그린 표지"
+  }
+ }
+}

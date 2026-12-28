@@ -1,0 +1,67 @@
+{
+ "format": "orchestra-about/0",
+ "lang": "ko",
+ "year": 1720,
+ "lead": "첼로 한 대가 쉬지 않고 물결치며 가락과 화음을 함께 들려주는 전주곡입니다.",
+ "what": "반주 없이 첼로 혼자 켜는 모음곡 여섯 곡 가운데 첫 곡의 문을 엽니다. 거의 같은 길이의 음이 이어질 뿐인데, 낮은 줄과 높은 줄을 오가는 사이에 바닥과 가락과 화음이 함께 들립니다. 바흐의 자필 악보는 남아 있지 않고, 아내 안나 막달레나를 비롯한 사람들이 베껴 쓴 악보로 전해집니다.",
+ "behind": "오랫동안 이 모음곡은 연습곡처럼 여겨져 무대에 잘 오르지 않았습니다. 열세 살의 파블로 카살스는 아버지와 바르셀로나의 악보 가게를 뒤지다가 낡은 악보를 찾아냈습니다. 그는 십 년 넘게 날마다 연습한 뒤에야 사람들 앞에서 켰습니다. 예순 살 무렵에는 전곡을 녹음했고, 지금은 첼리스트라면 누구나 켜는 곡이 되었습니다.",
+ "listen": {
+  "performance": "chris",
+  "at": [
+   {
+    "atSec": 0,
+    "say": "한 대가 켜는데 낮은 음이 바닥처럼 남아 있습니다."
+   },
+   {
+    "atSec": 76,
+    "say": "달리던 음이 단 한 번 멈춥니다. 앞과 뒤를 가르는 자리입니다."
+   },
+   {
+    "atSec": 129.2,
+    "say": "한 줄은 제자리를 지키고, 다른 줄이 반음씩 계단을 오릅니다."
+   }
+  ]
+ },
+ "path": [
+  {
+   "year": 1720,
+   "text": "이 무렵 쾨텐에서 쓴 것으로 봄. 정확한 해는 모름 (1717년에서 1723년 사이)"
+  },
+  {
+   "year": 1936,
+   "text": "카살스가 전곡 녹음을 시작함"
+  },
+  {
+   "year": 1939,
+   "text": "카살스가 전곡 녹음을 마침"
+  }
+ ],
+ "near": [],
+ "play": [],
+ "links": [
+  {
+   "kind": "text",
+   "name": "위키백과 〈Cello Suites〉",
+   "note": "쾨텐 시절, 남지 않은 자필 악보, 카살스의 녹음",
+   "url": "https://en.wikipedia.org/wiki/Cello_Suites_(Bach)"
+  },
+  {
+   "kind": "text",
+   "name": "Gramophone 1932년 카살스의 글",
+   "note": "악보를 찾은 날과 긴 연습",
+   "url": "https://gramophone.co.uk/features/article/the-story-of-my-youth-gramophone-december-1932-by-pablo-casals"
+  },
+  {
+   "kind": "text",
+   "name": "에든버러 국제 페스티벌 〈바흐 첼로 모음곡〉",
+   "note": "안나 막달레나의 필사본과 카살스",
+   "url": "https://www.eif.co.uk/news-and-blogs/get-to-know-bachs-cello-suites-from-obscurity-to-eternity"
+  },
+  {
+   "kind": "text",
+   "name": "The Strad 〈카살스와 바흐〉",
+   "note": "1890년 바르셀로나",
+   "url": "https://www.thestrad.com/for-subscribers/pablo-casals-and-the-bach-cello-suites-journey-to-a-masterpiece/16957.article"
+  }
+ ]
+}

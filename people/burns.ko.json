@@ -1,0 +1,50 @@
+{
+ "format": "orchestra-person/0",
+ "lang": "ko",
+ "id": "burns",
+ "name": {
+  "ko": "로버트 번스",
+  "short": "번스",
+  "en": "Robert Burns"
+ },
+ "years": [
+  1759,
+  1796
+ ],
+ "birthday": "01-25",
+ "from": "스코틀랜드 앨러웨이",
+ "lead": "작곡가가 아니라 시인입니다. 사라질 뻔한 옛 노래를 받아 적어 세상에 남겼습니다.",
+ "who": "농사를 짓고 세금 관리로 일하면서 스코틀랜드 말로 시와 노랫말을 썼습니다. 1786년 킬마녹에서 시집을 냈고, 2년 뒤 〈올드 랭 사인〉을 노래집에 보냈습니다. 그를 기리는 번스 만찬은 지금도 이 노래로 끝납니다.",
+ "path": [
+  {
+   "year": 1759,
+   "text": "스코틀랜드 앨러웨이에서 태어남"
+  },
+  {
+   "year": 1786,
+   "text": "킬마녹에서 시집 《주로 스코틀랜드 말로 쓴 시》가 나옴"
+  },
+  {
+   "year": 1788,
+   "text": "〈올드 랭 사인〉을 노래집에 보냄",
+   "piece": "auld-lang-syne"
+  },
+  {
+   "year": 1796,
+   "text": "덤프리스에서 세상을 떠남"
+  }
+ ],
+ "next": [],
+ "links": [
+  {
+   "name": "위키백과 〈Robert Burns〉",
+   "url": "https://en.wikipedia.org/wiki/Robert_Burns"
+  },
+  {
+   "name": "스코틀랜드 시 도서관(영어)",
+   "url": "https://www.scottishpoetrylibrary.org.uk/poet/robert-burns/"
+  }
+ ],
+ "search": "Robert Burns",
+ "noFace": "초상을 아직 넣지 않았습니다"
+}

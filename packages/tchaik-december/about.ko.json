@@ -1,0 +1,78 @@
+{
+ "format": "orchestra-about/0",
+ "lang": "ko",
+ "year": 1876,
+ "lead": "달마다 한 곡씩 잡지에 실린 〈사계〉의 마지막, 성탄 무렵의 왈츠입니다.",
+ "what": "상트페테르부르크의 음악 잡지 〈누벨리스트〉를 펴내던 니콜라이 베르나르트가 부탁한 피아노곡입니다. 1876년 한 해 동안 다달이 한 곡씩 실렸고, 이 왈츠가 열두 번째입니다. 러시아어 제목은 〈스뱌트키〉입니다. 성탄절부터 주현절까지 이어지는 명절을 이르는 말로, 이때 사람들은 노래하고 점을 치며 놀았습니다.",
+ "behind": "달마다 붙은 제목은 차이콥스키가 지은 것이 아닙니다. 베르나르트가 정해 보냈고, 그는 그대로 따르겠다고 답했습니다. 첫 두 곡을 보낼 때는 이런 곡이면 되겠는지 솔직하게 말해 달라고 부탁했습니다. 악보에 딸린 시도 출판사 쪽에서 고른 것으로 보입니다. 12월에는 소녀들이 신발을 벗어 문밖으로 던지며 점을 치는 주콥스키의 시가 붙었습니다.",
+ "listen": {
+  "performance": "maru",
+  "at": [
+   {
+    "atSec": 0,
+    "say": "첫 박에 살짝 머물렀다 도는 왈츠입니다. 어깨에 힘을 빼고 들어 보세요."
+   },
+   {
+    "atSec": 88.7,
+    "say": "조가 바뀌고, 두 손이 귓속말하듯 짧게 주고받습니다."
+   },
+   {
+    "atSec": 146,
+    "say": "오른손 혼자 미끄러져 내려오면 반가운 첫 왈츠가 돌아옵니다."
+   }
+  ]
+ },
+ "path": [
+  {
+   "year": 1875,
+   "text": "베르나르트의 부탁을 받아들임. 서른다섯 살"
+  },
+  {
+   "year": 1876,
+   "text": "〈누벨리스트〉에 1월부터 12월까지 한 곡씩 실림"
+  },
+  {
+   "year": 1886,
+   "text": "출판업자 유르겐손이 판권을 사들여 다시 펴냄"
+  }
+ ],
+ "near": [
+  {
+   "id": "grieg-king",
+   "year": 1875
+  }
+ ],
+ "play": [],
+ "links": [
+  {
+   "kind": "score",
+   "name": "IMSLP 〈사계〉 작품 37a",
+   "note": "이 연주가 따른 것은 Schirmer 1909년 판",
+   "url": "https://imslp.org/wiki/The_Seasons,_Op.37a_(Tchaikovsky,_Pyotr)"
+  },
+  {
+   "kind": "text",
+   "name": "Tchaikovsky Research 〈The Seasons〉",
+   "note": "베르나르트와 주고받은 편지, 러시아어 제목",
+   "url": "https://en.tchaikovsky-research.net/pages/The_Seasons"
+  },
+  {
+   "kind": "text",
+   "name": "위키백과 〈The Seasons〉",
+   "note": "제목과 시를 고른 사람, 12월의 시",
+   "url": "https://en.wikipedia.org/wiki/The_Seasons_(Tchaikovsky)"
+  },
+  {
+   "kind": "text",
+   "name": "헨레 출판사 머리말",
+   "note": "1876년 연재와 시의 출처",
+   "url": "https://www.henle.de/media/05/5a/fb/1690886072/0616-1690886072-sync.pdf"
+  },
+  {
+   "kind": "text",
+   "name": "러시아 대통령 도서관",
+   "note": "스뱌트키 명절의 풍습",
+   "url": "https://prlib.ru/en/news/2019299"
+  }
+ ]
+}

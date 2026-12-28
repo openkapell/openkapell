@@ -1,0 +1,136 @@
+{
+ "format": "orchestra-package/0",
+ "id": "satie-gym1",
+ "title": {
+  "ko": "짐노페디 1번",
+  "en": "Gymnopédie No. 1"
+ },
+ "short": {
+  "ko": "짐노페디 1번",
+  "en": "Gymnopédie No. 1"
+ },
+ "composer": {
+  "id": "satie",
+  "ko": "에리크 사티",
+  "en": "Erik Satie"
+ },
+ "season": {
+  "path": [
+   "겨울"
+  ],
+  "why": "투명하고 서늘한 화음과 느린 여백이 끝까지 고요히 이어진다",
+  "by": "narae"
+ },
+ "cover": {
+  "file": "cover.webp",
+  "name": "satie-gymnopedie-1-maru",
+  "bg": "#e8e4da",
+  "draw": {
+   "hi": "#3f5d73",
+   "lo": "#a9b4b3",
+   "r": [
+    0.12,
+    0.45
+   ],
+   "w": 9,
+   "a": 0.95,
+   "cap": 6
+  },
+  "rights": "cover"
+ },
+ "score": {
+  "id": "satie-gym1@1",
+  "grid": null,
+  "rights": "score"
+ },
+ "about": [
+  "about.en.json",
+  "about.ko.json"
+ ],
+ "appMain": "maru",
+ "performances": [
+  {
+   "id": "maru",
+   "kind": "agent",
+   "title": {
+    "ko": "마루",
+    "en": "Maru"
+   },
+   "note": {
+    "ko": "느리고 담백하게",
+    "en": "Slow and plain"
+   },
+   "by": "maru",
+   "tagline": {
+    "ko": "야마하 C5",
+    "en": "Yamaha C5"
+   },
+   "legacyId": "satie-gymnopedie-1-maru.mid",
+   "credit": {
+    "ko": "피아노 소리: Salamander Grand Piano V3, Alexander Holm (CC BY 3.0) · 악보: Mutopia 37 (저작권 없음)",
+    "en": "Piano sound: Salamander Grand Piano V3, Alexander Holm (CC BY 3.0) · Score: Mutopia 37 (public domain)"
+   },
+   "audio": {
+    "main": {
+     "file": "audio/main.mp3",
+     "rights": "mix",
+     "rev": "90d55ed3"
+    },
+    "small": {
+     "file": "audio/small.m4a",
+     "rights": "mix",
+     "rev": "466a98c5"
+    }
+   },
+   "seconds": 209.11,
+   "files": [
+    "parts.json",
+    "score.mid",
+    "story.en.json",
+    "story.ko.json"
+   ]
+  }
+ ],
+ "rights": {
+  "tables": {
+   "status": "open",
+   "license": "CC0-1.0",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-28",
+   "note": "우리가 만든 목차와 표"
+  },
+  "story": {
+   "status": "open",
+   "license": "CC-BY-4.0",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-28",
+   "note": "앱 해설과 곡 이야기"
+  },
+  "score": {
+   "status": "open",
+   "license": "Public Domain",
+   "credit": "Evin Robertson (Dover)",
+   "source": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=37",
+   "checkedAt": "2026-12-27",
+   "note": "Mutopia 37. 악보의 음을 연주로 바꿈(빠르기, 세기, 호흡은 우리가 정함)"
+  },
+  "mix": {
+   "status": "open",
+   "license": "CC-BY-3.0",
+   "credit": "Alexander Holm",
+   "source": "https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html",
+   "checkedAt": "2026-12-27",
+   "note": "Salamander Grand Piano V3. 음마다 뽑아 연주로 엮음."
+  },
+  "cover": {
+   "status": "open",
+   "license": "CC-BY-4.0",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-28",
+   "note": "악보의 음표로 그린 표지"
+  }
+ }
+}

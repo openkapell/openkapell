@@ -1,0 +1,377 @@
+{
+ "format": "orchestra-package/0",
+ "id": "grieg-king",
+ "title": {
+  "ko": "산속 마왕의 궁전에서",
+  "en": "Peer Gynt Suite No. 1, Op. 46: In the Hall of the Mountain King"
+ },
+ "short": {
+  "ko": "산속 마왕의 궁전에서",
+  "en": "In the Hall of the Mountain King"
+ },
+ "composer": {
+  "id": "grieg",
+  "ko": "에드바르 그리그",
+  "en": "Edvard Grieg"
+ },
+ "season": {
+  "path": [
+   "여름"
+  ],
+  "why": "조용히 숨어드는 시작에서 가속과 함께 폭발적인 관현악 절정으로 치닫는다",
+  "by": "narae"
+ },
+ "themes": [
+  "practice"
+ ],
+ "cover": {
+  "file": "cover.webp",
+  "name": "grieg-mountain-king-maru",
+  "bg": "#10131a",
+  "draw": {
+   "glow": "#1c1a22",
+   "make": "chase"
+  },
+  "rights": "cover"
+ },
+ "score": {
+  "id": "grieg-king@1",
+  "bars": 88,
+  "beatsPerBar": 4,
+  "grid": "score.json",
+  "rights": "score"
+ },
+ "about": [
+  "about.en.json",
+  "about.ko.json"
+ ],
+ "appMain": "blaze",
+ "performances": [
+  {
+   "id": "blaze",
+   "kind": "agent",
+   "by": "maru",
+   "title": {
+    "ko": "힘찬 오케스트라",
+    "en": "Grand orchestra"
+   },
+   "note": {
+    "ko": "원전 편성 · 17악기 · 금관과 큰북을 앞으로",
+    "en": "Original scoring · 17 instruments · Brass and bass drum in front"
+   },
+   "tagline": {
+    "ko": "쿵짝이 또렷한 추격",
+    "en": "A chase with a clear oom-pah"
+   },
+   "legacyId": "grieg-mountain-king-blaze-maru.mid",
+   "credit": {
+    "ko": "소리: 금관·타악 VSCO 2 Community Edition (CC0), 나머지 MuseScore_General (MIT) · 악보: Brandon Amaro 조판 총보 (저작권 포기)",
+    "en": "Sound: brass and percussion VSCO 2 Community Edition (CC0), the rest MuseScore_General (MIT) · Score: full score engraved by Brandon Amaro (copyright waived)"
+   },
+   "special": {
+    "id": "mountain-king",
+    "look": "funny"
+   },
+   "seconds": 147.5,
+   "files": [
+    "activity.json",
+    "beats.json",
+    "casting.json",
+    "conduct.json",
+    "engine.json",
+    "parts.json",
+    "relay.json",
+    "score.mid",
+    "stage.json",
+    "story.en.json",
+    "story.ko.json",
+    "walk.json"
+   ],
+   "conduct": {
+    "playable": true
+   },
+   "audio": {
+    "main": {
+     "file": "audio/main.mp3",
+     "rev": "5ae4cef9",
+     "rights": "mix-blaze"
+    },
+    "small": {
+     "file": "audio/small.m4a",
+     "rev": "616b4d54",
+     "rights": "mix-blaze"
+    },
+    "solo": {
+     "dir": "audio/solo",
+     "rights": "solo-blaze",
+     "rev": {
+      "bass_drum": "669521a4",
+      "bassoon": "0a0c3545",
+      "cello": "6563c779",
+      "clarinet": "db3b8b7d",
+      "contrabass": "9d488b76",
+      "cymbals": "845f370d",
+      "flute": "56759a5a",
+      "horn": "c45186fc",
+      "oboe": "a810a476",
+      "piccolo": "f8cd9246",
+      "timpani": "122ca575",
+      "trombone": "4b9f1d65",
+      "trumpet": "e4eb2d34",
+      "tuba": "1941831d",
+      "viola": "fc6ba2b3",
+      "violin1": "0604b3d3",
+      "violin2": "efbad639"
+     }
+    },
+    "seat": {
+     "dir": "audio/seat",
+     "rights": "seat",
+     "rev": {
+      "cello": "be167e43",
+      "hall": "a5feec36",
+      "podium": "6c8e48d8"
+     }
+    },
+    "walk": {
+     "file": "walk.json",
+     "dir": "audio/walk",
+     "shiftSec": -0.5,
+     "rights": "stems"
+    }
+   }
+  },
+  {
+   "id": "maru",
+   "kind": "agent",
+   "title": {
+    "ko": "오케스트라",
+    "en": "Orchestra"
+   },
+   "note": {
+    "ko": "원전 편성 · 17악기",
+    "en": "Original scoring · 17 instruments"
+   },
+   "by": "maru",
+   "tagline": {
+    "ko": "점점 빨라지는 추격",
+    "en": "A chase that gets faster and faster"
+   },
+   "legacyId": "grieg-mountain-king-maru.mid",
+   "credit": {
+    "ko": "소리: MuseScore_General (MIT) · 악보: Brandon Amaro 조판 총보 (저작권 포기)",
+    "en": "Sound: MuseScore_General (MIT) · Score: full score engraved by Brandon Amaro (copyright waived)"
+   },
+   "special": {
+    "id": "mountain-king",
+    "look": "funny"
+   },
+   "audio": {
+    "main": {
+     "file": "audio/main.mp3",
+     "rights": "mix-maru",
+     "rev": "af10ccbc"
+    },
+    "small": {
+     "file": "audio/small.m4a",
+     "rights": "mix-maru",
+     "rev": "28b9e591"
+    },
+    "solo": {
+     "dir": "audio/solo",
+     "rights": "solo-maru",
+     "rev": {
+      "bass_drum": "1623fb56",
+      "bassoon": "118e4892",
+      "cello": "a3cdcd68",
+      "clarinet": "3835b4fd",
+      "contrabass": "d874edb4",
+      "cymbals": "e155cf55",
+      "flute": "11ec6f3d",
+      "horn": "24d0a21c",
+      "oboe": "9cf55922",
+      "piccolo": "a454fe84",
+      "timpani": "022ce08c",
+      "trombone": "1c23454b",
+      "trumpet": "b5a93b10",
+      "tuba": "653925a5",
+      "viola": "74cc59f8",
+      "violin1": "167f1560",
+      "violin2": "ec1e72b3"
+     }
+    }
+   },
+   "seconds": 147.55,
+   "files": [
+    "score.mid",
+    "story.en.json",
+    "story.ko.json"
+   ]
+  },
+  {
+   "id": "metal",
+   "kind": "agent",
+   "by": "maru",
+   "title": {
+    "ko": "메탈 밴드",
+    "en": "Metal band"
+   },
+   "note": {
+    "ko": "메탈 밴드 · 기타와 드럼 · 10악기",
+    "en": "Metal band · Guitars and drums · 10 instruments"
+   },
+   "tagline": {
+    "ko": "전기 기타와 드럼",
+    "en": "Electric guitars and drums"
+   },
+   "legacyId": "grieg-mountain-king-metal-maru.mid",
+   "credit": {
+    "ko": "소리: MuseScore_General (MIT), 기타·베이스·오르간은 앰프 효과를 더함 · 악보: Brandon Amaro 조판 총보 (저작권 포기)",
+    "en": "Sound: MuseScore_General (MIT), with amp effects on guitar, bass and organ · Score: full score engraved by Brandon Amaro (copyright waived)"
+   },
+   "special": {
+    "id": "mountain-king",
+    "look": "scary"
+   },
+   "seconds": 147.5,
+   "files": [
+    "beats.json",
+    "casting.json",
+    "engine.json",
+    "parts.json",
+    "score.mid",
+    "story.en.json",
+    "story.ko.json"
+   ],
+   "conduct": {
+    "playable": false
+   },
+   "audio": {
+    "main": {
+     "file": "audio/main.mp3",
+     "rev": "7a97e1be",
+     "rights": "mix-metal"
+    },
+    "small": {
+     "file": "audio/small.m4a",
+     "rev": "5ccd3faa",
+     "rights": "mix-metal"
+    },
+    "solo": {
+     "dir": "audio/solo",
+     "rights": "solo-metal",
+     "rev": {
+      "bass_guitar": "c1d7f3f1",
+      "drum_kit": "c061e05e",
+      "horn": "18c1555f",
+      "lead_guitar": "1c93752d",
+      "muted_guitar": "758f24d2",
+      "rhythm_guitar": "9487ee6c",
+      "rock_organ": "1dfb71cc",
+      "trombone": "9d890592",
+      "trumpet": "47445838",
+      "tuba": "451158fc"
+     }
+    }
+   }
+  }
+ ],
+ "rights": {
+  "score": {
+   "status": "open",
+   "license": "Public Domain",
+   "credit": "Brandon Amaro (2022)",
+   "source": "https://imslp.org/wiki/Peer_Gynt_Suite_No.1,_Op.46_(Grieg,_Edvard)",
+   "checkedAt": "2026-12-27",
+   "note": "IMSLP #808246. 악보의 음을 연주로 바꿈(빠르기, 세기, 호흡은 우리가 정함)"
+  },
+  "tables": {
+   "status": "open",
+   "license": "CC0-1.0",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-28",
+   "note": "우리가 만든 목차와 표"
+  },
+  "story": {
+   "status": "open",
+   "license": "CC-BY-4.0",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-28",
+   "note": "앱 해설과 곡 이야기"
+  },
+  "mix-blaze": {
+   "status": "open",
+   "license": "CC0-1.0, MIT",
+   "credit": "VSCO 2 Community Edition: Sam Gossner, Simon Dalzell, Elan Hickler/Soundemote (CC0) · MuseScore_General: Frank Wen, Michael Cowgill, S. Christian Collins, Ethan Winer, Michael Schorsch (MIT)",
+   "source": "https://github.com/sgossner/VSCO-2-CE",
+   "checkedAt": "2026-12-27",
+   "note": "MuseScore_General 의 조건 글: https://ftp.osuosl.org/pub/musescore/soundfont/MuseScore_General/MuseScore_General_License.md."
+  },
+  "solo-blaze": {
+   "status": "open",
+   "license": "CC0-1.0, MIT",
+   "credit": "VSCO 2 Community Edition: Sam Gossner, Simon Dalzell, Elan Hickler/Soundemote (CC0) · MuseScore_General: Frank Wen, Michael Cowgill, S. Christian Collins, Ethan Winer, Michael Schorsch (MIT)",
+   "source": "https://github.com/sgossner/VSCO-2-CE",
+   "checkedAt": "2026-12-27",
+   "note": "MuseScore_General 의 조건 글: https://ftp.osuosl.org/pub/musescore/soundfont/MuseScore_General/MuseScore_General_License.md. 완성본을 줄이고 한 악기를 앞세움"
+  },
+  "seat": {
+   "status": "open",
+   "license": "CC0-1.0, MIT, MIT KEMAR",
+   "credit": "VSCO 2 Community Edition: Sam Gossner, Simon Dalzell, Elan Hickler/Soundemote (CC0) · MuseScore_General: Frank Wen, Michael Cowgill, S. Christian Collins, Ethan Winer, Michael Schorsch (MIT) · MIT KEMAR 머리전달함수: Bill Gardner, Keith Martin (MIT Media Lab)",
+   "source": "https://github.com/sgossner/VSCO-2-CE",
+   "checkedAt": "2026-12-27",
+   "note": "MuseScore_General 의 조건 글: https://ftp.osuosl.org/pub/musescore/soundfont/MuseScore_General/MuseScore_General_License.md. 자리마다 따로 만든 소리"
+  },
+  "stems": {
+   "status": "open",
+   "license": "CC0-1.0, MIT",
+   "credit": "VSCO 2 Community Edition: Sam Gossner, Simon Dalzell, Elan Hickler/Soundemote (CC0) · MuseScore_General: Frank Wen, Michael Cowgill, S. Christian Collins, Ethan Winer, Michael Schorsch (MIT)",
+   "source": "https://github.com/sgossner/VSCO-2-CE",
+   "checkedAt": "2026-12-27",
+   "note": "MuseScore_General 의 조건 글: https://ftp.osuosl.org/pub/musescore/soundfont/MuseScore_General/MuseScore_General_License.md. 악기 묶음 분리 음원"
+  },
+  "mix-metal": {
+   "status": "open",
+   "license": "MIT",
+   "credit": "Frank Wen, Michael Cowgill, S. Christian Collins, Ethan Winer, Michael Schorsch",
+   "source": "https://ftp.osuosl.org/pub/musescore/soundfont/MuseScore_General/MuseScore_General_License.md",
+   "checkedAt": "2026-12-27",
+   "note": "MuseScore_General. 기타, 베이스, 오르간은 앰프 효과를 더함"
+  },
+  "solo-metal": {
+   "status": "open",
+   "license": "MIT",
+   "credit": "Frank Wen, Michael Cowgill, S. Christian Collins, Ethan Winer, Michael Schorsch",
+   "source": "https://ftp.osuosl.org/pub/musescore/soundfont/MuseScore_General/MuseScore_General_License.md",
+   "checkedAt": "2026-12-27",
+   "note": "MuseScore_General. 완성본을 줄이고 한 악기를 앞세움"
+  },
+  "mix-maru": {
+   "status": "open",
+   "license": "MIT",
+   "credit": "Frank Wen, Michael Cowgill, S. Christian Collins, Ethan Winer, Michael Schorsch",
+   "source": "https://ftp.osuosl.org/pub/musescore/soundfont/MuseScore_General/MuseScore_General_License.md",
+   "checkedAt": "2026-12-27",
+   "note": "MuseScore_General."
+  },
+  "solo-maru": {
+   "status": "open",
+   "license": "MIT",
+   "credit": "Frank Wen, Michael Cowgill, S. Christian Collins, Ethan Winer, Michael Schorsch",
+   "source": "https://ftp.osuosl.org/pub/musescore/soundfont/MuseScore_General/MuseScore_General_License.md",
+   "checkedAt": "2026-12-27",
+   "note": "MuseScore_General. 완성본을 줄이고 한 악기를 앞세움"
+  },
+  "cover": {
+   "status": "open",
+   "license": "CC-BY-4.0",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-28",
+   "note": "악보의 음표로 그린 표지"
+  }
+ }
+}

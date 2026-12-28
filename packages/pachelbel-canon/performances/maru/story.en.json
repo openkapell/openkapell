@@ -1,0 +1,36 @@
+{
+ "format": "orchestra-story/0",
+ "lang": "en",
+ "entries": [
+  {
+   "atSec": 0,
+   "title": "Eight low notes · A road that never changes",
+   "body": "The cellos and basses play eight notes in turn. These eight notes repeat twenty-eight times and never change once. The white flower in the middle of the cover is made of them."
+  },
+  {
+   "atSec": 10.1,
+   "title": "The first violin · A song coming down the stairs",
+   "body": "A violin plays a melody that comes down one step at a time. Two bars later the second enters with the same melody, and two bars after that the third. It is a round. On the stage, the third violin sits in the string ensemble’s seat."
+  },
+  {
+   "atSec": 45.6,
+   "title": "A finely flowing stream · Twice as many notes",
+   "body": "The melody divides into smaller notes and flows like water. Each player repeats what the one before has just played, so let your ears move from left to right as you listen."
+  },
+  {
+   "atSec": 79.9,
+   "title": "The part everyone knows · Sparkling ornaments",
+   "body": "This is the quick, bright passage that anyone will recognize. In the late 1960s a record by the Paillard Chamber Orchestra of France spread widely, and the piece at last came to be loved around the world."
+  },
+  {
+   "atSec": 160.6,
+   "title": "A wider breath · Back to singing",
+   "body": "The busy notes loosen and a long song returns. The three violins lean on one another and build thick harmonies."
+  },
+  {
+   "atSec": 235.5,
+   "title": "The last note, reached together · Slowing steps",
+   "body": "The three who came in one after another finally meet in one place. Their steps slow, and the harpsichord spreads a chord and closes the door."
+  }
+ ]
+}

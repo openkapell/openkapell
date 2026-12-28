@@ -1,0 +1,67 @@
+{
+ "format": "orchestra-special/0",
+ "id": "newyear-2027",
+ "contract": 1,
+ "title": {
+  "ko": "2026 → 2027",
+  "en": "2026 → 2027"
+ },
+ "scores": [
+  "auld-lang-syne@1"
+ ],
+ "looks": [
+  {
+   "id": "newyear",
+   "title": {
+    "ko": "말과 양의 새해",
+    "en": "Horses to sheep"
+   }
+  }
+ ],
+ "code": {
+  "file": "stage.js",
+  "rev": "0e20c3ee",
+  "rights": "code"
+ },
+ "safety": {
+  "flash": {
+   "rev": "0e20c3ee",
+   "fps": 60,
+   "limit": 100,
+   "pass": true,
+   "checkedAt": "2026-12-28",
+   "max": {
+    "393x852": 11,
+    "744x1133": 46,
+    "1133x744": 53,
+    "1440x900": 75
+   }
+  }
+ },
+ "ask": [],
+ "rights": {
+  "tables": {
+   "status": "open",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-28",
+   "license": "CC0-1.0"
+  },
+  "code": {
+   "status": "open",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-28",
+   "license": "MIT",
+   "note": "무대 코드와 코드로 그린 그림. 전문은 licenses/mit.txt"
+  },
+  "font": {
+   "status": "open",
+   "license": "OFL-1.1",
+   "credit": "The Jua Project Authors",
+   "source": "https://github.com/google/fonts/tree/main/ofl/jua",
+   "checkedAt": "2026-12-27",
+   "note": "배달의민족 주아체에서 쓰는 글자만 남긴 사본. 예약된 글꼴 이름 없음. 전문은 licenses/ofl-jua.txt"
+  }
+ }
+}

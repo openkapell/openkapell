@@ -1,0 +1,134 @@
+{
+ "format": "orchestra-package/0",
+ "id": "bach-cello1",
+ "title": {
+  "ko": "무반주 첼로 모음곡 1번 전주곡",
+  "en": "Cello Suite No. 1 in G Major, BWV 1007: Prélude"
+ },
+ "short": {
+  "ko": "무반주 첼로 1번",
+  "en": "Cello Suite No. 1"
+ },
+ "composer": {
+  "id": "bach",
+  "ko": "요한 제바스티안 바흐",
+  "en": "Johann Sebastian Bach"
+ },
+ "season": {
+  "path": [
+   "가을"
+  ],
+  "why": "따뜻하고 깊은 첼로 선율이 노래하다 여운을 남기며 차분히 잦아든다"
+ },
+ "themes": [
+  "strings"
+ ],
+ "cover": {
+  "file": "cover.webp",
+  "name": "bach-cello-suite1-prelude",
+  "bg": "#e9dcc3",
+  "draw": {
+   "c": {
+    "s": "#7a2e1d"
+   },
+   "r": [
+    0.1,
+    0.43
+   ],
+   "w": 5.5,
+   "a": 0.92
+  },
+  "rights": "cover"
+ },
+ "score": {
+  "id": "bach-cello1@1",
+  "bars": 42,
+  "beatsPerBar": 4,
+  "grid": null,
+  "rights": "score"
+ },
+ "about": [
+  "about.en.json",
+  "about.ko.json"
+ ],
+ "appMain": "chris",
+ "performances": [
+  {
+   "id": "chris",
+   "kind": "real",
+   "title": {
+    "ko": "Chris (첼로)",
+    "en": "Chris (cello)"
+   },
+   "note": {
+    "ko": "바닥음 보강: 마루 · CC0",
+    "en": "Low notes brought out by Maru · CC0"
+   },
+   "legacyId": "bach-cello-suite1-prelude-chris.mid",
+   "credit": {
+    "ko": "연주: Chris(위키미디어 공용 Fopseh), 2024 (CC0, 저작권 없음. 바닥음 보강·잔향·음량 조정: 마루) · 악보: Mutopia BWV 1007, Schirmer 1916 (저작권 없음)",
+    "en": "Played by Chris (Fopseh on Wikimedia Commons), 2024 (CC0, no copyright. Low notes, reverb and level adjusted by Maru) · Score: Mutopia BWV 1007, Schirmer 1916 (public domain)"
+   },
+   "seconds": 156.51,
+   "audio": {
+    "main": {
+     "file": "audio/main.mp3",
+     "rights": "recording",
+     "rev": "62cf85ef"
+    },
+    "small": {
+     "file": "audio/small.m4a",
+     "rights": "recording",
+     "rev": "27874787"
+    }
+   },
+   "files": [
+    "score.mid",
+    "story.en.json",
+    "story.ko.json"
+   ]
+  }
+ ],
+ "rights": {
+  "recording": {
+   "status": "open",
+   "license": "CC0-1.0",
+   "credit": "Chris (Wikimedia Commons: Fopseh)",
+   "source": "https://commons.wikimedia.org/wiki/File:Bach_Cello_Suite_1_Prelude_(BWV_1007)_Played_by_Chris.ogg",
+   "checkedAt": "2026-12-25",
+   "note": "본인 연주를 CC0 로 내놓은 녹음. 바닥음 보강, 잔향, 음량만 손댔고 다른 녹음이나 음원은 섞지 않음"
+  },
+  "score": {
+   "status": "open",
+   "license": "Public Domain",
+   "credit": "Andreas Scherer / Mutopia Project (Schirmer, 1916)",
+   "source": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=517",
+   "checkedAt": "2026-12-25",
+   "note": "음높이와 차례는 이 악보, 시각과 세기는 녹음에서 잰 값"
+  },
+  "tables": {
+   "status": "open",
+   "license": "CC0-1.0",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-28",
+   "note": "우리가 만든 목차와 표"
+  },
+  "story": {
+   "status": "open",
+   "license": "CC-BY-4.0",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-28",
+   "note": "앱 해설과 곡 이야기"
+  },
+  "cover": {
+   "status": "open",
+   "license": "CC-BY-4.0",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-28",
+   "note": "악보의 음표로 그린 표지"
+  }
+ }
+}

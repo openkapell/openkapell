@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<!-- ../index.html 의 영어판. 소개 글은 open/README.en.md 와 같은 뜻이다. 문장이나 '곡별' 표시를 고치면 tools/trial/build.js 의 CREDITS 도 함께 고친다 -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Why it was made and terms of use · OpenKapell</title>
+  <meta name="theme-color" content="#0f1117" />
+  <link rel="icon" href="/icon-180.png" />
+  <style>
+    :root { color-scheme: dark; } * { box-sizing: border-box; } body { margin: 0; background: #0f1117; color: #f2f3f7; font: 16px/1.65 -apple-system, BlinkMacSystemFont, sans-serif; overflow-wrap: anywhere; }
+    main { max-width: 680px; margin: 0 auto; padding: max(24px, env(safe-area-inset-top)) max(20px, env(safe-area-inset-right)) 64px max(20px, env(safe-area-inset-left)); } h1 { text-wrap: balance; font-size: 26px; line-height: 36px; margin: 20px 0 12px; } h2 { font-size: 20px; line-height: 28px; margin: 40px 0 8px; } h3 { font-size: 16px; margin: 24px 0 4px; } p { margin: 8px 0; color: #c3c8d6; }
+    a { color: #f3cf94; text-underline-offset: 3px; } a:focus-visible, summary:focus-visible { outline: 2px solid #e8b86d; outline-offset: 2px; } .go { display: inline-flex; align-items: center; min-height: 44px; } ul { margin: 0; padding: 0; list-style: none; } li { padding: 8px 0; border-top: 1px solid #262a36; color: #c3c8d6; } li > b:first-child { color: #f2f3f7; font-weight: 600; margin-right: 6px; } li span { display: block; font-size: 14px; color: #a4abbd; }
+    summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; color: #f3cf94; } code { font: 14px/1.4 ui-monospace, Menlo, monospace; } pre { white-space: pre-wrap; font: 13px/1.6 ui-monospace, Menlo, monospace; color: #a4abbd; }
+  </style>
+</head>
+<body><main><a class="go" href="/">Back to OpenKapell</a> <a class="go" href="/credits/index.html" lang="ko" style="float:right">한국어</a>
+<h1>OpenKapell: why I made this</h1>
+<p>Listening to classical music as a beginner, I heard many instruments playing at once and often had no idea which one I was hearing, or even what it was called. I made <b>OpenKapell</b> so that someone who cannot read a score can watch which seats are playing on the stage, press an instrument to recognize its sound, and feel a little closer to the music.</p>
+<p>The idea of the stage came from stories of Haydn, who worked with the orchestra of the Esterházy family and could try out new pieces often. I do not know how to code. With the help of AI agents I checked public scores, refined the sound and the screens one by one, and put together a small orchestra that opens in a web browser (this app makes no AI calls while it runs).</p>
+<h2>How to use it</h2>
+<ul><li><b>If you are here to listen:</b> Start a piece and follow the seats that light up. Press an instrument you are curious about: its notes stand out, with a photo and a short description, and in ensemble pieces you can also bring its sound forward. Read the guide below as you listen. Leave a heart or a memo where you liked something, and a mark where something sounds off (your records are saved only on the computer where the app is installed). You can also open <code>.orchestra</code> piece files, which carry their own sound, or <code>.mid</code> scores.</li>
+<li><b>If you want to change it and grow it:</b> OpenKapell is released not as a closed service but as a <b>seed</b> (code under the MIT License · our own guides and covers by OpenKapell (Jiwoong) under CC BY 4.0 · scores and sounds under the terms written on each piece screen). Fork it freely and turn it into a stage for other instruments or other kinds of music.</li></ul>
+<p>— <b>Jiwoong · OpenKapell</b></p>
+<h2>What OpenKapell made</h2>
+<p>OpenKapell stands on scores, sounds and photos that many people have shared. This page lists their names and terms.</p>
+<ul><li><b>App code</b> Copyright (c) 2026 Jiwoong (OpenKapell) · <a href="#mit">MIT</a></li><li><b>Guides, stories and covers</b> OpenKapell (Jiwoong) · <a href="https://creativecommons.org/licenses/by/4.0/deed.en" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></li><li><b>Manifests and tables</b> OpenKapell · <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener noreferrer">CC0 1.0</a></li></ul>
+<!--곡별-->
+<h2>Scores and sounds of each piece</h2>
+<p>The sources of scores and sounds differ from piece to piece. The <b>Sources</b> tab of each piece screen lists the score, the instrument sounds and the terms. Music exported as a piece file follows the terms of that piece.</p>
+<h2>Instrument photos</h2>
+<p>All of them come from Wikimedia Commons. The photographer and the terms are at the bottom of the window that opens when you press an instrument.</p>
+<!--/곡별-->
+<h2 id="kemar">MIT KEMAR head-related transfer functions</h2>
+<p>Used for the seat sounds of In the Hall of the Mountain King. They are measurements of how sound changes on its way to the ear from each direction. Despite the name, the MIT License below does not apply to them: they are free to use without restriction as long as the authors are credited.</p>
+<ul><li><b>Authors</b> Bill Gardner, Keith Martin. HRTF Measurements of a KEMAR Dummy-Head Microphone. MIT Media Lab Perceptual Computing, Technical Report #280, 1994<span>Copyright 1994 MIT Media Laboratory · <a href="https://sound.media.mit.edu/resources/KEMAR.html" target="_blank" rel="noopener noreferrer">sound.media.mit.edu</a></span></li></ul>
+<h2 id="mit">Full text of the MIT License</h2>
+<p>These terms apply to the code of OpenKapell and to the MuseScore_General sounds.</p>
+<pre>OpenKapell
+Copyright (c) 2026 Jiwoong (OpenKapell)
+
+MuseScore_General
+FluidR3 (original version) by Frank Wen Copyright (c) 2000-02
+Mono conversion (FluidR3Mono) by Michael Cowgill Copyright (c) 2014-17
+Adaptation for MuseScore_General.sf2 by S. Christian Collins Copyright (c) 2018-19
+Temple Blocks instrument provided by Ethan Winer Copyright (c) 2002
+Drumline Cymbals provided by Michael Schorsch Copyright (c) 2016
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the &quot;Software&quot;), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.</pre></main></body>
+</html>

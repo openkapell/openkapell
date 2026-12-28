@@ -1,0 +1,23 @@
+{"format": "orchestra-casting/0", "id": "grieg-king.metal", "title": "메탈 마왕", "score": "grieg-king@1", "by": "maru", "license": "CC0-1.0", "packs": ["open-rock-king@0"],
+ "parts": {
+  "Vln. I": {"play": "lead-guitar", "pan": -0.55, "level": 0},
+  "Vln. II": {"play": "lead-guitar", "pan": 0.55, "level": 0},
+  "Vla.": {"play": "lead-guitar", "pan": 0, "level": -2},
+  "Vc.": {"play": "rhythm-guitar", "pan": 0.85, "level": 5},
+  "Cb.": {"play": "picked-bass", "pan": 0, "level": 3},
+  "Bsn. 1": {"play": "muted-guitar", "pan": -0.5, "level": 0},
+  "Bsn. 2": {"play": "muted-guitar", "pan": 0.5, "level": 0},
+  "Picc.": {"play": "rock-organ", "pan": 0.2, "level": -6},
+  "Fl. 1": {"play": "rock-organ", "pan": 0.25, "level": -5},
+  "Fl. 2": {"play": "rock-organ", "pan": 0.25, "level": -5},
+  "Ob.": {"play": "rock-organ", "pan": -0.25, "level": -4},
+  "Cl.": {"play": "rock-organ", "pan": -0.25, "level": -4},
+  "B.D.": {"play": "kick-drum", "pan": 0, "level": 11},
+  "Cym.": {"play": "snare-and-cymbal", "pan": 0.05, "level": 14},
+  "Timp.": {"play": "double-kick", "pan": 0, "level": 6},
+  "Hn.": {"level": -4},
+  "Tpt.": {"level": -4},
+  "Tbn.": {"level": -3},
+  "Tba.": {"level": -4}
+ }
+}

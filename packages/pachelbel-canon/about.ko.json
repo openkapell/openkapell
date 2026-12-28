@@ -1,0 +1,71 @@
+{
+ "format": "orchestra-about/0",
+ "lang": "ko",
+ "year": 1919,
+ "lead": "바이올린 셋이 같은 가락을 두 마디씩 늦게 따라 부르는 돌림노래입니다.",
+ "what": "첼로와 베이스가 여덟 음을 스물여덟 번 되풀이하고, 그 위에서 바이올린 셋이 똑같은 가락을 차례로 켭니다. 앞사람이 한 말을 뒷사람이 그대로 따라 하는데도 늘 새로운 화음이 생깁니다. 원래는 뒤에 빠른 춤곡 지그가 붙어 있었습니다. 지금은 결혼식에서 자주 들리지만, 무엇을 위해 쓴 곡인지는 알려져 있지 않습니다.",
+ "behind": "이 곡은 이백 년 넘게 잊혀 있었습니다. 남아 있는 가장 오래된 악보도 19세기에 누군가 베껴 쓴 것으로, 베를린 국립도서관에 있습니다. 1919년에 음악학자 구스타프 베크만이 악보를 펴냈고, 1968년 프랑스의 파야르 실내악단이 느리고 부드럽게 녹음한 음반이 퍼지면서 온 세계가 알게 되었습니다. 1980년 영화 〈보통 사람들〉에도 그 편곡이 나옵니다.",
+ "listen": {
+  "performance": "maru",
+  "at": [
+   {
+    "atSec": 0,
+    "say": "이 여덟 음을 외워 두세요. 끝까지 바뀌지 않습니다."
+   },
+   {
+    "atSec": 10.1,
+    "say": "첫 바이올린이 걸음을 떼면 둘째와 셋째가 두 마디씩 늦게 옵니다."
+   },
+   {
+    "atSec": 79.9,
+    "say": "누구나 아는 대목입니다. 셋이 서로의 뒤를 쫓습니다."
+   }
+  ]
+ },
+ "path": [
+  {
+   "year": 1706,
+   "text": "파헬벨이 세상을 떠남. 그 전에 쓴 곡이지만 정확한 해는 모름"
+  },
+  {
+   "year": 1919,
+   "text": "구스타프 베크만이 악보를 펴냄"
+  },
+  {
+   "year": 1968,
+   "text": "파야르 실내악단의 녹음이 널리 퍼지기 시작함"
+  },
+  {
+   "year": 1980,
+   "text": "영화 〈보통 사람들〉에 쓰임"
+  }
+ ],
+ "near": [],
+ "play": [],
+ "links": [
+  {
+   "kind": "score",
+   "name": "Mutopia 2047",
+   "note": "이 연주를 만든 악보 (CC BY 4.0)",
+   "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2047"
+  },
+  {
+   "kind": "text",
+   "name": "위키백과 〈Pachelbel’s Canon〉",
+   "note": "모르는 연대, 베껴 쓴 악보, 1968년의 음반",
+   "url": "https://en.wikipedia.org/wiki/Pachelbel%27s_Canon"
+  },
+  {
+   "kind": "text",
+   "name": "링컨센터 실내악 협회",
+   "note": "150년 넘게 비어 있는 기록",
+   "url": "https://www.chambermusicsociety.org/about-the-music/compositions/pachelbel-canon"
+  },
+  {
+   "kind": "text",
+   "name": "Interlude 〈파헬벨의 캐논은 어떻게 유명해졌나〉",
+   "note": "베크만과 첫 악보",
+   "url": "https://interlude.hk/how-did-pachelbels-canon-become-so-popular/"
+  }
+ ]
+}

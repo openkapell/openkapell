@@ -1,0 +1,180 @@
+{
+ "format": "orchestra-package/0",
+ "id": "auld-lang-syne",
+ "title": {
+  "ko": "올드 랭 사인",
+  "en": "Auld Lang Syne"
+ },
+ "short": {
+  "ko": "올드 랭 사인",
+  "en": "Auld Lang Syne"
+ },
+ "composer": {
+  "id": "burns",
+  "ko": "로버트 번스",
+  "en": "Robert Burns"
+ },
+ "season": {
+  "path": [
+   "겨울",
+   "봄"
+  ],
+  "why": "눈 덮인 밤에 말들이 떠나고, 종이 열두 번 울리면 풀밭에 해가 떠 양들이 뛰논다",
+  "by": "maru"
+ },
+ "themes": [
+  "newyear"
+ ],
+ "cover": {
+  "file": "cover.webp",
+  "name": "auld-lang-syne-maru",
+  "bg": "#141a45",
+  "draw": {
+   "glow": "#7a3a52",
+   "c": {
+    "s": "#ffcf86",
+    "w": "#9fe0c0",
+    "b": "#ff927c",
+    "p": "#fff4dc"
+   },
+   "own": {
+    "harp": "#bdb6ff"
+   },
+   "r": [
+    0.1,
+    0.46
+   ],
+   "w": 3,
+   "a": 0.8
+  },
+  "rights": "cover"
+ },
+ "score": {
+  "id": "auld-lang-syne@1",
+  "grid": null,
+  "rights": "score"
+ },
+ "about": [
+  "about.en.json",
+  "about.ko.json"
+ ],
+ "appMain": "open",
+ "performances": [
+  {
+   "id": "open",
+   "kind": "agent",
+   "title": {
+    "ko": "오케스트라",
+    "en": "Orchestra"
+   },
+   "note": {
+    "ko": "같은 악보와 지휘 · 자유 이용 소리",
+    "en": "Same score and conducting · Free sounds"
+   },
+   "by": "maru",
+   "legacyId": "auld-lang-syne-newyear-open-maru.mid",
+   "credit": {
+    "ko": "소리: MuseScore_General (MIT), 말발굽과 손뼉 장단은 계산으로 만듦 · 가락: 스코틀랜드 옛 노래 (저작권 없음) · 편곡: 새로 씀",
+    "en": "Sound: MuseScore_General (MIT), with computed hoofbeats and claps · Tune: traditional Scottish (public domain) · Arrangement: newly written"
+   },
+   "special": {
+    "id": "newyear-2027",
+    "look": "newyear"
+   },
+   "audio": {
+    "main": {
+     "file": "audio/main.mp3",
+     "rights": "mix-open",
+     "rev": "948ef695"
+    },
+    "small": {
+     "file": "audio/small.m4a",
+     "rights": "mix-open",
+     "rev": "9e273f44"
+    },
+    "solo": {
+     "dir": "audio/solo",
+     "rights": "solo-open",
+     "rev": {
+      "bassoon": "2c457d4e",
+      "cello": "ebf51346",
+      "clarinet": "1228dc2e",
+      "contrabass": "ad6cee59",
+      "cymbals": "efeb1960",
+      "flute": "91c41b00",
+      "glockenspiel": "0c3d88ad",
+      "harp": "07c7d614",
+      "horn": "c36f1171",
+      "oboe": "e7c1ee77",
+      "piccolo": "f96b0b18",
+      "timpani": "f4e74ad1",
+      "trombone": "021f4928",
+      "trumpet": "7d32f3d2",
+      "tuba": "e2846a8f",
+      "tubular_bells": "ad5cb870",
+      "viola": "dee79ad2",
+      "violin1": "208abff1",
+      "violin2": "133c7cd2"
+     }
+    }
+   },
+   "seconds": 89.8,
+   "files": [
+    "parts.json",
+    "score.mid",
+    "story.en.json",
+    "story.ko.json"
+   ]
+  }
+ ],
+ "rights": {
+  "score": {
+   "status": "open",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-28",
+   "license": "CC-BY-4.0",
+   "note": "가락은 저작권이 없는 스코틀랜드 옛 노래. 관현악 편곡은 오픈카펠이 새로 씀"
+  },
+  "tables": {
+   "status": "open",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-28",
+   "license": "CC0-1.0",
+   "note": "우리가 만든 목차와 표"
+  },
+  "story": {
+   "status": "open",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-28",
+   "license": "CC-BY-4.0",
+   "note": "앱 해설과 곡 이야기"
+  },
+  "mix-open": {
+   "status": "open",
+   "license": "MIT",
+   "credit": "Frank Wen, Michael Cowgill, S. Christian Collins, Ethan Winer, Michael Schorsch",
+   "source": "https://ftp.osuosl.org/pub/musescore/soundfont/MuseScore_General/MuseScore_General_License.md",
+   "checkedAt": "2026-12-27",
+   "note": "말발굽과 손뼉 장단, 울림은 계산으로 만듦"
+  },
+  "solo-open": {
+   "status": "open",
+   "license": "MIT",
+   "credit": "Frank Wen, Michael Cowgill, S. Christian Collins, Ethan Winer, Michael Schorsch",
+   "source": "https://ftp.osuosl.org/pub/musescore/soundfont/MuseScore_General/MuseScore_General_License.md",
+   "checkedAt": "2026-12-27",
+   "note": "완성본을 줄이고 한 악기를 앞세움"
+  },
+  "cover": {
+   "status": "open",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-28",
+   "license": "CC-BY-4.0",
+   "note": "악보의 음표로 그린 표지"
+  }
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "format": "orchestra-story/0",
+ "lang": "en",
+ "entries": [
+  {
+   "atSec": 0,
+   "title": "An evening prayer of brass · Before the curtain rises",
+   "body": "The horns, trumpets and trombones softly build their chords. Suppé wrote this overture for a play staged in Vienna in 1846. The play is almost forgotten, but the overture is loved to this day."
+  },
+  {
+   "atSec": 63,
+   "title": "Cello solo · The poet’s song",
+   "body": "The harp makes waves and a single cello begins to sing. It does not hurry, and on the long notes it swells a little and fades. This is the most famous passage of the piece."
+  },
+  {
+   "atSec": 123.4,
+   "title": "The cello left alone · A moment of held breath",
+   "body": "The accompaniment stops and only the cello remains. On a high note it pauses once, and then again. After this short gap where the beat disappears, the flute and clarinet take up the song."
+  },
+  {
+   "atSec": 218.2,
+   "title": "Storm clouds · A sudden wind",
+   "body": "Low in the strings, two notes shake quickly back and forth, and the mood turns in an instant. Then the wind instruments all pour in. It is a deliberate shock for ears that have settled into the quiet song."
+  },
+  {
+   "atSec": 265.1,
+   "title": "A running passage · The peasant’s fields",
+   "body": "The violins and woodwinds race off together. Drums and cymbals stamp out the beat. It wears such a different face from the slow song before that you may wonder whether it is the same piece."
+  },
+  {
+   "atSec": 327.2,
+   "title": "A little waltz · Dancing in the fields",
+   "body": "A graceful dance that sways in three. The clarinet and violins sing the same melody side by side, and the cellos and basses pluck the steps. This dance comes back once more later."
+  },
+  {
+   "atSec": 541.1,
+   "title": "The final run · Growing cheers",
+   "body": "The violins race up and down without a rest, and the same passage repeats to raise the heat. At the end everyone hammers out the same chord and the curtain falls."
+  }
+ ]
+}

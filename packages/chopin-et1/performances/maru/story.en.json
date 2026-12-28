@@ -1,0 +1,26 @@
+{
+ "format": "orchestra-story/0",
+ "lang": "en",
+ "entries": [
+  {
+   "atSec": 0,
+   "title": "The first staircase · A hand that reaches the end of the keyboard",
+   "body": "The right hand rushes from the bottom to the top and back in one breath. The left hand lays the floor in heavy octaves. Chopin wrote it when he was about twenty, and the book of studies is dedicated to Liszt."
+  },
+  {
+   "atSec": 37.1,
+   "title": "Into the shade · Changing colors",
+   "body": "The movement is the same, but the harmony darkens. The hands never rest, so let your ears follow the left one. That slow left hand is the real song of this piece."
+  },
+  {
+   "atSec": 64.3,
+   "title": "The winding road back · Tension builds",
+   "body": "The chords change quickly as they look for the way home. Take one breath, and the bright chord of the opening returns."
+  },
+  {
+   "atSec": 73.9,
+   "title": "Sunlight again · The first chord returns",
+   "body": "The C major of the very beginning comes shining back. Each ray of light on the cover is the trace of the hand going up once and coming down."
+  }
+ ]
+}

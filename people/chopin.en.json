@@ -1,0 +1,84 @@
+{
+ "format": "orchestra-person/0",
+ "lang": "en",
+ "id": "chopin",
+ "name": {
+  "ko": "프레데리크 쇼팽",
+  "short": "Chopin",
+  "en": "Frédéric Chopin"
+ },
+ "years": [
+  1810,
+  1849
+ ],
+ "birthday": "03-01",
+ "from": "Żelazowa Wola, Poland",
+ "lead": "A Polish composer who wrote nearly everything for a single piano.",
+ "who": "Chopin grew up in Warsaw and left on a concert tour in November 1830, aged twenty. Less than a month later an uprising broke out in Warsaw, and he never returned to his homeland. After settling in Paris he seldom appeared on large stages, and in his whole life he gave only about thirty public concerts. He made his living by teaching the piano, and spent his summers composing at Nohant with the writer George Sand.",
+ "path": [
+  {
+   "year": 1830,
+   "text": "Leaves Warsaw on November 2"
+  },
+  {
+   "year": 1831,
+   "text": "Settles in Paris"
+  },
+  {
+   "year": 1832,
+   "text": "Publishes his first Nocturnes, Op. 9"
+  },
+  {
+   "year": 1833,
+   "text": "Publishes the Études, Op. 10",
+   "piece": "chopin-et1"
+  },
+  {
+   "year": 1838,
+   "text": "Spends the winter on Majorca with George Sand"
+  },
+  {
+   "year": 1848,
+   "text": "Gives his last public concert on November 16 at the Guildhall in London"
+  },
+  {
+   "year": 1849,
+   "text": "Dies in Paris, aged thirty-nine"
+  }
+ ],
+ "next": [
+  {
+   "name": "Ballade No. 1",
+   "note": "Begins like an old tale and ends in a storm",
+   "orig": "Ballade No. 1 in G Minor, Op. 23"
+  },
+  {
+   "name": "Prelude No. 15, “Raindrop”",
+   "note": "The same note falls on and on like rain",
+   "orig": "Prélude in D-Flat Major, Op. 28 No. 15 “Raindrop”"
+  }
+ ],
+ "links": [
+  {
+   "name": "The Fryderyk Chopin Institute, Poland",
+   "url": "https://greatcomposers.nifc.pl/en/chopin/composer"
+  },
+  {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Chopin"
+  },
+  {
+   "name": "Universalis: timeline (French)",
+   "url": "https://www.universalis.fr/encyclopedie/chopin-reperes-chronologiques/"
+  }
+ ],
+ "search": "Chopin",
+ "face": {
+  "by": {
+   "ko": "마리아 보진스카",
+   "en": "Maria Wodzińska"
+  },
+  "year": 1836,
+  "source": "https://commons.wikimedia.org/wiki/File:Chopin,_by_Wodzinska.JPG"
+ }
+}

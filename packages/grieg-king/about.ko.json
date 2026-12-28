@@ -1,0 +1,92 @@
+{
+ "format": "orchestra-about/0",
+ "lang": "ko",
+ "year": 1875,
+ "lead": "꿈속에서 트롤 왕의 궁전에 들어간 허풍쟁이가 쫓겨 나오는 2분 24초입니다.",
+ "what": "헨리크 입센의 연극 〈페르 귄트〉 2막에 붙인 음악입니다. 궁전에는 트롤과 도깨비가 우글거리고, 페르는 그 한가운데로 들어갑니다. 가락은 처음부터 끝까지 하나뿐입니다. 바뀌는 것은 악기와 빠르기와 크기인데, 그것만으로 숨 막히는 추격이 됩니다.",
+ "behind": "그리그는 이 곡을 쓰고 질색했습니다. 친구에게 보낸 편지에 소똥 냄새가 나고 지나치게 노르웨이다워서 차마 못 듣겠다고 적었습니다. 그러면서도 그 비꼼을 사람들이 알아채 주기를 바랐습니다. 지금은 그의 곡 가운데 가장 널리 알려진 하나입니다.",
+ "listen": {
+  "performance": "blaze",
+  "at": [
+   {
+    "at": "5.4.94",
+    "say": "아직은 까치발입니다. 1분 30초까지 모두가 힘을 아낍니다."
+   },
+   {
+    "at": "42.1.1",
+    "say": "커질 것 같은 자리에서 한 걸음 물러섭니다."
+   },
+   {
+    "at": "49.4.88",
+    "say": "쿵은 튜바와 큰북, 짝은 트롬본과 심벌즈가 칩니다."
+   }
+  ]
+ },
+ "path": [
+  {
+   "year": 1874,
+   "text": "입센이 편지로 음악을 부탁함"
+  },
+  {
+   "year": 1875,
+   "text": "연극에 쓸 26곡을 완성함. 그리그 서른두 살"
+  },
+  {
+   "year": 1876,
+   "text": "2월 24일 크리스티아니아(지금의 오슬로)에서 첫 공연"
+  },
+  {
+   "year": 1888,
+   "text": "〈페르 귄트〉 모음곡 1번의 마지막 곡이 됨 (작품 46)"
+  }
+ ],
+ "near": [
+  {
+   "id": "tchaik-december",
+   "year": 1876
+  }
+ ],
+ "play": [
+  "walk",
+  "king",
+  "here"
+ ],
+ "links": [
+  {
+   "kind": "score",
+   "name": "IMSLP 〈페르 귄트〉 모음곡 1번",
+   "note": "세 버전을 만든 악보는 Brandon Amaro 조판 총보(808246)",
+   "url": "https://imslp.org/wiki/Peer_Gynt_Suite_No.1%2C_Op.46_(Grieg%2C_Edvard)"
+  },
+  {
+   "kind": "text",
+   "name": "위키백과 〈In the Hall of the Mountain King〉",
+   "note": "연극의 장면, 조성, 편지",
+   "url": "https://en.wikipedia.org/wiki/In_the_Hall_of_the_Mountain_King"
+  },
+  {
+   "kind": "text",
+   "name": "위키백과 〈Peer Gynt (Grieg)〉",
+   "note": "첫 공연과 모음곡",
+   "url": "https://en.wikipedia.org/wiki/Peer_Gynt_(Grieg)"
+  },
+  {
+   "kind": "text",
+   "name": "BBC Music Magazine 〈Peer Gynt〉 길잡이",
+   "note": "1875년 7월에 26곡 완성",
+   "url": "https://www.classical-music.com/features/works/peer-gynt"
+  },
+  {
+   "kind": "text",
+   "name": "베르겐 국제 페스티벌 〈Grieg’s Gynt〉",
+   "note": "입센의 1874년 편지",
+   "url": "https://www.fib.no/en/articles/griegs-gynt"
+  },
+  {
+   "kind": "text",
+   "name": "할리우드 볼 곡 해설",
+   "note": "그리그가 친구에게 보낸 편지",
+   "url": "https://www.hollywoodbowl.com/works/peer-gynt-suite-no-1"
+  }
+ ]
+}

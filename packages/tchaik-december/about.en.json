@@ -1,0 +1,78 @@
+{
+ "format": "orchestra-about/0",
+ "lang": "en",
+ "year": 1876,
+ "lead": "The last of “The Seasons”, printed in a magazine one piece a month: a waltz for Christmastime.",
+ "what": "These piano pieces were requested by Nikolai Bernard, who published the St. Petersburg music magazine “Nouvellist”. They appeared one a month through 1876, and this waltz is the twelfth. Its Russian title is “Svyatki”, the name for the holidays from Christmas to Epiphany, when people sang, told fortunes and played games.",
+ "behind": "The monthly titles were not Tchaikovsky’s own. Bernard chose them and sent them to him, and he replied that he would follow them as they were. When he sent the first two pieces, he asked for an honest opinion on whether this kind of thing would do. The poems printed with the music also seem to have been chosen by the publisher. December has lines by Zhukovsky in which girls take off a slipper and throw it out of the gate to tell their fortunes.",
+ "listen": {
+  "performance": "maru",
+  "at": [
+   {
+    "atSec": 0,
+    "say": "A waltz that lingers a little on the first beat before it turns. Relax your shoulders and listen."
+   },
+   {
+    "atSec": 88.7,
+    "say": "The key changes, and the two hands trade short phrases like whispers."
+   },
+   {
+    "atSec": 146,
+    "say": "The right hand slides down alone, and the welcome first waltz returns."
+   }
+  ]
+ },
+ "path": [
+  {
+   "year": 1875,
+   "text": "Accepts Bernard’s request, aged thirty-five"
+  },
+  {
+   "year": 1876,
+   "text": "Printed in “Nouvellist” one piece a month from January to December"
+  },
+  {
+   "year": 1886,
+   "text": "The publisher Jurgenson buys the rights and prints it again"
+  }
+ ],
+ "near": [
+  {
+   "id": "grieg-king",
+   "year": 1875
+  }
+ ],
+ "play": [],
+ "links": [
+  {
+   "kind": "score",
+   "name": "IMSLP: The Seasons, Op. 37a",
+   "note": "This performance follows the Schirmer edition of 1909",
+   "url": "https://imslp.org/wiki/The_Seasons,_Op.37a_(Tchaikovsky,_Pyotr)"
+  },
+  {
+   "kind": "text",
+   "name": "Tchaikovsky Research: The Seasons",
+   "note": "The letters with Bernard, and the Russian titles",
+   "url": "https://en.tchaikovsky-research.net/pages/The_Seasons"
+  },
+  {
+   "kind": "text",
+   "name": "Wikipedia: The Seasons",
+   "note": "Who chose the titles and poems, and the poem for December",
+   "url": "https://en.wikipedia.org/wiki/The_Seasons_(Tchaikovsky)"
+  },
+  {
+   "kind": "text",
+   "name": "Henle preface",
+   "note": "The magazine series of 1876 and the sources of the poems",
+   "url": "https://www.henle.de/media/05/5a/fb/1690886072/0616-1690886072-sync.pdf"
+  },
+  {
+   "kind": "text",
+   "name": "Presidential Library of Russia",
+   "note": "Customs of the Svyatki holidays",
+   "url": "https://prlib.ru/en/news/2019299"
+  }
+ ]
+}

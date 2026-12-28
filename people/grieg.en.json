@@ -1,0 +1,80 @@
+{
+ "format": "orchestra-person/0",
+ "lang": "en",
+ "id": "grieg",
+ "name": {
+  "ko": "에드바르 그리그",
+  "short": "Grieg",
+  "en": "Edvard Grieg"
+ },
+ "years": [
+  1843,
+  1907
+ ],
+ "birthday": "06-15",
+ "from": "Bergen, Norway",
+ "lead": "He brought the folk songs and dances of Norway into the concert halls of Europe.",
+ "who": "The violinist Ole Bull heard him play at fifteen and persuaded his parents to send him to study in Leipzig. Back home, Grieg put his heart into short piano pieces and songs rather than large works in the German style. In later life he composed at Troldhaugen, his house by the water in Bergen.",
+ "path": [
+  {
+   "year": 1858,
+   "text": "Enters the Leipzig Conservatory"
+  },
+  {
+   "year": 1867,
+   "text": "Marries the soprano Nina Hagerup"
+  },
+  {
+   "year": 1868,
+   "text": "Writes the Piano Concerto in A minor, aged twenty-five"
+  },
+  {
+   "year": 1875,
+   "text": "Completes the music for “Peer Gynt”",
+   "piece": "grieg-king"
+  },
+  {
+   "year": 1885,
+   "text": "Moves to Troldhaugen"
+  },
+  {
+   "year": 1888,
+   "text": "Meets Tchaikovsky in Leipzig"
+  },
+  {
+   "year": 1907,
+   "text": "Dies in Bergen"
+  }
+ ],
+ "next": [
+  {
+   "name": "Morning Mood",
+   "note": "The calmest piece from the same play",
+   "orig": "Peer Gynt Suite No. 1, Op. 46: Morning Mood"
+  },
+  {
+   "name": "Piano Concerto in A minor",
+   "note": "The timpani swell and the piano comes pouring down at the opening",
+   "orig": "Piano Concerto in A Minor, Op. 16"
+  }
+ ],
+ "links": [
+  {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Edvard_Grieg"
+  },
+  {
+   "name": "Dictionary of Norwegian Biography (Norwegian)",
+   "url": "https://nbl.snl.no/Edvard_Grieg"
+  }
+ ],
+ "search": "Grieg",
+ "face": {
+  "by": {
+   "ko": "에일리프 페테르센",
+   "en": "Eilif Peterssen"
+  },
+  "year": 1891,
+  "source": "https://commons.wikimedia.org/wiki/File:Eilif_Peterssen_-_Portrait_of_the_Composer_Edvard_Grieg_-_NG.M.00396_-_National_Museum_of_Art,_Architecture_and_Design.jpg"
+ }
+}

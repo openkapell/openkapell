@@ -1,0 +1,72 @@
+{
+ "format": "orchestra-person/0",
+ "lang": "en",
+ "id": "pachelbel",
+ "name": {
+  "ko": "요한 파헬벨",
+  "short": "Pachelbel",
+  "en": "Johann Pachelbel"
+ },
+ "years": [
+  1653,
+  1706
+ ],
+ "from": "Nuremberg, Germany",
+ "lead": "He made his name at the organ and became a teacher to the Bach family.",
+ "who": "In his lifetime he was famous for organ music, not for the Canon. He learned his work at St. Stephen’s Cathedral in Vienna and was organist in Eisenach and Erfurt. In Eisenach he became friends with Bach’s father, and later he taught Bach’s eldest brother. That brother taught the young Bach, so Pachelbel was the teacher of his teacher. In the end he returned to his home town of Nuremberg and played the organ there until he died.",
+ "path": [
+  {
+   "year": 1673,
+   "text": "Works at St. Stephen’s Cathedral in Vienna"
+  },
+  {
+   "year": 1677,
+   "text": "Becomes court organist in Eisenach"
+  },
+  {
+   "year": 1678,
+   "text": "Moves to the Predigerkirche in Erfurt and works there for twelve years"
+  },
+  {
+   "year": 1695,
+   "text": "Returns home to St. Sebald in Nuremberg"
+  },
+  {
+   "year": 1706,
+   "text": "Dies in Nuremberg"
+  },
+  {
+   "year": 1919,
+   "text": "The score of the Canon is published",
+   "piece": "pachelbel-canon"
+  }
+ ],
+ "next": [
+  {
+   "name": "Chaconne in F minor",
+   "note": "An organ piece that swells darkly over a repeating bass",
+   "orig": "Chaconne in F Minor"
+  },
+  {
+   "name": "Hexachordum Apollinis",
+   "note": "Keyboard pieces, six melodies each with its own variations",
+   "orig": "Hexachordum Apollinis"
+  }
+ ],
+ "links": [
+  {
+   "name": "Museums of the City of Nuremberg",
+   "url": "https://www.nuremberg.museum/artist/show/267-pachelbel-johann"
+  },
+  {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Johann_Pachelbel"
+  },
+  {
+   "name": "EBSCO: biography",
+   "url": "https://ebsco.com/research-starters/biography/johann-pachelbel"
+  }
+ ],
+ "search": "Pachelbel",
+ "noFace": "No confirmed portrait exists. The picture often used shows someone else"
+}

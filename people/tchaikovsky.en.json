@@ -1,0 +1,108 @@
+{
+ "format": "orchestra-person/0",
+ "lang": "en",
+ "id": "tchaikovsky",
+ "name": {
+  "ko": "표트르 차이콥스키",
+  "short": "Tchaikovsky",
+  "en": "Pyotr Ilyich Tchaikovsky"
+ },
+ "years": [
+  1840,
+  1893
+ ],
+ "birthday": "05-07",
+ "from": "Votkinsk, Russia",
+ "lead": "A Russian composer who filled ballets and concertos with melodies you do not forget.",
+ "who": "After law school he worked at the Ministry of Justice, then at twenty-two entered the newly founded St. Petersburg Conservatory. After graduating he taught at the Moscow Conservatory while he composed. A wealthy patron, Nadezhda von Meck, sent him money for thirteen years, so he could give up teaching and devote himself to composing. The two agreed never to meet and only exchanged letters.",
+ "path": [
+  {
+   "year": 1859,
+   "text": "Finishes law school and joins the Ministry of Justice"
+  },
+  {
+   "year": 1862,
+   "text": "Enters the St. Petersburg Conservatory"
+  },
+  {
+   "year": 1866,
+   "text": "Moves to Moscow and begins to teach music"
+  },
+  {
+   "year": 1875,
+   "text": "Piano Concerto No. 1 is first performed in Boston"
+  },
+  {
+   "year": 1876,
+   "text": "The piano pieces “The Seasons” appear month by month in a magazine",
+   "piece": "tchaik-december"
+  },
+  {
+   "year": 1878,
+   "text": "Writes the Violin Concerto and leaves the Conservatory the same year"
+  },
+  {
+   "year": 1880,
+   "text": "Writes the “1812 Overture”"
+  },
+  {
+   "year": 1888,
+   "text": "Meets Brahms and Grieg in Leipzig"
+  },
+  {
+   "year": 1891,
+   "text": "Conducts at the opening concerts of Carnegie Hall in New York"
+  },
+  {
+   "year": 1892,
+   "text": "Conducts the “Nutcracker” Suite in March"
+  },
+  {
+   "year": 1892,
+   "text": "First performance of the ballet “The Nutcracker” in December"
+  },
+  {
+   "year": 1893,
+   "text": "Conducts the first performance of Symphony No. 6, “Pathétique”, and dies in St. Petersburg nine days later"
+  }
+ ],
+ "next": [
+  {
+   "name": "Symphony No. 6, “Pathétique”",
+   "note": "His last symphony, whose final movement fades away slowly and quietly",
+   "orig": "Symphony No. 6 in B Minor, Op. 74 “Pathétique”"
+  },
+  {
+   "name": "Serenade for Strings",
+   "note": "Written the same autumn as the 1812 Overture, but this time from the heart",
+   "orig": "Serenade for Strings in C Major, Op. 48"
+  }
+ ],
+ "links": [
+  {
+   "name": "Tchaikovsky Research: chronology",
+   "url": "https://en.tchaikovsky-research.net/pages/Chronology"
+  },
+  {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pyotr_Ilyich_Tchaikovsky"
+  },
+  {
+   "name": "JSTOR Daily: Tchaikovsky’s Patroness",
+   "url": "https://daily.jstor.org/tchaikovskys-patroness/"
+  },
+  {
+   "name": "Carnegie Hall",
+   "url": "https://carnegiehall.org/About/History/Carnegie-Hall-Icons/Pyotr-Ilyich-Tchaikovsky"
+  }
+ ],
+ "search": "Tchaikovsky",
+ "face": {
+  "by": {
+   "ko": "니콜라이 쿠즈네초프",
+   "en": "Nikolai Kuznetsov"
+  },
+  "year": 1893,
+  "source": "https://commons.wikimedia.org/wiki/File:Portr%C3%A4t_des_Komponisten_Pjotr_I._Tschaikowski_(1840-1893).jpg"
+ }
+}

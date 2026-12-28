@@ -1,0 +1,129 @@
+{
+ "format": "orchestra-package/0",
+ "id": "chopin-et1",
+ "title": {
+  "ko": "에튀드 op.10-1",
+  "en": "Étude in C Major, Op. 10 No. 1"
+ },
+ "short": {
+  "ko": "에튀드 1번",
+  "en": "Étude No. 1"
+ },
+ "composer": {
+  "id": "chopin",
+  "ko": "프레데리크 쇼팽",
+  "en": "Frédéric Chopin"
+ },
+ "season": {
+  "path": [
+   "여름"
+  ],
+  "why": "저음 울림과 거침없이 솟구치는 아르페지오가 힘차게 터진다",
+  "by": "narae"
+ },
+ "cover": {
+  "file": "cover.webp",
+  "name": "chopin-etude-10-1-maru",
+  "bg": "#0d1b2e",
+  "draw": {
+   "glow": "#1b3350",
+   "make": "star"
+  },
+  "rights": "cover"
+ },
+ "score": {
+  "id": "chopin-et1@1",
+  "grid": null,
+  "rights": "score"
+ },
+ "about": [
+  "about.en.json",
+  "about.ko.json"
+ ],
+ "appMain": "maru",
+ "performances": [
+  {
+   "id": "maru",
+   "kind": "agent",
+   "title": {
+    "ko": "마루",
+    "en": "Maru"
+   },
+   "note": {
+    "ko": "건반을 오르내리는 아르페지오",
+    "en": "Arpeggios up and down the keyboard"
+   },
+   "by": "maru",
+   "tagline": {
+    "ko": "야마하 C5",
+    "en": "Yamaha C5"
+   },
+   "legacyId": "chopin-etude-10-1-maru.mid",
+   "credit": {
+    "ko": "피아노 소리: Salamander Grand Piano V3, Alexander Holm (CC BY 3.0) · 악보: Mutopia, Roland Goretzki (Public Domain)",
+    "en": "Piano sound: Salamander Grand Piano V3, Alexander Holm (CC BY 3.0) · Score: Mutopia, Roland Goretzki (Public Domain)"
+   },
+   "audio": {
+    "main": {
+     "file": "audio/main.mp3",
+     "rights": "mix",
+     "rev": "066c7dde"
+    },
+    "small": {
+     "file": "audio/small.m4a",
+     "rights": "mix",
+     "rev": "90b2d3a2"
+    }
+   },
+   "seconds": 126.46,
+   "files": [
+    "parts.json",
+    "score.mid",
+    "story.en.json",
+    "story.ko.json"
+   ]
+  }
+ ],
+ "rights": {
+  "tables": {
+   "status": "open",
+   "license": "CC0-1.0",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-28",
+   "note": "우리가 만든 목차와 표"
+  },
+  "story": {
+   "status": "open",
+   "license": "CC-BY-4.0",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-28",
+   "note": "앱 해설과 곡 이야기"
+  },
+  "score": {
+   "status": "open",
+   "license": "Public Domain",
+   "credit": "Roland Goretzki",
+   "source": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=914",
+   "checkedAt": "2026-12-27",
+   "note": "Mutopia 914. 악보의 음을 연주로 바꿈(빠르기, 세기, 호흡은 우리가 정함)"
+  },
+  "mix": {
+   "status": "open",
+   "license": "CC-BY-3.0",
+   "credit": "Alexander Holm",
+   "source": "https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html",
+   "checkedAt": "2026-12-27",
+   "note": "Salamander Grand Piano V3. 음마다 뽑아 연주로 엮음."
+  },
+  "cover": {
+   "status": "open",
+   "license": "CC-BY-4.0",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-28",
+   "note": "악보의 음표로 그린 표지"
+  }
+ }
+}

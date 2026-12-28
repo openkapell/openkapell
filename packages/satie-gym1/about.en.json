@@ -1,0 +1,67 @@
+{
+ "format": "orchestra-about/0",
+ "lang": "en",
+ "year": 1888,
+ "lead": "A slow piano piece that empties a room with one low note and one high chord.",
+ "what": "It is the first of three pieces that walk at much the same pace. At the top Satie wrote that it should be played slowly and painfully. The left hand alternates low notes and chords, and above them the right hand slowly sets down a short melody. Nothing swells or bursts. The title comes from a festival in ancient Greece, said to have been an occasion for young men to dance.",
+ "behind": "The story goes that when Satie, aged twenty-one, first visited the Montmartre cabaret Le Chat Noir, he introduced himself as a gymnopedist. He had not even written the piece yet. About ten years later, when Satie was short of money, his friend Debussy, whose name was becoming known, arranged Nos. 1 and 3 for orchestra. The concert in Paris in February 1897 was a success, and the music became better known.",
+ "listen": {
+  "performance": "maru",
+  "at": [
+   {
+    "atSec": 0,
+    "say": "One low note, one high chord. This step goes on almost to the end."
+   },
+   {
+    "atSec": 55.4,
+    "say": "The left hand stops in one place. Only the melody above keeps rising little by little."
+   },
+   {
+    "atSec": 182.9,
+    "say": "The same path, but one note drops by a half step. That is why it ends in the dark."
+   }
+  ]
+ },
+ "path": [
+  {
+   "year": 1887,
+   "text": "Visits the cabaret Le Chat Noir in December and finds work there"
+  },
+  {
+   "year": 1888,
+   "text": "Writes the three pieces in spring, and No. 1 is printed in a magazine that summer"
+  },
+  {
+   "year": 1897,
+   "text": "Debussy’s orchestral version is first played in Paris on February 20"
+  }
+ ],
+ "near": [],
+ "play": [],
+ "links": [
+  {
+   "kind": "score",
+   "name": "Mutopia 37",
+   "note": "The score this performance was made from (public domain)",
+   "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=37"
+  },
+  {
+   "kind": "text",
+   "name": "Wikipedia: Gymnopédies",
+   "note": "When it was written and where the title comes from",
+   "url": "https://en.wikipedia.org/wiki/Gymnop%C3%A9dies"
+  },
+  {
+   "kind": "text",
+   "name": "Henle preface (German, English)",
+   "note": "Satie calling himself a gymnopedist, and Debussy’s arrangement",
+   "url": "https://www.henle.de/media/d4/79/64/1697725847/1072-1697725846-sync.pdf"
+  },
+  {
+   "kind": "text",
+   "name": "National Library of France",
+   "note": "The date the orchestral version was first played",
+   "url": "https://data.bnf.fr/13918641/claude_debussy_orchestrations__gymnopedies__no_1__satie__erik/fr.pdf"
+  }
+ ]
+}

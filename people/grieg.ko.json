@@ -1,0 +1,80 @@
+{
+ "format": "orchestra-person/0",
+ "lang": "ko",
+ "id": "grieg",
+ "name": {
+  "ko": "에드바르 그리그",
+  "short": "그리그",
+  "en": "Edvard Grieg"
+ },
+ "years": [
+  1843,
+  1907
+ ],
+ "birthday": "06-15",
+ "from": "노르웨이 베르겐",
+ "lead": "노르웨이의 민요와 춤을 유럽의 연주회장으로 가져간 작곡가입니다.",
+ "who": "바이올리니스트 올레 불이 열다섯 살 소년의 연주를 듣고 부모를 설득해 라이프치히로 유학을 보냈습니다. 돌아온 그리그는 독일식 대작보다 짧은 피아노곡과 노래에 힘을 쏟았습니다. 말년에는 베르겐 바닷가의 집 트롤하우겐에서 곡을 썼습니다.",
+ "path": [
+  {
+   "year": 1858,
+   "text": "라이프치히 음악원에 들어감"
+  },
+  {
+   "year": 1867,
+   "text": "소프라노 니나 하게루프와 결혼"
+  },
+  {
+   "year": 1868,
+   "text": "피아노 협주곡 가단조를 씀. 스물다섯 살"
+  },
+  {
+   "year": 1875,
+   "text": "〈페르 귄트〉 음악을 완성함",
+   "piece": "grieg-king"
+  },
+  {
+   "year": 1885,
+   "text": "트롤하우겐으로 이사"
+  },
+  {
+   "year": 1888,
+   "text": "라이프치히에서 차이콥스키를 만남"
+  },
+  {
+   "year": 1907,
+   "text": "베르겐에서 세상을 떠남"
+  }
+ ],
+ "next": [
+  {
+   "name": "아침의 기분",
+   "note": "같은 연극에서 가장 고요한 곡",
+   "orig": "Peer Gynt Suite No. 1, Op. 46: Morning Mood"
+  },
+  {
+   "name": "피아노 협주곡 가단조",
+   "note": "팀파니가 부풀고 피아노가 쏟아지는 첫머리",
+   "orig": "Piano Concerto in A Minor, Op. 16"
+  }
+ ],
+ "links": [
+  {
+   "name": "위키백과",
+   "url": "https://en.wikipedia.org/wiki/Edvard_Grieg"
+  },
+  {
+   "name": "노르웨이 인명사전",
+   "url": "https://nbl.snl.no/Edvard_Grieg"
+  }
+ ],
+ "search": "Grieg",
+ "face": {
+  "by": {
+   "ko": "에일리프 페테르센",
+   "en": "Eilif Peterssen"
+  },
+  "year": 1891,
+  "source": "https://commons.wikimedia.org/wiki/File:Eilif_Peterssen_-_Portrait_of_the_Composer_Edvard_Grieg_-_NG.M.00396_-_National_Museum_of_Art,_Architecture_and_Design.jpg"
+ }
+}

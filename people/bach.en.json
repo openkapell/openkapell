@@ -1,0 +1,84 @@
+{
+ "format": "orchestra-person/0",
+ "lang": "en",
+ "id": "bach",
+ "name": {
+  "ko": "요한 제바스티안 바흐",
+  "short": "Bach",
+  "en": "Johann Sebastian Bach"
+ },
+ "years": [
+  1685,
+  1750
+ ],
+ "birthday": "03-31",
+ "from": "Eisenach, Germany",
+ "lead": "He worked for churches and courts and reached the summit of Baroque music.",
+ "who": "Born into a family of musicians, he lost both parents before he was ten and grew up in the home of his eldest brother, an organist. At twenty he is said to have walked about 400 kilometers to Lübeck to hear the music of Buxtehude. In 1717, when he tried to leave the court of Weimar, he was locked up for about a month. He spent his last twenty-seven years at St. Thomas Church in Leipzig, teaching pupils and composing.",
+ "path": [
+  {
+   "year": 1703,
+   "text": "Becomes a church organist in Arnstadt"
+  },
+  {
+   "year": 1708,
+   "text": "Moves to the court of Weimar"
+  },
+  {
+   "year": 1717,
+   "text": "Becomes music director at the court of Köthen"
+  },
+  {
+   "year": 1720,
+   "text": "Thought to have written the Cello Suites around this time",
+   "piece": "bach-cello1"
+  },
+  {
+   "year": 1723,
+   "text": "Becomes cantor of St. Thomas Church in Leipzig"
+  },
+  {
+   "year": 1747,
+   "text": "Meets Frederick the Great in Potsdam and dedicates “The Musical Offering” to him"
+  },
+  {
+   "year": 1750,
+   "text": "Dies in Leipzig"
+  }
+ ],
+ "next": [
+  {
+   "name": "Goldberg Variations",
+   "note": "One quiet song that changes its shape thirty times",
+   "orig": "Goldberg-Variationen, BWV 988"
+  },
+  {
+   "name": "Concerto for Two Violins",
+   "note": "In the slow second movement, two violins lean on each other and sing",
+   "orig": "Concerto for 2 Violins in D Minor, BWV 1043"
+  }
+ ],
+ "links": [
+  {
+   "name": "Bach Archive Leipzig: timeline",
+   "url": "https://www.bach-leipzig.de/en/node/3231"
+  },
+  {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach"
+  },
+  {
+   "name": "World History Encyclopedia",
+   "url": "https://www.worldhistory.org/timeline/Johann_Sebastian_Bach"
+  }
+ ],
+ "search": "Bach",
+ "face": {
+  "by": {
+   "ko": "엘리아스 고틀로프 하우스만",
+   "en": "Elias Gottlob Haussmann"
+  },
+  "year": 1748,
+  "source": "https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach.jpg"
+ }
+}

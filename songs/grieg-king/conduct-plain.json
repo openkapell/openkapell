@@ -1,0 +1,11 @@
+{
+ "format": "orchestra-conduct/0",
+ "score": "grieg-king@1",
+ "license": "CC0-1.0",
+ "id": "grieg-king.plain",
+ "title": "지휘 없이",
+ "note": "지휘 전과 후(public/two.js)의 '지휘 전'. 빠르기 하나, 세기 하나뿐이고 표시는 없다. 악보에 적힌 짧게 끊기와 강조는 악보(score.json)에 있어 그대로 연주된다",
+ "tempo": [{ "at": "1.1", "bpm": 138 }],
+ "dynamics": [{ "at": "1.1", "db": -10 }],
+ "marks": []
+}

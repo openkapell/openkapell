@@ -1,0 +1,90 @@
+{
+ "format": "orchestra-parts/0",
+ "score": "grieg-king@1",
+ "parts": [
+  {
+   "id": "Vln. I",
+   "app": "lead_guitar"
+  },
+  {
+   "id": "Vln. II",
+   "app": "lead_guitar"
+  },
+  {
+   "id": "Vla.",
+   "app": "lead_guitar"
+  },
+  {
+   "id": "Vc.",
+   "app": "rhythm_guitar"
+  },
+  {
+   "id": "Cb.",
+   "app": "bass_guitar"
+  },
+  {
+   "id": "Picc.",
+   "app": "rock_organ"
+  },
+  {
+   "id": "Fl. 1",
+   "app": "rock_organ"
+  },
+  {
+   "id": "Fl. 2",
+   "app": "rock_organ"
+  },
+  {
+   "id": "Ob.",
+   "app": "rock_organ"
+  },
+  {
+   "id": "Cl.",
+   "app": "rock_organ"
+  },
+  {
+   "id": "Bsn. 1",
+   "app": "muted_guitar"
+  },
+  {
+   "id": "Bsn. 2",
+   "app": "muted_guitar"
+  },
+  {
+   "id": "Hn. 1-2",
+   "app": "horn"
+  },
+  {
+   "id": "Hn. 3-4",
+   "app": "horn"
+  },
+  {
+   "id": "Tpt.",
+   "app": "trumpet"
+  },
+  {
+   "id": "Tbn. 1-2",
+   "app": "trombone"
+  },
+  {
+   "id": "Tbn. 3",
+   "app": "trombone"
+  },
+  {
+   "id": "Tba.",
+   "app": "tuba"
+  },
+  {
+   "id": "Timp.",
+   "app": "drum_kit"
+  },
+  {
+   "id": "Cym.",
+   "app": "drum_kit"
+  },
+  {
+   "id": "B.D.",
+   "app": "drum_kit"
+  }
+ ]
+}

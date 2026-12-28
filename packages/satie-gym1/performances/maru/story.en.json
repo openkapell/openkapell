@@ -1,0 +1,31 @@
+{
+ "format": "orchestra-story/0",
+ "lang": "en",
+ "entries": [
+  {
+   "atSec": 0,
+   "title": "Two chords · An empty room",
+   "body": "One low note, one high chord. These two steps go on almost to the end. At the top of the score Satie wrote “slow and painful”. It is less like music that says it is sad than like sitting by a window without a word."
+  },
+  {
+   "atSec": 11.4,
+   "title": "The first melody · Notes that settle slowly",
+   "body": "The melody rises once, then settles slowly, as if coming down a staircase. Then it stays on one note for four bars. What fills the empty space is the sound fading into the distance."
+  },
+  {
+   "atSec": 55.4,
+   "title": "A shaded passage · A floor that does not move",
+   "body": "The low note of the left hand stops in one place. Above it the melody rises little by little, but the floor does not follow. This is where the heart of the piece is shaken the most."
+  },
+  {
+   "atSec": 102.6,
+   "title": "Back to the beginning · The same path once more",
+   "body": "It walks the path again from the beginning. The notes are almost the same, but because we have been this way before, I play it a little more softly."
+  },
+  {
+   "atSec": 182.9,
+   "title": "A different ending · The moment the light slips away",
+   "body": "At the same place as the first time, one note drops by a half step and the path divides. A piece that seemed about to end brightly closes quietly on a dark chord."
+  }
+ ]
+}

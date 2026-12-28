@@ -1,0 +1,108 @@
+{
+ "format": "orchestra-person/0",
+ "lang": "ko",
+ "id": "tchaikovsky",
+ "name": {
+  "ko": "표트르 차이콥스키",
+  "short": "차이콥스키",
+  "en": "Pyotr Ilyich Tchaikovsky"
+ },
+ "years": [
+  1840,
+  1893
+ ],
+ "birthday": "05-07",
+ "from": "러시아 봇킨스크",
+ "lead": "한 번 들으면 잊기 어려운 가락으로 발레와 협주곡을 쓴 러시아 작곡가입니다.",
+ "who": "법률학교를 나와 법무부에서 일하다가, 스물두 살에 새로 생긴 상트페테르부르크 음악원에 들어갔습니다. 졸업한 뒤에는 모스크바 음악원에서 가르치며 곡을 썼습니다. 부유한 후원자 나데즈다 폰 메크가 열세 해 동안 돈을 보내 준 덕분에, 가르치는 일을 그만두고 작곡에만 매달릴 수 있었습니다. 두 사람은 만나지 않기로 약속하고 편지만 주고받았습니다.",
+ "path": [
+  {
+   "year": 1859,
+   "text": "법률학교를 마치고 법무부에 들어감"
+  },
+  {
+   "year": 1862,
+   "text": "상트페테르부르크 음악원에 들어감"
+  },
+  {
+   "year": 1866,
+   "text": "모스크바로 옮겨 음악을 가르치기 시작함"
+  },
+  {
+   "year": 1875,
+   "text": "피아노 협주곡 1번이 보스턴에서 처음 연주됨"
+  },
+  {
+   "year": 1876,
+   "text": "피아노곡집 〈사계〉가 잡지에 다달이 실림",
+   "piece": "tchaik-december"
+  },
+  {
+   "year": 1878,
+   "text": "바이올린 협주곡을 쓰고, 그해 음악원을 그만둠"
+  },
+  {
+   "year": 1880,
+   "text": "〈1812년 서곡〉을 씀"
+  },
+  {
+   "year": 1888,
+   "text": "라이프치히에서 브람스와 그리그를 만남"
+  },
+  {
+   "year": 1891,
+   "text": "뉴욕 카네기홀이 문을 여는 음악회에서 지휘함"
+  },
+  {
+   "year": 1892,
+   "text": "3월에 〈호두까기 인형〉 모음곡을 지휘함"
+  },
+  {
+   "year": 1892,
+   "text": "12월에 발레 〈호두까기 인형〉 첫 공연"
+  },
+  {
+   "year": 1893,
+   "text": "교향곡 6번 〈비창〉을 처음 지휘하고 아흐레 뒤 상트페테르부르크에서 세상을 떠남"
+  }
+ ],
+ "next": [
+  {
+   "name": "교향곡 6번 〈비창〉",
+   "note": "마지막 악장이 느리고 고요하게 사라지는 마지막 교향곡",
+   "orig": "Symphony No. 6 in B Minor, Op. 74 “Pathétique”"
+  },
+  {
+   "name": "현을 위한 세레나데",
+   "note": "1812년 서곡과 같은 가을에, 이번에는 마음에서 우러나 쓴 곡",
+   "orig": "Serenade for Strings in C Major, Op. 48"
+  }
+ ],
+ "links": [
+  {
+   "name": "Tchaikovsky Research 연표",
+   "url": "https://en.tchaikovsky-research.net/pages/Chronology"
+  },
+  {
+   "name": "위키백과",
+   "url": "https://en.wikipedia.org/wiki/Pyotr_Ilyich_Tchaikovsky"
+  },
+  {
+   "name": "JSTOR Daily 〈차이콥스키의 후원자〉",
+   "url": "https://daily.jstor.org/tchaikovskys-patroness/"
+  },
+  {
+   "name": "카네기홀",
+   "url": "https://carnegiehall.org/About/History/Carnegie-Hall-Icons/Pyotr-Ilyich-Tchaikovsky"
+  }
+ ],
+ "search": "Tchaikovsky",
+ "face": {
+  "by": {
+   "ko": "니콜라이 쿠즈네초프",
+   "en": "Nikolai Kuznetsov"
+  },
+  "year": 1893,
+  "source": "https://commons.wikimedia.org/wiki/File:Portr%C3%A4t_des_Komponisten_Pjotr_I._Tschaikowski_(1840-1893).jpg"
+ }
+}

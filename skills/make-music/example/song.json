@@ -1,0 +1,15 @@
+{
+ "id": "ode-to-joy",
+ "title": { "ko": "환희의 송가", "en": "Ode to Joy" },
+ "short": "환희의 송가",
+ "composer": { "id": "beethoven", "ko": "루트비히 판 베토벤", "short": "베토벤", "en": "Ludwig van Beethoven", "years": [1770, 1827] },
+ "season": { "path": ["봄"], "why": "한 걸음씩 오르내리는 밝은 가락이 끝으로 갈수록 환해진다" },
+ "performance": { "id": "example", "title": "보기", "note": "바이올린, 첼로, 피아노의 짧은 연주", "tagline": "피아노 삼중주" },
+ "score": { "status": "open", "license": "Public Domain", "credit": "베토벤의 가락을 직접 적음", "creditEn": "Beethoven's melody, written out by hand", "source": "널리 알려진 가락을 직접 적음", "note": "받침 화음은 새로 붙임" },
+ "cover": { "bg": "#17324a", "hi": "#ffe2a0", "lo": "#5f8fae" },
+ "story": [
+  { "atSec": 0, "title": "첫 가락 · 조심스러운 첫걸음", "body": "바이올린이 바로 옆 음으로만 걸으며 가락을 시작합니다. 첼로는 긴 음으로 바닥을 놓고, 피아노는 화음을 낮은 쪽과 높은 쪽으로 나누어 짚습니다." },
+  { "atSec": 20.0, "title": "가운데 · 숨을 낮추다", "body": "가락이 짧게 오르내리며 조금 작아집니다. 마지막에 뚝 떨어지는 낮은 음이 다음 줄을 기다리게 합니다." },
+  { "atSec": 30.0, "title": "다시 첫 가락 · 활짝 펴다", "body": "처음의 가락이 가장 큰 소리로 돌아옵니다. 마지막 두 마디에서 세 악기가 함께 천천히 걸음을 멈춥니다." }
+ ]
+}

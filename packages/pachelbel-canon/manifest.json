@@ -1,0 +1,152 @@
+{
+ "format": "orchestra-package/0",
+ "id": "pachelbel-canon",
+ "title": {
+  "ko": "캐논 D장조",
+  "en": "Canon in D Major"
+ },
+ "short": {
+  "ko": "캐논",
+  "en": "Canon"
+ },
+ "composer": {
+  "id": "pachelbel",
+  "ko": "요한 파헬벨",
+  "en": "Johann Pachelbel"
+ },
+ "season": {
+  "path": [
+   "봄"
+  ],
+  "why": "낮은 반주에서 시작해 성부가 포개지며 따뜻하게 피어난다",
+  "by": "narae"
+ },
+ "themes": [
+  "strings"
+ ],
+ "cover": {
+  "file": "cover.webp",
+  "name": "pachelbel-canon-maru",
+  "bg": "#1a1430",
+  "draw": {
+   "glow": "#33265c",
+   "make": "rounds"
+  },
+  "rights": "cover"
+ },
+ "score": {
+  "id": "pachelbel-canon@1",
+  "grid": null,
+  "rights": "score"
+ },
+ "about": [
+  "about.en.json",
+  "about.ko.json"
+ ],
+ "appMain": "maru",
+ "performances": [
+  {
+   "id": "maru",
+   "kind": "agent",
+   "title": {
+    "ko": "마루",
+    "en": "Maru"
+   },
+   "note": {
+    "ko": "세 바이올린의 돌림노래",
+    "en": "A round for three violins"
+   },
+   "by": "maru",
+   "tagline": {
+    "ko": "현악 합주 · 하프시코드",
+    "en": "Strings · Harpsichord"
+   },
+   "legacyId": "pachelbel-canon-maru.mid",
+   "credit": {
+    "ko": "소리: MuseScore_General (MIT) · 악보: Mutopia 2047, Michael Fischer v. Mollard (CC BY 4.0)",
+    "en": "Sound: MuseScore_General (MIT) · Score: Mutopia 2047, Michael Fischer v. Mollard (CC BY 4.0)"
+   },
+   "audio": {
+    "main": {
+     "file": "audio/main.mp3",
+     "rights": "mix",
+     "rev": "5681ddc4"
+    },
+    "small": {
+     "file": "audio/small.m4a",
+     "rights": "mix",
+     "rev": "cf8ada3c"
+    },
+    "solo": {
+     "dir": "audio/solo",
+     "rights": "solo",
+     "rev": {
+      "cello": "40656fb9",
+      "contrabass": "30f0ba52",
+      "harpsichord": "95a29954",
+      "strings_ens": "92c4dc34",
+      "violin1": "0356cd6a",
+      "violin2": "fea8ae83"
+     }
+    }
+   },
+   "seconds": 256.32,
+   "files": [
+    "parts.json",
+    "score.mid",
+    "story.en.json",
+    "story.ko.json"
+   ]
+  }
+ ],
+ "rights": {
+  "tables": {
+   "status": "open",
+   "license": "CC0-1.0",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-28",
+   "note": "우리가 만든 목차와 표"
+  },
+  "story": {
+   "status": "open",
+   "license": "CC-BY-4.0",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-28",
+   "note": "앱 해설과 곡 이야기"
+  },
+  "score": {
+   "status": "open",
+   "license": "CC-BY-4.0",
+   "credit": "Michael Fischer v. Mollard",
+   "source": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2047",
+   "checkedAt": "2026-12-27",
+   "note": "Mutopia 2047. 악보의 음을 연주로 바꿈(빠르기, 세기, 호흡은 우리가 정함)"
+  },
+  "mix": {
+   "status": "open",
+   "license": "MIT",
+   "credit": "Frank Wen, Michael Cowgill, S. Christian Collins, Ethan Winer, Michael Schorsch",
+   "source": "https://ftp.osuosl.org/pub/musescore/soundfont/MuseScore_General/MuseScore_General_License.md",
+   "checkedAt": "2026-12-27",
+   "note": "MuseScore_General."
+  },
+  "solo": {
+   "status": "open",
+   "license": "MIT",
+   "credit": "Frank Wen, Michael Cowgill, S. Christian Collins, Ethan Winer, Michael Schorsch",
+   "source": "https://ftp.osuosl.org/pub/musescore/soundfont/MuseScore_General/MuseScore_General_License.md",
+   "checkedAt": "2026-12-27",
+   "note": "MuseScore_General. 완성본을 줄이고 한 악기를 앞세움"
+  },
+  "cover": {
+   "status": "open",
+   "license": "CC-BY-4.0",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-28",
+   "note": "악보의 음표로 그린 표지"
+  }
+ }
+}

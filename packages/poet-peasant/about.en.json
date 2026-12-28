@@ -1,0 +1,73 @@
+{
+ "format": "orchestra-about/0",
+ "lang": "en",
+ "year": 1846,
+ "lead": "Music to open a theater: it begins with a slow cello song and ends in dancing and a headlong run.",
+ "what": "This is the overture, played before the curtain rises, from the music for “Poet and Peasant”, a comedy by the Viennese writer Karl Elmar. The brass quietly raise the curtain, and the cello sings like a poet over the waves of the harp. Then storm clouds suddenly gather, running passages take turns with a little waltz, and it all ends in high spirits.",
+ "behind": "Suppé had already used this overture for two other plays, and neither time did it catch on. Only the third time, with “Poet and Peasant”, was it a great success. Short of money, he sold the rights cheaply to Joseph Aibl, a publisher in Munich. Aibl printed and sold more than fifty arrangements, even one for four people at two pianos. The play itself is now almost forgotten.",
+ "listen": {
+  "performance": "maru",
+  "at": [
+   {
+    "atSec": 63,
+    "say": "A lone cello sings above the harp. This is the most famous passage."
+   },
+   {
+    "atSec": 218.2,
+    "say": "Just as your ears settle into the quiet song, it startles them."
+   },
+   {
+    "atSec": 327.2,
+    "say": "A dance breaks out in the fields. This waltz comes back once more later."
+   }
+  ]
+ },
+ "path": [
+  {
+   "year": 1845,
+   "text": "Moves to the Theater an der Wien to conduct and compose"
+  },
+  {
+   "year": 1846,
+   "text": "First performed with the play in Vienna on August 24, when he was twenty-seven"
+  },
+  {
+   "year": 1900,
+   "text": "An operetta called “Poet and Peasant” is put together from Suppé’s music"
+  }
+ ],
+ "near": [],
+ "play": [],
+ "links": [
+  {
+   "kind": "score",
+   "name": "IMSLP: Dichter und Bauer",
+   "note": "The full score engraved by Jawher Matmati, used for this performance",
+   "url": "https://cn.imslp.org/wiki/Dichter_und_Bauer_(Supp%C3%A9%2C_Franz_von)"
+  },
+  {
+   "kind": "text",
+   "name": "Wikipedia: Poet and Peasant",
+   "note": "From music for a play to an operetta",
+   "url": "https://en.wikipedia.org/wiki/Poet_and_Peasant"
+  },
+  {
+   "kind": "text",
+   "name": "Pittsburgh Cultural Trust program note",
+   "note": "The first performance in Vienna",
+   "url": "https://assets.culturaldistrict.org/culturaldistrict/system/assets/8185/original/Franz_von_Supp%C3%A9.pdf"
+  },
+  {
+   "kind": "text",
+   "name": "Wikipedia: Dichter und Bauer (German)",
+   "note": "The two earlier plays, and the rights sold cheaply",
+   "url": "https://de.wikipedia.org/wiki/Dichter_und_Bauer"
+  },
+  {
+   "kind": "text",
+   "name": "Suppé website (German)",
+   "note": "An overture that succeeded only the third time",
+   "url": "https://www.f-v-su.de/dichter_bauer"
+  }
+ ]
+}

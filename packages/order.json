@@ -1,0 +1,24 @@
+{
+ "format": "orchestra-order/0",
+ "albums": [
+  "pachelbel-canon",
+  "bach-cello1",
+  "satie-gym1",
+  "chopin-et1",
+  "grieg-king",
+  "poet-peasant",
+  "tchaik-december",
+  "auld-lang-syne"
+ ],
+ "composers": [
+  "pachelbel",
+  "bach",
+  "burns",
+  "chopin",
+  "suppe",
+  "tchaikovsky",
+  "grieg",
+  "satie"
+ ],
+ "off": []
+}

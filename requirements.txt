@@ -1,0 +1,8 @@
+# 듣기만 할 때는 필요 없습니다. 곡을 만들거나 고칠 때 씁니다
+numpy
+mido
+pillow
+# 실제 연주를 악보에 맞추기(scripts/align_dtw.py)와 음향 점검(tools/inspect-song.py)
+scipy
+librosa
+soundfile

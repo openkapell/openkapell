@@ -1,0 +1,175 @@
+{
+ "format": "orchestra-package/0",
+ "id": "poet-peasant",
+ "title": {
+  "ko": "시인과 농부 서곡",
+  "en": "Dichter und Bauer (Poet and Peasant): Overture"
+ },
+ "short": {
+  "ko": "시인과 농부",
+  "en": "Poet and Peasant"
+ },
+ "composer": {
+  "id": "suppe",
+  "ko": "프란츠 폰 주페",
+  "en": "Franz von Suppé"
+ },
+ "season": {
+  "path": [
+   "겨울",
+   "봄",
+   "여름"
+  ],
+  "why": "장중한 서주에서 경쾌한 왈츠를 거쳐 활기찬 질주와 대단원으로 터진다",
+  "by": "narae"
+ },
+ "cover": {
+  "file": "cover.webp",
+  "name": "suppe-poet-and-peasant-maru-ring",
+  "bg": "#b9c79c",
+  "draw": {
+   "c": {
+    "s": "#24463a",
+    "b": "#b5482a",
+    "w": "#6d7f2f",
+    "p": "#fbf6e3",
+    "solo": "#7a2433",
+    "harp": "#fbf6e3"
+   },
+   "fat": {
+    "solo_cello": 1.7
+   },
+   "w": 2.6,
+   "a": 0.66
+  },
+  "rights": "cover"
+ },
+ "score": {
+  "id": "poet-peasant@1",
+  "grid": null,
+  "rights": "score"
+ },
+ "about": [
+  "about.en.json",
+  "about.ko.json"
+ ],
+ "appMain": "maru",
+ "performances": [
+  {
+   "id": "maru",
+   "kind": "agent",
+   "title": {
+    "ko": "마루",
+    "en": "Maru"
+   },
+   "note": {
+    "ko": "첼로 독주 · 하프",
+    "en": "Cello solo · Harp"
+   },
+   "by": "maru",
+   "tagline": {
+    "ko": "원전 편성",
+    "en": "Original scoring"
+   },
+   "legacyId": "suppe-poet-and-peasant-maru.mid",
+   "credit": {
+    "ko": "소리: MuseScore_General (MIT) · 악보: Jawher Matmati 조판 총보 (CC BY 3.0)",
+    "en": "Sound: MuseScore_General (MIT) · Score: full score engraved by Jawher Matmati (CC BY 3.0)"
+   },
+   "audio": {
+    "main": {
+     "file": "audio/main.mp3",
+     "rights": "mix",
+     "rev": "86b19130"
+    },
+    "small": {
+     "file": "audio/small.m4a",
+     "rights": "mix",
+     "rev": "548f3a2a"
+    },
+    "solo": {
+     "dir": "audio/solo",
+     "rights": "solo",
+     "rev": {
+      "bass_drum": "460798d0",
+      "bassoon": "72c8300b",
+      "cello": "d03b2b38",
+      "clarinet": "e3a7f685",
+      "contrabass": "d91e3cfd",
+      "cymbals": "dd9b1d66",
+      "flute": "01ad4a22",
+      "harp": "f439179f",
+      "horn": "cf4b9449",
+      "oboe": "d76054de",
+      "piccolo": "a930cf4e",
+      "solo_cello": "bc2d9c62",
+      "timpani": "b5c2a1b5",
+      "trombone": "50bbdf3b",
+      "trumpet": "209b69ad",
+      "tuba": "24167ae6",
+      "viola": "628286a4",
+      "violin1": "e498442e",
+      "violin2": "3b719dfe"
+     }
+    }
+   },
+   "seconds": 597.12,
+   "files": [
+    "parts.json",
+    "score.mid",
+    "story.en.json",
+    "story.ko.json"
+   ]
+  }
+ ],
+ "rights": {
+  "tables": {
+   "status": "open",
+   "license": "CC0-1.0",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-28",
+   "note": "우리가 만든 목차와 표"
+  },
+  "story": {
+   "status": "open",
+   "license": "CC-BY-4.0",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-28",
+   "note": "앱 해설과 곡 이야기"
+  },
+  "score": {
+   "status": "open",
+   "license": "CC-BY-3.0",
+   "credit": "Jawher Matmati",
+   "source": "https://imslp.org/wiki/Dichter_und_Bauer_(Suppé,_Franz_von)",
+   "checkedAt": "2026-12-27",
+   "note": "IMSLP #38740. 악보의 음을 연주로 바꿈(빠르기, 세기, 호흡은 우리가 정함)"
+  },
+  "mix": {
+   "status": "open",
+   "license": "MIT",
+   "credit": "Frank Wen, Michael Cowgill, S. Christian Collins, Ethan Winer, Michael Schorsch",
+   "source": "https://ftp.osuosl.org/pub/musescore/soundfont/MuseScore_General/MuseScore_General_License.md",
+   "checkedAt": "2026-12-27",
+   "note": "MuseScore_General."
+  },
+  "solo": {
+   "status": "open",
+   "license": "MIT",
+   "credit": "Frank Wen, Michael Cowgill, S. Christian Collins, Ethan Winer, Michael Schorsch",
+   "source": "https://ftp.osuosl.org/pub/musescore/soundfont/MuseScore_General/MuseScore_General_License.md",
+   "checkedAt": "2026-12-27",
+   "note": "MuseScore_General. 완성본을 줄이고 한 악기를 앞세움"
+  },
+  "cover": {
+   "status": "open",
+   "license": "CC-BY-4.0",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-28",
+   "note": "악보의 음표로 그린 표지"
+  }
+ }
+}

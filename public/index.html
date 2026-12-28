@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <script src="/lang.js?v=20261228z1"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title data-en="OpenKapell">오픈카펠</title>
+  <meta name="theme-color" content="#0f1117" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="오픈카펠" data-en-content="OpenKapell" />
+  <link rel="apple-touch-icon" href="/icon-180.png?v=20261227a" />
+  <link rel="icon" href="/icon-180.png?v=20261227a" />
+  <link rel="manifest" href="/manifest.json" data-en-href="/manifest.en.json" />
+  <link rel="stylesheet" href="/app.css?v=20261228z1" />
+</head>
+<body data-layout="phone">
+  <noscript>오픈카펠은 자바스크립트를 켜야 열립니다. 브라우저 설정에서 켠 뒤 다시 열어 주세요.<br />OpenKapell needs JavaScript. Turn it on in your browser settings and open this page again.</noscript>
+  <script src="/ready.js?v=20261228z1"></script>
+  <audio id="main-audio" preload="auto"></audio>
+  <audio id="sample-audio" preload="none"></audio>
+
+  <div id="app">
+    <aside id="rail" aria-label="음악 고르기" data-en-label="Choose music"></aside>
+
+    <section id="stage-col" aria-label="오케스트라" data-en-label="Orchestra">
+      <header id="head">
+        <button id="lib-btn" type="button" data-act="open-library" aria-label="음악 화면으로" data-en-label="Go to the music screen"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M13.500 4.500L7 11l6.500 6.500"/></svg></button>
+        <button id="title-btn" type="button" data-act="now-info">
+          <img id="title-cover" alt="" />
+          <span class="t"><span id="title-name" data-en="Loading">불러오는 중</span><span id="title-sub"></span></span>
+        </button>
+        <div id="style-seg" class="seg" role="group" aria-label="악보 모양" data-en-label="Views">
+          <button type="button" data-act="style" data-v="note" data-en="Notes">음표</button>
+          <button type="button" data-act="style" data-v="bar" data-en="Bars">막대</button>
+          <button type="button" data-act="style" data-v="ring" data-en="Circle">원</button>
+          <button type="button" data-act="style" data-v="fall" data-en="Scenery">풍경</button>
+          <button type="button" data-act="style" data-v="jacket" data-en="Cover">표지</button>
+        </div>
+        <div id="ver-seg" class="vers-seg" role="group" aria-label="버전 고르기" hidden data-en-label="Versions"></div>
+      </header>
+      <div id="pkg-bar" role="status" hidden></div>
+      <canvas id="stream" role="img" aria-label="다가오는 음표. 누르면 그 순간으로 이동" data-en-label="Notes on their way. Press to jump to that moment"></canvas>
+      <div id="ring-seg" class="seg" role="group" aria-label="원이 흐르는 방향" hidden data-en-label="Direction of the circle">
+        <button type="button" data-act="style" data-v="spiral" data-en="Inward">안으로</button>
+        <button type="button" data-act="style" data-v="circle" data-en="Outward">밖으로</button>
+      </div>
+      <div id="scene-seg" class="seg" role="group" aria-label="풍경 고르기" hidden data-en-label="Choose scenery"></div>
+      <button id="ask-btn" type="button" data-act="ask" hidden></button>
+      <button id="clip-btn" type="button" data-act="clip" hidden></button>
+      <button id="full-btn" type="button" data-act="full" aria-label="풀스크린으로 보기" data-en-label="Full screen"><svg viewBox="0 0 20 20"><path d="M3 7.5V3h4.5M12.5 3H17v4.5M17 12.5V17h-4.5M7.5 17H3v-4.5"/></svg></button>
+      <button id="full-tap" type="button" data-act="full-tap" aria-label="단추 보이기 또는 숨기기" data-en-label="Show or hide the buttons"></button>
+      <div id="stage" role="group" aria-label="오케스트라 무대" data-en-label="Orchestra stage"></div>
+      <div id="full-ui" hidden>
+        <div id="full-cap"></div>
+        <div id="full-names" role="group" aria-label="지금 울리는 악기" data-en-label="Instruments playing now"></div>
+        <div id="full-scenes" class="seg" role="group" aria-label="풍경 고르기" data-en-label="Choose scenery"></div>
+        <div id="full-top">
+          <span class="t"><span id="f-title"></span><span id="f-sub"></span></span>
+          <div id="full-vers" class="vers-seg" role="group" aria-label="버전 고르기" hidden data-en-label="Versions"></div>
+          <div id="full-seg" class="seg" role="group" aria-label="악보 모양" data-en-label="Views">
+            <button type="button" data-act="style" data-v="note" data-en="Notes">음표</button>
+            <button type="button" data-act="style" data-v="bar" data-en="Bars">막대</button>
+            <button type="button" data-act="style" data-v="ring" data-en="Circle">원</button>
+            <button type="button" data-act="style" data-v="fall" data-en="Scenery">풍경</button>
+            <button type="button" data-act="style" data-v="jacket" data-en="Cover">표지</button>
+          </div>
+          <div id="full-kind" class="seg" role="group" aria-label="전체 화면 모양" data-en-label="Full screen layout"><button type="button" data-act="full-kind" data-v="stage" aria-pressed="true" data-en="Stage only">무대만</button><button type="button" data-act="full-kind" data-v="side" aria-pressed="false" data-en="With the guide">해설과 함께</button></div>
+          <button id="f-exit" type="button" data-act="full-exit" aria-label="풀스크린 나가기" data-en-label="Leave full screen"><svg viewBox="0 0 20 20"><path d="M7.5 3v4.5H3M12.5 3v4.5H17M7.5 17v-4.5H3M12.5 17v-4.5H17"/></svg></button>
+        </div>
+        <div id="full-list" role="dialog" aria-label="재생 목록" hidden data-en-label="Queue"><div class="hd"><h2 data-en="Queue">재생 목록</h2><button class="link" type="button" data-act="full-list" data-en="Close">닫기</button></div><div id="full-list-in"></div></div>
+        <div id="full-bot">
+          <button id="f-shuf" type="button" data-act="shuffle" aria-label="섞어 듣기" data-en-label="Shuffle"><svg viewBox="0 0 22 22"><path d="M3 7h3.200c1.600 0 2.700.8 3.600 2.200l2.600 4.100c.9 1.400 2 2.200 3.600 2.200H19M16.600 13l2.400 2.500-2.400 2.500M3 15.500h3.200c1.600 0 2.700-.8 3.600-2.200M12.400 9.200c.9-1.400 2-2.200 3.600-2.200H19M16.600 4.500L19 7l-2.400 2.500"/></svg></button>
+          <button class="ic" type="button" data-act="prev" aria-label="앞 곡" data-en-label="Previous piece"><svg viewBox="0 0 26 26"><path class="f" d="M20 6v14L10 13z"/><path d="M6 6v14"/></svg></button>
+          <button id="f-play" type="button" data-act="play" aria-label="재생" data-en-label="Play"><svg viewBox="0 0 28 28"><path id="fplay-path" d="M9 5.5v17l14-8.5z"/></svg></button>
+          <button class="ic" type="button" data-act="next" aria-label="다음 곡" data-en-label="Next piece"><svg viewBox="0 0 26 26"><path class="f" d="M6 6v14l10-7z"/><path d="M20 6v14"/></svg></button>
+          <button id="f-rep" type="button" data-act="repeat" aria-label="반복" data-en-label="Repeat"><svg viewBox="0 0 22 22"><path d="M4 11V9.500A3.500 3.500 0 0 1 7.500 6H18M15.600 3.500L18 6l-2.400 2.500M18 11v1.500a3.500 3.500 0 0 1-3.500 3.500H4M6.400 18.500L4 16l2.400-2.500"/></svg></button>
+          <span id="f-now" class="num">0:00</span><input id="f-seek" type="range" min="0" max="1" step="1" value="0" aria-label="곡 전체 흐름" data-en-label="The whole piece" /><span id="f-end" class="num">0:00</span>
+          <button id="f-mark" class="ic" type="button" data-act="mark" aria-label="방금 들은 곳 표시" data-en-label="Mark what you just heard"><svg viewBox="0 0 22 22"><path d="M15.500 4.800C12.500 2.800 7.300 3.400 4.900 7c-2.500 3.900-.8 9 3.700 10.600 4.600 1.600 9.300-1.300 9.900-5.900.5-3.600-1.800-6.800-5.300-7.700"/></svg></button>
+          <button id="f-list" class="ic" type="button" data-act="full-list" aria-label="재생 목록" aria-expanded="false" data-en-label="Queue"><svg viewBox="0 0 22 22"><path d="M4 6h9M4 11h9M4 16h6M15.500 9.500v7l5-3.500z"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <section id="side" aria-label="해설과 메모" data-en-label="Guide and memos">
+      <div id="now-card"></div>
+      <div id="inst-card" hidden></div>
+      <div id="notes"></div>
+    </section>
+
+    <footer id="foot">
+      <div id="map-wrap"><canvas id="map" role="slider" tabindex="0" aria-label="곡 전체 흐름. 누르면 그 순간으로 이동" aria-valuemin="0" data-en-label="The whole piece. Press to jump to that moment"></canvas></div>
+      <span id="t-now">0:00</span><span id="t-end">0:00</span>
+      <button id="b-shuf" class="pc" type="button" data-act="shuffle" aria-label="섞어 듣기" data-en-label="Shuffle"><svg viewBox="0 0 22 22"><path d="M3 7h3.200c1.600 0 2.700.8 3.600 2.200l2.600 4.100c.9 1.400 2 2.200 3.600 2.200H19M16.600 13l2.400 2.500-2.400 2.500M3 15.500h3.200c1.600 0 2.700-.8 3.600-2.200M12.400 9.200c.9-1.400 2-2.200 3.600-2.200H19M16.600 4.500L19 7l-2.400 2.500"/></svg></button>
+      <button id="b-prev" class="ic" type="button" data-act="prev" aria-label="앞 곡" data-en-label="Previous piece"><svg viewBox="0 0 26 26"><path class="f" d="M20 6v14L10 13z"/><path d="M6 6v14"/></svg></button>
+      <button id="b-play" type="button" data-act="play" aria-label="재생" data-en-label="Play"><svg viewBox="0 0 28 28"><path id="play-path" d="M9 5.5v17l14-8.5z"/></svg></button>
+      <button id="b-next" class="ic" type="button" data-act="next" aria-label="다음 곡" data-en-label="Next piece"><svg viewBox="0 0 26 26"><path class="f" d="M6 6v14l10-7z"/><path d="M20 6v14"/></svg></button>
+      <button id="b-rep" class="pc" type="button" data-act="repeat" aria-label="반복" data-en-label="Repeat"><svg viewBox="0 0 22 22"><path d="M4 11V9.500A3.500 3.500 0 0 1 7.500 6H18M15.600 3.500L18 6l-2.400 2.500M18 11v1.500a3.500 3.500 0 0 1-3.500 3.500H4M6.400 18.500L4 16l2.400-2.500"/></svg></button>
+      <button id="b-tiny" class="pc" type="button" data-act="tiny" aria-label="작은 창으로 표지만 보기" title="작은 창으로 표지만 보기" aria-pressed="false" hidden data-en-label="Show only the cover in a small window" data-en-title="Show only the cover in a small window"><svg viewBox="0 0 22 22"><path d="M19 10V6.500A1.500 1.500 0 0 0 17.500 5h-13A1.500 1.500 0 0 0 3 6.500v9A1.500 1.500 0 0 0 4.500 17H10"/><rect x="12.500" y="12.500" width="7.500" height="6.500" rx="1.200"/></svg></button>
+      <div id="foot-tabs">
+        <button id="b-like" class="nav" type="button" data-act="like-now" aria-label="즐겨찾기에 넣기" data-en-label="Add to favorites" data-en="Favorites"><svg viewBox="0 0 22 22"><path d="M11 18.6C5.6 15 3 12 3 8.7 3 6.2 4.9 4.4 7.100 4.400c1.600 0 3 .9 3.900 2.400.9-1.500 2.300-2.400 3.900-2.400 2.200 0 4.100 1.800 4.100 4.300 0 3.300-2.600 6.300-8 9.900z"/></svg>즐겨찾기</button>
+        <button id="b-memo" class="nav" type="button" data-act="marks" data-en="Memos"><svg viewBox="0 0 22 22"><path d="M4 18l1-4L15 4l3 3L8 17z"/></svg>메모<em id="memo-n" hidden></em></button>
+        <button id="b-mark" class="nav" type="button" data-act="mark" aria-label="방금 들은 곳 표시" data-en-label="Mark what you just heard" data-en="Mark"><svg viewBox="0 0 22 22"><path d="M15.500 4.800C12.500 2.800 7.300 3.400 4.900 7c-2.500 3.900-.8 9 3.700 10.600 4.600 1.600 9.300-1.300 9.900-5.900.5-3.600-1.800-6.800-5.300-7.700"/></svg>표시</button>
+        <button id="b-story" class="nav" type="button" data-act="open-notes" data-v="story" data-en="Guide"><svg viewBox="0 0 22 22"><path d="M4 6h14M4 11h14M4 16h9"/></svg>해설</button>
+        <button id="b-queue" class="nav" type="button" data-act="open-notes" data-v="next" data-en="Queue"><svg viewBox="0 0 22 22"><path d="M4 6h9M4 11h9M4 16h6M15.500 9.500v7l5-3.500z"/></svg>재생 목록</button>
+      </div>
+    </footer>
+  </div>
+
+  <form id="ask-box" role="dialog" aria-label="받는 사람" hidden data-en-label="Who it is for"></form>
+  <dialog id="clip-box" aria-label="영상 받기" data-en-label="Get a video"></dialog>
+  <div id="sheet-lib" class="sheet" role="dialog" aria-modal="true" aria-label="음악 고르기" hidden data-en-label="Choose music"></div>
+  <div id="sheet-cmp" class="sheet" role="dialog" aria-modal="true" aria-label="버전 비교" hidden data-en-label="Compare versions"></div>
+  <div id="sheet-two" class="sheet" role="dialog" aria-modal="true" aria-label="지휘 전과 후" hidden data-en-label="Before and after conducting"></div>
+  <div id="sheet-marks" class="sheet" role="dialog" aria-modal="true" aria-label="메모와 표시" hidden data-en-label="Memos and marks"></div>
+  <div id="sheet-here" class="sheet" role="dialog" aria-modal="true" aria-label="여기 바꾸기" hidden data-en-label="Change this part"></div>
+  <div id="sheet-notes" class="sheet" role="dialog" aria-modal="true" aria-label="해설과 메모" hidden data-en-label="Guide and memos"></div>
+  <div id="sheet-inst" class="sheet modal" role="dialog" aria-modal="true" aria-label="악기 설명" hidden data-en-label="About the instrument"></div>
+  <div id="sheet-menu" class="sheet modal" role="dialog" aria-modal="true" aria-label="곡 메뉴" hidden data-en-label="Piece menu"></div>
+  <div id="drop" hidden><span data-en="Drop it here">여기에 놓으세요<small data-en="Piece files (.orchestra) open right away. MIDI scores (.mid) get newly made sound.">곡 파일(.orchestra)은 바로 열리고, MIDI 악보(.mid)는 소리를 새로 만듭니다</small></span></div>
+  <div id="mark-pop" role="status" hidden></div>
+  <div id="toast" role="status" hidden></div>
+
+  <input id="f-pkg" type="file" multiple hidden />
+  <input id="f-midi" type="file" accept=".mid,.midi,audio/midi" hidden />
+  <input id="f-audio" type="file" accept=".mp3,.m4a,.wav,.ogg,audio/*" hidden />
+
+  <script src="/instruments-db.js?v=20261228z1"></script>
+  <script src="/midi-parser.js?v=20261228z1"></script>
+  <script src="/songs.js?v=20261228z1"></script>
+  <script src="/library.js?v=20261228z1"></script>
+  <script src="/texts.js?v=20261228z1"></script>
+  <script src="/scenes.js?v=20261228z1"></script>
+  <script src="/specials.js?v=20261228z1"></script>
+  <script src="/ask.js?v=20261228z1"></script>
+  <script src="/clip.js?v=20261228z1"></script>
+  <script src="/drums.js?v=20261228z1"></script>
+  <script src="/jacket.js?v=20261228z1"></script>
+  <script src="/stage.js?v=20261228z1"></script>
+  <script src="/versions.js?v=20261228z1"></script>
+  <script src="/lead.js?v=20261228z1"></script>
+  <script src="/sort.js?v=20261228z1"></script>
+  <script src="/sleep.js?v=20261228z1"></script>
+  <script src="/player.js?v=20261228z1"></script>
+  <script src="/settings.js?v=20261228z1"></script>
+  <script src="/manual-shots.js?v=20261228z1"></script>
+  <script src="/manual.js?v=20261228z1"></script>
+  <script src="/playlist.js?v=20261228z1"></script>
+  <script src="/tiny.js?v=20261228z1"></script>
+  <script src="/offline.js?v=20261228z1"></script>
+  <script src="/sync.js?v=20261228z1"></script>
+  <script src="/compare.js?v=20261228z1"></script>
+  <script src="/two.js?v=20261228z1"></script>
+  <script src="/ensemble.js?v=20261228z1"></script>
+  <script src="/layers.js?v=20261228z1"></script>
+  <script src="/marks.js?v=20261228z1"></script>
+  <script src="/search.js?v=20261228z1"></script>
+  <script src="/here.js?v=20261228z1"></script>
+  <script src="/seats.js?v=20261228z1"></script>
+  <script src="/about.js?v=20261228z1"></script>
+  <script src="/now.js?v=20261228z1"></script>
+  <script src="/openfile.js?v=20261228z1"></script>
+  <script src="/export.js?v=20261228z1"></script>
+  <script src="/start.js?v=20261228z1"></script>
+  <script src="/tutorial.js?v=20261228z1"></script>
+  <script src="/app.js?v=20261228z1"></script>
+</body>
+</html>

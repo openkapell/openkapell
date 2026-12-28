@@ -1,0 +1,64 @@
+{
+ "format": "orchestra-special/0",
+ "id": "mountain-king",
+ "contract": 1,
+ "title": {
+  "ko": "마왕"
+ },
+ "scores": [
+  "grieg-king@1"
+ ],
+ "looks": [
+  {
+   "id": "funny",
+   "title": {
+    "ko": "우스운 마왕"
+   }
+  },
+  {
+   "id": "scary",
+   "title": {
+    "ko": "무서운 마왕"
+   }
+  }
+ ],
+ "code": {
+  "file": "stage.js",
+  "rev": "4995cab3",
+  "rights": "code",
+  "legacyFile": "special-king.js"
+ },
+ "safety": {
+  "flash": {
+   "rev": "4995cab3",
+   "fps": 60,
+   "limit": 100,
+   "pass": true,
+   "checkedAt": "2026-12-27",
+   "max": {
+    "393x852": 63,
+    "744x1133": 84,
+    "1133x744": 47,
+    "1440x900": 56
+   }
+  }
+ },
+ "ask": [],
+ "rights": {
+  "tables": {
+   "status": "open",
+   "license": "CC0-1.0",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-28"
+  },
+  "code": {
+   "status": "open",
+   "license": "MIT",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-28",
+   "note": "무대 코드와 코드로 그린 그림. 전문은 licenses/mit.txt"
+  }
+ }
+}

@@ -1,0 +1,13 @@
+{"format": "orchestra-casting/0", "id": "grieg-king.layered-tutti", "title": "세기별 금관과 타악", "score": "grieg-king@1", "by": "maru", "license": "CC0-1.0", "packs": ["open-brass-king@0", "open-perc-king@0"],
+ "parts": {
+  "Hn. 1-2": {"play": "layered-horn", "pan": -0.38, "level": 0},
+  "Hn. 3-4": {"play": "layered-horn", "pan": -0.44, "level": 0},
+  "Tpt.": {"play": "layered-trumpet", "pan": 0.2, "level": 0},
+  "Tbn. 1-2": {"play": "layered-trombone", "pan": 0.34, "level": 0},
+  "Tbn. 3": {"play": "layered-trombone", "pan": 0.4, "level": 0},
+  "Tba.": {"play": "layered-tuba", "pan": 0.48, "level": 0},
+  "B.D.": {"play": "layered-bass-drum", "pan": 0.28, "level": 3},
+  "Cym.": {"play": "layered-crash", "pan": 0.2, "level": 2.5},
+  "Timp.": {"play": "layered-timpani", "pan": 0.1, "level": 0}
+ }
+}

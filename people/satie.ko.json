@@ -1,0 +1,76 @@
+{
+ "format": "orchestra-person/0",
+ "lang": "ko",
+ "id": "satie",
+ "name": {
+  "ko": "에리크 사티",
+  "short": "사티",
+  "en": "Erik Satie"
+ },
+ "years": [
+  1866,
+  1925
+ ],
+ "birthday": "05-17",
+ "from": "프랑스 옹플뢰르",
+ "lead": "덜어 내고 비워서 새로운 음악을 연 프랑스의 괴짜 작곡가입니다.",
+ "who": "젊어서는 몽마르트르의 카바레에서 피아노를 치며 살았습니다. 서른을 넘겨 파리 교외 아르쾨유의 작은 방으로 옮긴 뒤로는 아무도 들이지 않았고, 세상을 떠난 뒤에야 친구들이 그 방을 보았습니다. 거의 마흔이 되어 음악 학교에 다시 들어가 대위법을 배웠습니다. 1917년에는 콕토, 피카소와 함께 발레 〈퍼레이드〉를 만들어 큰 소동을 일으켰습니다.",
+ "path": [
+  {
+   "year": 1888,
+   "text": "〈짐노페디〉 세 곡을 씀",
+   "piece": "satie-gym1"
+  },
+  {
+   "year": 1897,
+   "text": "드뷔시가 〈짐노페디〉 두 곡을 관현악으로 옮겨 들려줌"
+  },
+  {
+   "year": 1905,
+   "text": "스콜라 칸토룸에 들어가 다시 배움"
+  },
+  {
+   "year": 1917,
+   "text": "콕토, 피카소와 함께 발레 〈퍼레이드〉를 올림"
+  },
+  {
+   "year": 1925,
+   "text": "7월 1일 파리에서 세상을 떠남"
+  }
+ ],
+ "next": [
+  {
+   "name": "그노시엔 1번",
+   "note": "마디 줄 없이 흘러가는 낯선 가락",
+   "orig": "Gnossienne No. 1"
+  },
+  {
+   "name": "난 당신을 원해요",
+   "note": "카바레에서 부르던 달콤한 왈츠",
+   "orig": "Je te veux"
+  }
+ ],
+ "links": [
+  {
+   "name": "Illinois Public Media 〈Clef Notes〉",
+   "url": "https://will.illinois.edu/clefnotes/entry/erik-satie-100-years-after-his-death"
+  },
+  {
+   "name": "위키백과",
+   "url": "https://en.wikipedia.org/wiki/Erik_Satie"
+  },
+  {
+   "name": "라루스 음악 사전 (프랑스어)",
+   "url": "https://www.larousse.fr/encyclopedie/musdico/Erik_Satie/170015"
+  }
+ ],
+ "search": "Satie",
+ "face": {
+  "by": {
+   "ko": "쉬잔 발라동",
+   "en": "Suzanne Valadon"
+  },
+  "year": 1893,
+  "source": "https://commons.wikimedia.org/wiki/File:Suzanne_Valadon_-_Portrait_d%27Erik_Satie.jpg"
+ }
+}

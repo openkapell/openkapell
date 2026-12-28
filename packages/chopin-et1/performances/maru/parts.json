@@ -1,0 +1,10 @@
+{
+ "format": "orchestra-parts/0",
+ "score": "chopin-et1@1",
+ "parts": [
+  {
+   "id": "Piano",
+   "app": "solo_piano"
+  }
+ ]
+}

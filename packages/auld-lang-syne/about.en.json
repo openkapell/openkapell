@@ -1,0 +1,75 @@
+{
+ "format": "orchestra-about/0",
+ "lang": "en",
+ "year": 1788,
+ "lead": "A Scottish song about not forgetting old friends became the song the world sings as the year ends.",
+ "what": "The title is Scots for “days gone by”. The old tune uses only five different notes, so even a first-time listener can soon sing along. This orchestral version turns it into a ninety-second New Year’s Eve. It sends 2026 off with the hoofbeats of horses, counts down from ten, rings twelve bells, and welcomes 2027 with the bouncing beat of sheep.",
+ "behind": "In 1788 the poet Robert Burns sent the song to a collection called the Scots Musical Museum. He wrote that it was an old song, never printed, which he had taken down from an old man. The opening comes from an older song, and the rest is thought to be by Burns. The melody we know today is first found in a songbook of 1799. The Korean national anthem was once sung to this tune as well. Ahn Eak-tai regretted that, and wrote a new melody for it in 1935.",
+ "listen": {
+  "performance": "open",
+  "at": [
+   {
+    "atSec": 20,
+    "say": "The clarinet is the ticking clock. Wait for the silence on the very last beat."
+   },
+   {
+    "atSec": 30,
+    "say": "Try counting the bells. There are twelve, one on every beat."
+   },
+   {
+    "atSec": 36.9,
+    "say": "This is the same tune as at the start. Only the footsteps have changed, from horses to sheep."
+   }
+  ]
+ },
+ "path": [
+  {
+   "year": 1711,
+   "text": "James Watson prints an old song with a similar first verse"
+  },
+  {
+   "year": 1788,
+   "text": "Robert Burns sends the song he took down to a song collection"
+  },
+  {
+   "year": 1799,
+   "text": "George Thomson’s songbook prints it with today’s melody"
+  },
+  {
+   "year": 1929,
+   "text": "Guy Lombardo’s band begins its New Year’s Eve radio broadcasts from a New York hotel, always closing with this song"
+  },
+  {
+   "year": 1935,
+   "text": "Ahn Eak-tai writes a new melody for the Korean anthem"
+  }
+ ],
+ "near": [],
+ "play": [],
+ "links": [
+  {
+   "kind": "text",
+   "name": "Wikipedia: Auld Lang Syne",
+   "note": "Burns’s letter, the older songs and the tune",
+   "url": "https://en.wikipedia.org/wiki/Auld_Lang_Syne"
+  },
+  {
+   "kind": "text",
+   "name": "Scotland.org",
+   "note": "The song sent in 1788 and what the title means",
+   "url": "https://www.scotland.org/inspiration/the-history-and-words-of-auld-lang-syne"
+  },
+  {
+   "kind": "text",
+   "name": "Wikipedia: Aegukga",
+   "note": "The anthem sung to this tune, and Ahn Eak-tai’s new melody",
+   "url": "https://en.wikipedia.org/wiki/Aegukga"
+  },
+  {
+   "kind": "text",
+   "name": "Wikipedia: Guy Lombardo",
+   "note": "The New Year’s Eve radio broadcasts",
+   "url": "https://en.wikipedia.org/wiki/Guy_Lombardo"
+  }
+ ]
+}
