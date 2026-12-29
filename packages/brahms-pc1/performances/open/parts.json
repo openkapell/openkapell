@@ -1,0 +1,58 @@
+{
+ "format": "orchestra-parts/0",
+ "score": "brahms-pc1@1",
+ "parts": [
+  {
+   "id": "Flute",
+   "app": "flute"
+  },
+  {
+   "id": "Oboe",
+   "app": "oboe"
+  },
+  {
+   "id": "Clarinet",
+   "app": "clarinet"
+  },
+  {
+   "id": "Bassoon",
+   "app": "bassoon"
+  },
+  {
+   "id": "French Horn",
+   "app": "horn"
+  },
+  {
+   "id": "Trumpet",
+   "app": "trumpet"
+  },
+  {
+   "id": "Timpani",
+   "app": "timpani"
+  },
+  {
+   "id": "Piano",
+   "app": "solo_piano"
+  },
+  {
+   "id": "Violin 1",
+   "app": "violin1"
+  },
+  {
+   "id": "Violin 2",
+   "app": "violin2"
+  },
+  {
+   "id": "Viola",
+   "app": "viola"
+  },
+  {
+   "id": "Cello",
+   "app": "cello"
+  },
+  {
+   "id": "Contrabass",
+   "app": "contrabass"
+  }
+ ]
+}

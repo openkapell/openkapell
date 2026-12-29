@@ -1,0 +1,36 @@
+{
+ "format": "orchestra-story/0",
+ "lang": "en",
+ "entries": [
+  {
+   "atSec": 0,
+   "title": "The first moonlight · An empty first beat",
+   "body": "The piece begins with a rest. Both hands lay down their chords very softly, and the melody comes down slowly, one step at a time. The score asks for the soft pedal from the start, so I made the tone gentler here too."
+  },
+  {
+   "atSec": 58.1,
+   "title": "Free time · Chords stacked in octaves",
+   "body": "Here the score says “tempo rubato”, in free time. One low note is left ringing, and above it the chords linger, then move. Little by little they grow faster and louder, until widely spread chords let everything sink at once."
+  },
+  {
+   "atSec": 105.6,
+   "title": "Waves · The left hand unrolls the water",
+   "body": "The left hand draws waves of six notes, rising from below. The melody in the right hand floats above them. At each new harmony the wave rests a moment on its first note; as the sound grows, it flows ahead."
+  },
+  {
+   "atSec": 139.6,
+   "title": "The brightest place · The only forte",
+   "body": "It quickens bit by bit and climbs to the highest point. This is the only place in the whole piece where the score says “forte”, loud. After that it comes down slowly and grows still."
+  },
+  {
+   "atSec": 189.9,
+   "title": "The moonlight returns · Softer than before",
+   "body": "The first melody comes back. This time it is marked ppp, softer still than the pp of the opening, and waves of six notes carry it from below. Compare it with the moonlight you heard first."
+  },
+  {
+   "atSec": 254.3,
+   "title": "Afterglow · Fading to the very end",
+   "body": "The waves from the middle brush past once more. The score says “dying away to the end”. The last chord opens slowly from bottom to top, then fades by itself."
+  }
+ ]
+}

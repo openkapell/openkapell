@@ -1,0 +1,67 @@
+{
+ "format": "orchestra-about/0",
+ "lang": "en",
+ "year": 1859,
+ "lead": "A wild dance by the young Brahms that begins with the piano bolting off on its own.",
+ "what": "A theme running in D minor returns again and again, and between its returns come a warm song and a small fugue. At the end the key changes to a bright D major and the piece closes in the light. The frame follows the last movement of Beethoven’s Piano Concerto No. 3. The whole work began as a sonata for two pianos, nearly became a symphony, and ended up a concerto.",
+ "behind": "At the first performance in Hanover on January 22, 1859, his friend Joachim conducted and Brahms played the piano. The audience was cool. Five days later in Leipzig, when a few people tried to clap, hissing poured in from all sides. Brahms, twenty-five years old, wrote calmly to Joachim that he was still experimenting and feeling his way, but added that the hissing was a bit much.",
+ "listen": {
+  "performance": "open",
+  "at": [
+   {
+    "atSec": 0,
+    "say": "No introduction: the piano leaps straight in."
+   },
+   {
+    "atSec": 309.1,
+    "say": "A small fugue in which the strings chase each other in. The piano rests."
+   },
+   {
+    "atSec": 623,
+    "say": "The wild first theme has changed into the clothes of a bright D major."
+   }
+  ]
+ },
+ "path": [
+  {
+   "year": 1854,
+   "text": "Begins as a sonata for two pianos"
+  },
+  {
+   "year": 1859,
+   "text": "First performance in Hanover on January 22, with Brahms at the piano and Joseph Joachim conducting"
+  },
+  {
+   "year": 1859,
+   "text": "Hissed at the Leipzig Gewandhaus on January 27"
+  }
+ ],
+ "near": [],
+ "play": [],
+ "links": [
+  {
+   "kind": "score",
+   "name": "IMSLP: Piano Concerto No. 1",
+   "note": "The Breitkopf complete-edition score this performance was made from, and the 1875 score it was checked against",
+   "url": "https://imslp.org/wiki/Piano_Concerto_No.1,_Op.15_(Brahms,_Johannes)"
+  },
+  {
+   "kind": "text",
+   "name": "Wikipedia: Piano Concerto No. 1 (Brahms)",
+   "note": "From sonata to concerto, and the hissing in Leipzig",
+   "url": "https://en.wikipedia.org/wiki/Piano_Concerto_No._1_(Brahms)"
+  },
+  {
+   "kind": "text",
+   "name": "Houston Symphony program note",
+   "note": "The letter to Joachim and the model in Beethoven",
+   "url": "https://houstonsymphony.org/brahms-piano-concerto-1/"
+  },
+  {
+   "kind": "text",
+   "name": "Hollywood Bowl program note",
+   "note": "How the last movement is built",
+   "url": "https://www.hollywoodbowl.com/musicdb/pieces/2735/piano-concerto-no-1"
+  }
+ ]
+}

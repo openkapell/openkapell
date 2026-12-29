@@ -1,0 +1,188 @@
+{
+ "format": "orchestra-package/0",
+ "id": "happy-birthday",
+ "title": {
+  "ko": "생일 축하 노래",
+  "en": "Good Morning to All / Happy Birthday to You"
+ },
+ "short": {
+  "ko": "생일 축하 노래",
+  "en": "Happy Birthday"
+ },
+ "composer": {
+  "id": "hill",
+  "ko": "밀드레드 힐 · 패티 힐",
+  "en": "Mildred J. Hill · Patty Smith Hill"
+ },
+ "season": {
+  "path": [
+   "봄",
+   "여름"
+  ],
+  "why": "오르골 같은 첫 노래에 가락이 하나씩 얹혀 활짝 피었다가, 여름밤 반딧불이처럼 첼레스타로 잦아든다",
+  "by": "maru"
+ },
+ "themes": [
+  "birthday"
+ ],
+ "cover": {
+  "file": "cover.webp",
+  "name": "birthday-maru",
+  "bg": "#151a40",
+  "draw": {
+   "glow": "#46306a",
+   "c": {
+    "s": "#ff9dbb",
+    "w": "#a8dfc2",
+    "b": "#ffd07a",
+    "p": "#fff0d2"
+   },
+   "own": {
+    "harp": "#bdb6ff"
+   },
+   "r": [
+    0.1,
+    0.46
+   ],
+   "w": 3,
+   "a": 0.8
+  },
+  "rights": "cover"
+ },
+ "score": {
+  "id": "happy-birthday@1",
+  "grid": null,
+  "rights": "score"
+ },
+ "about": [
+  "about.en.json",
+  "about.ko.json"
+ ],
+ "appMain": "open",
+ "performances": [
+  {
+   "id": "open",
+   "kind": "agent",
+   "title": {
+    "ko": "동물 음악회",
+    "en": "Animal concert"
+   },
+   "note": {
+    "ko": "귀여운 동물 악단 무대",
+    "en": "A stage full of small animals"
+   },
+   "by": "maru",
+   "legacyId": "birthday-animals-maru-open.mid",
+   "credit": {
+    "ko": "소리: MuseSounds (감상 전용) · 가락: 밀드레드 힐 〈Good Morning to All〉 1893년 (저작권 없음) · 편곡: 새로 씀",
+    "en": "Sound: MuseSounds (listening only) · Tune: Mildred J. Hill, “Good Morning to All”, 1893 (public domain) · Arrangement: newly written"
+   },
+   "special": {
+    "id": "birthday",
+    "look": "animals"
+   },
+   "audio": {
+    "main": {
+     "file": "audio/main.mp3",
+     "rights": "mix-listen",
+     "rev": "d3de5033"
+    },
+    "small": {
+     "file": "audio/small.m4a",
+     "rights": "mix-listen",
+     "rev": "57a602bb"
+    }
+   },
+   "seconds": 139.8,
+   "files": [
+    "parts.json",
+    "score.mid",
+    "story.en.json",
+    "story.ko.json"
+   ]
+  },
+  {
+   "id": "open-sheep",
+   "kind": "agent",
+   "title": {
+    "ko": "양 2027마리",
+    "en": "2,027 sheep"
+   },
+   "note": {
+    "ko": "같은 연주 · 2027년 붉은 양의 해 무대",
+    "en": "Same performance · A stage for 2027, the Year of the Sheep"
+   },
+   "by": "maru",
+   "legacyId": "birthday-sheep-maru-open.mid",
+   "credit": {
+    "ko": "소리: MuseSounds (감상 전용) · 가락: 밀드레드 힐 〈Good Morning to All〉 1893년 (저작권 없음) · 편곡: 새로 씀",
+    "en": "Sound: MuseSounds (listening only) · Tune: Mildred J. Hill, “Good Morning to All”, 1893 (public domain) · Arrangement: newly written"
+   },
+   "special": {
+    "id": "birthday-2027",
+    "look": "sheep"
+   },
+   "audio": {
+    "main": {
+     "file": "audio/main.mp3",
+     "rights": "mix-listen",
+     "rev": "d3de5033"
+    },
+    "small": {
+     "file": "audio/small.m4a",
+     "rights": "mix-listen",
+     "rev": "57a602bb"
+    }
+   },
+   "seconds": 139.8,
+   "files": [
+    "parts.json",
+    "score.mid",
+    "story.en.json",
+    "story.ko.json"
+   ]
+  }
+ ],
+ "rights": {
+  "tables": {
+   "status": "open",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-29",
+   "license": "CC0-1.0",
+   "note": "우리가 만든 목차와 표"
+  },
+  "story": {
+   "status": "open",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-29",
+   "license": "CC-BY-4.0",
+   "note": "앱 해설과 곡 이야기"
+  },
+  "score": {
+   "status": "open",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-29",
+   "license": "CC-BY-4.0",
+   "note": "가락은 저작권이 끝난 밀드레드 힐의 〈Good Morning to All〉(1893). 관현악 편곡은 오픈카펠이 새로 씀"
+  },
+  "cover": {
+   "status": "open",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-29",
+   "license": "CC-BY-4.0",
+   "note": "악보의 음표로 그린 표지"
+  },
+  "mix-listen": {
+   "status": "listen",
+   "license": "listen-only",
+   "credit": "MuseSounds (Muse Group)",
+   "note": "완성된 연주를 듣기만 할 수 있습니다. 악기별 소리는 싣지 않습니다",
+   "source": "https://sounds.musescore.org/",
+   "checkedAt": "2026-12-29"
+  }
+ }
+}

@@ -53,8 +53,8 @@ window.Specials = (() => {
   // 이 앱에 따로 넣어 둔 글귀(special-<무대>.local.js, 저장소에 없음)와 무대의 글꼴. 없으면 없는 대로 간다
   function kit(def, look) {
     let k = kits.get(def.id); if (!k) kits.set(def.id, k = { given: null, done: false, p: null });
-    if (!k.p) k.p = new Promise((ok) => { const s = document.createElement('script'); s.src = `special-${homeOf(def.id)}.local.js?v=2`; s.onload = s.onerror = ok; document.head.append(s); })
-      .then(() => { k.given = window[`${homeOf(def.id).toUpperCase()}_LOCAL`] || null; return def.load && def.load(look, k.given); }).catch(() => {}).then(() => { k.done = true; });
+    if (!k.p) k.p = (window.Trial ? Promise.resolve() : new Promise((ok) => { const s = document.createElement('script'); s.src = `special-${homeOf(def.id)}.local.js?v=2`; s.onload = s.onerror = ok; document.head.append(s); }))
+      .then(() => { k.given = window.Trial ? null : (window[`${homeOf(def.id).toUpperCase()}_LOCAL`] || null); return def.load && def.load(look, k.given); }).catch(() => {}).then(() => { k.done = true; });
     else if (k.done && def.load && k.look !== look) def.load(look, k.given);
     k.look = look; return k;
   }
@@ -62,7 +62,7 @@ window.Specials = (() => {
   const letters = (def, look) => Promise.all((def.fonts || []).filter((f) => f.look === look).map((f) => { if (!faces.has(f.file)) { const x = new FontFace(f.family, `url(/fonts/${f.file})`, { weight: f.weight }); faces.set(f.file, x.load().then(() => { document.fonts.add(x); }, () => { faces.delete(f.file); })); } return faces.get(f.file); }));
 
   return {
-    want, urls: (file) => { const id = idOf(file); return id ? [url(id), ...(homeOf(id) === 'birthday' ? ['/special-birthday.local.js?v=2'] : [])] : []; }, // urls: 기기에 저장한 곡과 함께 둘 것
+    want, urls: (file) => { const id = idOf(file); return id ? [url(id), ...(!window.Trial && homeOf(id) === 'birthday' ? ['/special-birthday.local.js?v=2'] : [])] : []; }, // urls: 기기에 저장한 곡과 함께 둘 것
     list, home: (x) => homeOf(typeof x === 'string' ? idOf(x) : x.id), answers, keep, clean, size, row, look: lookOf, letters, given: (def) => (kits.get(def.id) || {}).given || null,
     secOf(def, notes, beat) { const at = beatOf(def, notes); let a = 0, b = Math.max(...notes.map((n) => n.end)); for (let i = 0; i < 40; i++) { const m = (a + b) / 2; if (at(m) < beat) a = m; else b = m; } return a; }, // 박 → 이 연주의 초
     add(def) { if (!list.some((d) => d.id === def.id)) list.push(def); },

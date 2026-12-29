@@ -117,7 +117,7 @@ def build():
         S['composers'][cid] = [N['short'], N['ko'], *(W['years'] + [''])[:2], *born(cid, W)]; S['about']['people'].update({cid: {**({'name': N['en']} if N.get('en') else {}), **life(W)}} if 'lead' in W else {})   # 이름과 해만 적은 작곡가는 글이 없다
         f = f'{ROOT}/people/{cid}.en.json'
         if os.path.isfile(f):
-            Y = load(f); bad = [k for k in ('id', 'years', 'birthday', 'face', 'search') if Y.get(k) != W.get(k)] + (['path'] if [(x['year'], x.get('piece')) for x in Y['path']] != [(x['year'], x.get('piece')) for x in W['path']] else [])
+            Y = load(f); bare = lambda x: {k: v for k, v in (x.get('face') or {}).items() if k != 'note'}; bad = [k for k in ('id', 'years', 'birthday', 'search') if Y.get(k) != W.get(k)] + (['face'] if bare(Y) != bare(W) or bool((Y.get('face') or {}).get('note')) != bool((W.get('face') or {}).get('note')) else []) + (['path'] if [(x['year'], x.get('piece')) for x in Y['path']] != [(x['year'], x.get('piece')) for x in W['path']] else [])
             if bad: raise Stop(f'people/{cid}.en.json 이 한국어 글과 다릅니다: {bad}')
             S['en']['composers'][cid] = [Y['name']['short'], N['en']]; S['en']['about']['people'][cid] = {'name': N['en'], **life(Y)}
         if 'face' in W and not os.path.isfile(f'{ROOT}/people/{cid}.webp'): raise Stop(f'초상 그림이 없습니다: people/{cid}.webp')

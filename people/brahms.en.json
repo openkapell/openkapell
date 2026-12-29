@@ -1,0 +1,77 @@
+{
+ "format": "orchestra-person/0",
+ "lang": "en",
+ "id": "brahms",
+ "name": {
+  "ko": "요하네스 브람스",
+  "short": "Brahms",
+  "en": "Johannes Brahms"
+ },
+ "years": [
+  1833,
+  1897
+ ],
+ "birthday": "05-07",
+ "from": "Hamburg, Germany",
+ "lead": "A German composer who pressed a burning heart into the vessels of older music.",
+ "who": "In the autumn of 1853, aged twenty, he took a letter of introduction to Robert and Clara Schumann in Düsseldorf. Schumann wrote an article that made the young man known to the world. When Schumann fell ill the next year, Brahms hurried to help the family, and he and Clara stayed close friends all their lives. He was strict with his own work and did not bring out his first symphony until he was forty-three.",
+ "path": [
+  {
+   "year": 1853,
+   "text": "Meets Robert and Clara Schumann in Düsseldorf"
+  },
+  {
+   "year": 1859,
+   "text": "Gives the first performance of Piano Concerto No. 1 in Hanover",
+   "piece": "brahms-pc1"
+  },
+  {
+   "year": 1868,
+   "text": "Conducts “A German Requiem” in Bremen"
+  },
+  {
+   "year": 1876,
+   "text": "Symphony No. 1 is heard for the first time"
+  },
+  {
+   "year": 1897,
+   "text": "Dies in Vienna"
+  }
+ ],
+ "next": [
+  {
+   "name": "Symphony No. 3",
+   "note": "The cello song of its third movement stays with you",
+   "orig": "Symphony No. 3 in F Major, Op. 90"
+  },
+  {
+   "name": "Intermezzo, Op. 118 No. 2",
+   "note": "Kind words spoken at the piano late in life",
+   "orig": "Intermezzo in A Major, Op. 118 No. 2"
+  }
+ ],
+ "links": [
+  {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Johannes_Brahms"
+  },
+  {
+   "name": "German Historical Museum timeline (in German)",
+   "url": "https://www.dhm.de/lemo/biografie/johannes-brahms.html"
+  },
+  {
+   "name": "encyclopedia.com",
+   "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/brahms-johannes"
+  }
+ ],
+ "search": "Brahms",
+ "face": {
+  "by": {
+   "ko": "올가 폰 밀러 추 아이히홀츠",
+   "en": "Olga von Miller zu Aichholz"
+  },
+  "year": 1880,
+  "circa": true,
+  "source": "https://commons.wikimedia.org/wiki/File:Johannes_Brahms_(1833%E2%80%931897)_by_Olga_von_Miller_ca_1880.jpg"
+ }
+}

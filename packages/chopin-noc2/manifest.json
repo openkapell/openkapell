@@ -1,0 +1,139 @@
+{
+ "format": "orchestra-package/0",
+ "id": "chopin-noc2",
+ "title": {
+  "ko": "녹턴 2번 (op.9-2)",
+  "en": "Nocturne in E-Flat Major, Op. 9 No. 2"
+ },
+ "short": {
+  "ko": "녹턴 2번",
+  "en": "Nocturne No. 2"
+ },
+ "composer": {
+  "id": "chopin",
+  "ko": "프레데리크 쇼팽",
+  "en": "Frédéric Chopin"
+ },
+ "season": {
+  "path": [
+   "여름",
+   "가을"
+  ],
+  "why": "따스히 노래하다 장식음 이후 천천히 힘을 빼며 잦아든다",
+  "by": "narae"
+ },
+ "themes": [
+  "night"
+ ],
+ "cover": {
+  "file": "cover.webp",
+  "name": "chopin-nocturne-9-2-maru",
+  "bg": "#1f2348",
+  "draw": {
+   "hi": "#f2d9a0",
+   "lo": "#7d7fb8",
+   "r": [
+    0.09,
+    0.46
+   ],
+   "w": 5.5,
+   "a": 0.95
+  },
+  "rights": "cover"
+ },
+ "score": {
+  "id": "chopin-noc2@1",
+  "grid": null,
+  "rights": "score"
+ },
+ "about": [
+  "about.en.json",
+  "about.ko.json"
+ ],
+ "appMain": "maru",
+ "performances": [
+  {
+   "id": "maru",
+   "kind": "agent",
+   "title": {
+    "ko": "마루",
+    "en": "Maru"
+   },
+   "note": {
+    "ko": "노래하는 왈츠 · 카덴차",
+    "en": "A singing waltz · Cadenza"
+   },
+   "by": "maru",
+   "tagline": {
+    "ko": "야마하 C5",
+    "en": "Yamaha C5"
+   },
+   "legacyId": "chopin-nocturne-9-2-maru.mid",
+   "credit": {
+    "ko": "피아노 소리: Salamander Grand Piano V3, Alexander Holm (CC BY 3.0) · 악보: Mutopia 1590, Renato Biolcati Rinaldi (CC BY-SA 3.0)",
+    "en": "Piano sound: Salamander Grand Piano V3, Alexander Holm (CC BY 3.0) · Score: Mutopia 1590, Renato Biolcati Rinaldi (CC BY-SA 3.0)"
+   },
+   "audio": {
+    "main": {
+     "file": "audio/main.mp3",
+     "rights": "mix",
+     "rev": "98829bca"
+    },
+    "small": {
+     "file": "audio/small.m4a",
+     "rights": "mix",
+     "rev": "146f1b7b"
+    }
+   },
+   "seconds": 255.55,
+   "files": [
+    "parts.json",
+    "score.mid",
+    "story.en.json",
+    "story.ko.json"
+   ]
+  }
+ ],
+ "rights": {
+  "tables": {
+   "status": "open",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-29",
+   "license": "CC0-1.0",
+   "note": "우리가 만든 목차와 표"
+  },
+  "story": {
+   "status": "open",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-29",
+   "license": "CC-BY-4.0",
+   "note": "앱 해설과 곡 이야기"
+  },
+  "score": {
+   "status": "open",
+   "license": "CC-BY-SA-3.0",
+   "credit": "Renato Biolcati Rinaldi (Mutopia Project)",
+   "source": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1590",
+   "checkedAt": "2026-12-29",
+   "note": "Mutopia 1590. 악보의 음을 연주로 바꿈(빠르기, 세기, 호흡은 우리가 정함)"
+  },
+  "mix": {
+   "status": "open",
+   "license": "CC-BY-SA-3.0, CC-BY-3.0",
+   "credit": "Renato Biolcati Rinaldi (Mutopia Project, 악보) · Alexander Holm (Salamander Grand Piano V3, CC BY 3.0)",
+   "source": "https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html",
+   "checkedAt": "2026-12-29",
+   "note": "완성된 소리는 악보와 같은 CC BY-SA 3.0 으로 씁니다. 피아노는 Salamander Grand Piano V3, 음마다 뽑아 연주로 엮음"
+  },
+  "cover": {
+   "status": "open",
+   "credit": "OpenKapell, Renato Biolcati Rinaldi (Mutopia Project)",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-29",
+   "license": "CC-BY-SA-3.0",
+   "note": "악보(Mutopia 1590)의 음표로 그린 표지"
+  }
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "format": "orchestra-package/0",
+ "id": "vivaldi-winter-largo",
+ "title": {
+  "ko": "사계 중 겨울 2악장 (라르고)",
+  "en": "Le quattro stagioni: L’inverno, RV 297: II. Largo"
+ },
+ "short": {
+  "ko": "겨울 2악장",
+  "en": "Winter: Largo"
+ },
+ "composer": {
+  "id": "vivaldi",
+  "ko": "안토니오 비발디",
+  "en": "Antonio Vivaldi"
+ },
+ "season": {
+  "path": [
+   "겨울"
+  ],
+  "why": "제목(겨울) 예외 규칙에 따라 겨울로 둔다",
+  "by": "narae"
+ },
+ "themes": [
+  "strings"
+ ],
+ "cover": {
+  "file": "cover.webp",
+  "name": "vivaldi-winter-2-largo",
+  "bg": "#dfe9ef",
+  "draw": {
+   "c": {
+    "solo": "#b9623c",
+    "s": "#6d9db6"
+   },
+   "own": {
+    "cello": "#3f5261",
+    "contrabass": "#3f5261",
+    "harpsichord": "#9db4c0"
+   },
+   "r": [
+    0.09,
+    0.45
+   ],
+   "w": 3.4,
+   "a": 0.85
+  },
+  "rights": "cover"
+ },
+ "score": {
+  "id": "vivaldi-winter-largo@1",
+  "grid": null,
+  "rights": "score"
+ },
+ "about": [
+  "about.en.json",
+  "about.ko.json"
+ ],
+ "appMain": "real",
+ "performances": [
+  {
+   "id": "real",
+   "kind": "real",
+   "title": {
+    "ko": "존 해리슨 (바이올린)",
+    "en": "John Harrison (violin)"
+   },
+   "note": {
+    "ko": "위치타 주립대 실내악단 2000 · CC BY-SA",
+    "en": "Wichita State University Chamber Players, 2000 · CC BY-SA"
+   },
+   "legacyId": "vivaldi-winter-2-largo.mid",
+   "credit": {
+    "ko": "연주: John Harrison(바이올린), Wichita State University Chamber Players, 지휘 Robert Turizziani, 2000 (CC BY-SA 4.0, 앞부분 자르고 음량 조정) · 악보: Mutopia 351 (CC BY-SA 3.0)",
+    "en": "Performers: John Harrison (violin), Wichita State University Chamber Players, conductor Robert Turizziani, 2000 (CC BY-SA 4.0, start trimmed and volume adjusted) · Score: Mutopia 351 (CC BY-SA 3.0)"
+   },
+   "audio": {
+    "main": {
+     "file": "audio/main.mp3",
+     "rights": "recording",
+     "rev": "0d0fcbce"
+    },
+    "small": {
+     "file": "audio/small.m4a",
+     "rights": "recording",
+     "rev": "4a6440f7"
+    }
+   },
+   "seconds": 131.33,
+   "files": [
+    "parts.json",
+    "score.mid",
+    "story.en.json",
+    "story.ko.json"
+   ]
+  }
+ ],
+ "rights": {
+  "tables": {
+   "status": "open",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-29",
+   "license": "CC0-1.0",
+   "note": "우리가 만든 목차와 표"
+  },
+  "story": {
+   "status": "open",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-29",
+   "license": "CC-BY-4.0",
+   "note": "앱 해설과 곡 이야기"
+  },
+  "score": {
+   "status": "open",
+   "license": "CC-BY-SA-3.0",
+   "credit": "smailliw (Mutopia Project)",
+   "source": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=351",
+   "checkedAt": "2026-12-29",
+   "note": "Mutopia 351. 악보의 음을 연주 녹음의 때에 맞춤"
+  },
+  "recording": {
+   "status": "open",
+   "license": "CC-BY-SA-4.0",
+   "credit": "John Harrison (바이올린), Wichita State University Chamber Players, 지휘 Robert Turizziani, 2000",
+   "source": "https://commons.wikimedia.org/wiki/File:11_-_Vivaldi_Winter_mvt_2_Largo_-_John_Harrison_violin.ogg",
+   "checkedAt": "2026-12-29",
+   "note": "앞부분을 자르고 음량을 조정함. 원문 화면의 조건은 CC BY-SA 1.0부터 4.0까지와 그 뒤 판. 녹음 저작권자의 허락을 위키미디어가 편지로 확인함"
+  },
+  "cover": {
+   "status": "open",
+   "credit": "OpenKapell, smailliw (Mutopia Project)",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-29",
+   "license": "CC-BY-SA-3.0",
+   "note": "악보(Mutopia 351)의 음표로 그린 표지"
+  }
+ }
+}

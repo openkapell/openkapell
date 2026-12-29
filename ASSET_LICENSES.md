@@ -15,8 +15,8 @@ The code is under the [MIT License](LICENSE). This page lists the terms of every
 
 ## 곡마다 · Piece by piece
 
-악보는 음을 그대로 쓰되 연주로 바꾸었습니다. 빠르기, 세기, 호흡은 오픈카펠이 정했습니다. 〈올드 랭 사인〉은 관현악 편곡도 새로 썼습니다. 여러 조건이 적힌 줄은 그 소리들을 섞은 것입니다.
-We kept the notes of the scores and turned them into performances; OpenKapell decided tempo, dynamics and breathing. For Auld Lang Syne we also wrote the orchestral arrangement. A line with several licenses is a mix of those sounds.
+악보는 음을 그대로 쓰되 연주로 바꾸었습니다. 빠르기, 세기, 호흡은 오픈카펠이 정했습니다. 〈올드 랭 사인〉과 〈생일 축하 노래〉는 관현악 편곡도 새로 썼습니다. 여러 조건이 적힌 줄은 그 소리들을 섞은 것입니다.
+We kept the notes of the scores and turned them into performances; OpenKapell decided tempo, dynamics and breathing. For Auld Lang Syne and Happy Birthday to You we also wrote the orchestral arrangement. A line with several licenses is a mix of those sounds.
 
 ### 산속 마왕의 궁전에서 · In the Hall of the Mountain King
 `packages/grieg-king/`
@@ -92,6 +92,61 @@ We kept the notes of the scores and turned them into performances; OpenKapell de
 | 소리 · Sound<br>오케스트라 · Orchestra | Frank Wen, Michael Cowgill, S. Christian Collins, Ethan Winer, Michael Schorsch | [MIT](#mit) | [ftp.osuosl.org](https://ftp.osuosl.org/pub/musescore/soundfont/MuseScore_General/MuseScore_General_License.md) | 말발굽과 손뼉 장단, 울림은 계산으로 만듦<br>The hoofbeats, claps and reverb were calculated, not recorded |
 | 악기별 소리 · Single instruments<br>오케스트라 · Orchestra | Frank Wen, Michael Cowgill, S. Christian Collins, Ethan Winer, Michael Schorsch | [MIT](#mit) | [ftp.osuosl.org](https://ftp.osuosl.org/pub/musescore/soundfont/MuseScore_General/MuseScore_General_License.md) | 완성본을 줄이고 한 악기를 앞세움<br>The full mix turned down, with one instrument brought forward |
 
+### 생일 축하 노래 · Happy Birthday
+`packages/happy-birthday/`
+
+| 무엇 · What | 만든 이 · By | 조건 · License | 온 곳 · Source | 고친 것 · Changes |
+|---|---|---|---|---|
+| 악보 · Score | OpenKapell | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | OpenKapell | 가락은 저작권이 끝난 밀드레드 힐의 〈Good Morning to All〉(1893). 관현악 편곡은 오픈카펠이 새로 씀<br>The tune is “Good Morning to All” (1893) by Mildred J. Hill, whose copyright has ended. The orchestral arrangement was newly written by OpenKapell |
+| 소리 · Sound | MuseSounds (Muse Group) | **[감상 전용 · Listening only](#listening-only)** | [sounds.musescore.org](https://sounds.musescore.org/) | 완성된 연주를 듣기만 할 수 있습니다. 악기별 소리는 싣지 않습니다<br>You can only listen to the finished performance. Single-instrument sounds are not included |
+
+### 사계 중 겨울 2악장 (라르고) · Winter: Largo
+`packages/vivaldi-winter-largo/`
+
+| 무엇 · What | 만든 이 · By | 조건 · License | 온 곳 · Source | 고친 것 · Changes |
+|---|---|---|---|---|
+| 악보 · Score | smailliw (Mutopia Project) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [mutopiaproject.org](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=351) | Mutopia 351. 악보의 음을 연주 녹음의 때에 맞춤<br>Mutopia 351. The notes of the score were aligned to the timing of the recording |
+| 실제 연주 · Recording | John Harrison (violin), Wichita State University Chamber Players, conducted by Robert Turizziani, 2000 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:11_-_Vivaldi_Winter_mvt_2_Largo_-_John_Harrison_violin.ogg) | 앞부분을 자르고 음량을 조정함. 원문 화면의 조건은 CC BY-SA 1.0부터 4.0까지와 그 뒤 판. 녹음 저작권자의 허락을 위키미디어가 편지로 확인함<br>The beginning was trimmed and the level adjusted. The source page offers CC BY-SA 1.0 through 4.0 and later versions. Wikimedia confirmed the recording owner’s permission by letter |
+
+### 피아노 협주곡 1번 3악장 · Brahms Concerto No. 1
+`packages/brahms-pc1/`
+
+| 무엇 · What | 만든 이 · By | 조건 · License | 온 곳 · Source | 고친 것 · Changes |
+|---|---|---|---|---|
+| 악보 · Score | Breitkopf & Härtel, Brahms Sämtliche Werke 6 (1926-27, Hans Gál) | Public Domain | [imslp.org](https://imslp.org/wiki/Piano_Concerto_No.1,_Op.15_%28Brahms,_Johannes%29) | IMSLP #317582. 인쇄 악보를 보고 우리가 옮김. 1875년 초판 총보와 대조<br>IMSLP #317582. Entered by us from the printed score. Checked against the 1875 first-edition score |
+| 소리 · Sound | Alexander Holm (Salamander Grand Piano V3, CC BY 3.0) · MuseSounds (Muse Group) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), **[감상 전용 · Listening only](#listening-only)** | [sounds.musescore.org](https://sounds.musescore.org/)<br>[freepats.zenvoid.org](https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html) | 피아노는 Salamander Grand Piano V3, 음마다 뽑아 연주로 엮음. 완성된 연주를 듣기만 할 수 있습니다. 악기별 소리는 싣지 않습니다<br>The piano is Salamander Grand Piano V3, taken note by note and joined into a performance. You can only listen to the finished performance. Single-instrument sounds are not included |
+
+### 바이올린 협주곡 1악장 · Violin Concerto
+`packages/tchaik-vc/`
+
+| 무엇 · What | 만든 이 · By | 조건 · License | 온 곳 · Source | 고친 것 · Changes |
+|---|---|---|---|---|
+| 악보 · Score | Will Oram (Mutopia Project) | Public Domain | [mutopiaproject.org](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=466) | Mutopia 466. 악보의 음을 연주로 바꿈(빠르기, 세기, 호흡은 우리가 정함)<br>Mutopia 466. The notes were turned into a performance (we decided tempo, dynamics and breathing) |
+| 활 표 · Bowing marks<br>오케스트라 · Orchestra | Will Oram (Mutopia Project) | Public Domain | [mutopiaproject.org](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=466) | 활 표. 이음줄을 가져온 악보의 출처<br>Bowing table. The score the slurs were taken from |
+| 소리 · Sound | MuseSounds (Muse Group) | **[감상 전용 · Listening only](#listening-only)** | [sounds.musescore.org](https://sounds.musescore.org/) | 완성된 연주를 듣기만 할 수 있습니다. 악기별 소리는 싣지 않습니다<br>You can only listen to the finished performance. Single-instrument sounds are not included |
+
+### 녹턴 2번 (op.9-2) · Nocturne No. 2
+`packages/chopin-noc2/`
+
+| 무엇 · What | 만든 이 · By | 조건 · License | 온 곳 · Source | 고친 것 · Changes |
+|---|---|---|---|---|
+| 악보 · Score | Renato Biolcati Rinaldi (Mutopia Project) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [mutopiaproject.org](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1590) | Mutopia 1590. 악보의 음을 연주로 바꿈(빠르기, 세기, 호흡은 우리가 정함)<br>Mutopia 1590. The notes were turned into a performance (we decided tempo, dynamics and breathing) |
+| 소리 · Sound | Renato Biolcati Rinaldi (Mutopia Project, score) · Alexander Holm (Salamander Grand Piano V3, CC BY 3.0) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [freepats.zenvoid.org](https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html)<br>[mutopiaproject.org](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1590) | 완성된 소리는 악보와 같은 CC BY-SA 3.0 으로 씁니다. 피아노는 Salamander Grand Piano V3, 음마다 뽑아 연주로 엮음<br>The finished sound is shared under CC BY-SA 3.0, the same terms as the score. The piano is Salamander Grand Piano V3, taken note by note and joined into a performance |
+
+### 달빛 · Clair de lune
+`packages/clair-de-lune/`
+
+| 무엇 · What | 만든 이 · By | 조건 · License | 온 곳 · Source | 고친 것 · Changes |
+|---|---|---|---|---|
+| 악보 · Score | Keith OHara | Public Domain | [mutopiaproject.org](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1778) | Mutopia 1778. 악보의 음을 연주로 바꿈(빠르기, 세기, 호흡은 우리가 정함). 잘못 적힌 것으로 보이는 음 셋을 고침<br>Mutopia 1778. The notes were turned into a performance (we decided tempo, dynamics and breathing). Three notes that appeared to be misprints were corrected |
+| 소리 · Sound<br>마루 · Maru | Alexander Holm | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [freepats.zenvoid.org](https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html) | Salamander Grand Piano V3. 음마다 뽑아 연주로 엮음.<br>Salamander Grand Piano V3. Taken note by note and joined into a performance. |
+
+<a id="listening-only"></a>
+## 감상 전용 · Listening only
+
+위에서 '감상 전용'이라고 적은 연주는 MuseSounds로 만든 완성 연주이고 **MIT가 아닙니다.** 이 앱에서 듣는 것과 앱으로 만든 영상에 담아 나누는 것은 괜찮습니다. 소리 파일만 따로 나눠 주거나, 고치거나, 악기 소리를 떼어 내거나, AI 학습에 쓰지는 말아 주세요. 포크해서 다른 용도로 쓰실 때는 그 연주를 빼거나 다른 소리로 다시 만들어 주세요.
+Performances marked "Listening only" above are finished performances made with MuseSounds. **They are not under the MIT License.** You are free to listen to them in this app and to share them in the videos you make with it. Please do not hand out the sound files on their own, modify them, extract the instrument sounds, or use them to train AI. If you fork this app for another purpose, take those performances out or make them again with other sounds.
+
 ## 앱에 든 소리 · Sounds in the app
 
 | 무엇 · What | 만든 이 · By | 조건 · License | 온 곳 · Source |
@@ -166,16 +221,19 @@ Paintings and photos whose copyright has ended. We made them smaller and cropped
 | 작곡가 · Composer | 만든 이 · By | 조건 · License | 온 곳 · Source |
 |---|---|---|---|
 | 요한 제바스티안 바흐 · Johann Sebastian Bach | Elias Gottlob Haussmann, 1748 | Public Domain | [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach.jpg) |
+| 요하네스 브람스 · Johannes Brahms | Olga von Miller zu Aichholz, 1880 | Public Domain | [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:Johannes_Brahms_%281833%E2%80%931897%29_by_Olga_von_Miller_ca_1880.jpg) |
 | 프레데리크 쇼팽 · Frédéric Chopin | Maria Wodzińska, 1836 | Public Domain | [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:Chopin,_by_Wodzinska.JPG) |
+| 클로드 드뷔시 · Claude Debussy | Marcel Baschet, 1884 | Public Domain | [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:Claude_Debussy,_portrait_by_Marcel_Baschet_%281884%29.jpg) |
 | 에드바르 그리그 · Edvard Grieg | Eilif Peterssen, 1891 | Public Domain | [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:Eilif_Peterssen_-_Portrait_of_the_Composer_Edvard_Grieg_-_NG.M.00396_-_National_Museum_of_Art,_Architecture_and_Design.jpg) |
 | 에리크 사티 · Erik Satie | Suzanne Valadon, 1893 | Public Domain | [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:Suzanne_Valadon_-_Portrait_d%27Erik_Satie.jpg) |
 | 프란츠 폰 주페 · Franz von Suppé | Johann Michael Kupfer, 1892 | Public Domain | [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:Gem%C3%A4lde_-_Portrait_Franz_von_Suppe_-_J_M_Kupfer.jpg) |
 | 표트르 차이콥스키 · Pyotr Ilyich Tchaikovsky | Nikolai Kuznetsov, 1893 | Public Domain | [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:Portr%C3%A4t_des_Komponisten_Pjotr_I._Tschaikowski_%281840-1893%29.jpg) |
+| 안토니오 비발디 · Antonio Vivaldi | Unknown painter, 1723 | Public Domain | [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:Vivaldi.jpg) |
 
 ## 글꼴 · Font
 
-시작 화면의 제목 글꼴(`public/fonts/start-title.woff2`)은 나눔명조에서 쓰는 글자만 남기고 이름을 바꾼 것입니다. 조건은 SIL Open Font License 1.1이고 전문은 [public/fonts/start-title-OFL.txt](public/fonts/start-title-OFL.txt)에 있습니다. 새해 무대(`specials/newyear-2027/`)의 글자는 주아체에서 쓰는 글자만 남긴 것이고, 조건은 같은 OFL 1.1, 전문은 [specials/newyear-2027/licenses/ofl-jua.txt](specials/newyear-2027/licenses/ofl-jua.txt)에 있습니다.
-The title font of the start screen is Nanum Myeongjo, reduced to the letters we use and renamed. It is under the SIL Open Font License 1.1; the full text is in [public/fonts/start-title-OFL.txt](public/fonts/start-title-OFL.txt). The letters on the New Year stage (`specials/newyear-2027/`) are Jua, reduced to the letters we use, also under the OFL 1.1; the full text is in [specials/newyear-2027/licenses/ofl-jua.txt](specials/newyear-2027/licenses/ofl-jua.txt).
+시작 화면의 제목 글꼴(`public/fonts/start-title.woff2`)은 나눔명조에서 쓰는 글자만 남기고 이름을 바꾼 것입니다. 조건은 SIL Open Font License 1.1이고 전문은 [public/fonts/start-title-OFL.txt](public/fonts/start-title-OFL.txt)에 있습니다. 새해 무대와 생일 무대(`specials/newyear-2027/`, `specials/birthday/`, `specials/birthday-2027/`, `public/fonts/birthday-jua.woff2`)의 글자는 주아체에서 쓰는 글자만 남긴 것이고, 조건은 같은 OFL 1.1, 전문은 [specials/newyear-2027/licenses/ofl-jua.txt](specials/newyear-2027/licenses/ofl-jua.txt)에 있습니다. 생일 무대 폴더에 함께 든 `specials/birthday/fonts/birthday-myeongjo-*.woff2`는 나눔명조에서 쓰는 글자만 남기고 이름을 바꾼 것이고, 조건은 같은 OFL 1.1, 전문은 [specials/birthday/licenses/ofl-nanum-myeongjo.txt](specials/birthday/licenses/ofl-nanum-myeongjo.txt)에 있습니다.
+The title font of the start screen is Nanum Myeongjo, reduced to the letters we use and renamed. It is under the SIL Open Font License 1.1; the full text is in [public/fonts/start-title-OFL.txt](public/fonts/start-title-OFL.txt). The letters on the New Year and birthday stages (`specials/newyear-2027/`, `specials/birthday/`, `specials/birthday-2027/`, `public/fonts/birthday-jua.woff2`) are Jua, reduced to the letters we use, also under the OFL 1.1; the full text is in [specials/newyear-2027/licenses/ofl-jua.txt](specials/newyear-2027/licenses/ofl-jua.txt). The `specials/birthday/fonts/birthday-myeongjo-*.woff2` files are Nanum Myeongjo, reduced to the letters we use and renamed, also under the OFL 1.1; the full text is in [specials/birthday/licenses/ofl-nanum-myeongjo.txt](specials/birthday/licenses/ofl-nanum-myeongjo.txt).
 
 ## MIT KEMAR
 

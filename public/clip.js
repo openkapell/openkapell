@@ -1,16 +1,19 @@
-// 영상 받기: 스페셜 무대의 한 대목을 이 기기에서 mp4 로 만든다 (2026-12-27, 마루 )
-// 1. 어느 대목인지, 끝 카드에 무엇을 적는지는 무대(def.clip)가 정한다. 단추는 그런 무대를 켰을 때만 '받는 사람' 옆에 있고, 전체 화면에서는 보이지 않는다
+// 영상 받기: 스페셜 무대와 모든 곡의 무대를 이 기기에서 mp4 로 만든다 (2026-12-27 마루, 2026-12-29 나래 전 곡 확장)
+// 1. 스페셜 무대(def.clip)는 기존대로 '받는 사람' 옆에 금색 단추로 뜨고, 일반 곡은 무대 왼쪽 위에 차분한 단추로 뜬다. 전체 화면에서는 보이지 않는다
 // 2. 무대를 화면 밖에 1920×1080 으로 한 장씩 그려 브라우저의 인코더(WebCodecs)로 옮긴다. 재생 빠르기와 상관없어 느린 기기에서도 장면이 빠지지 않는다
-// 3. 소리는 완성 음원(main)만 쓴다. 악기 하나 크게 듣기나 자리에서 듣기를 켜 두었어도 그렇다
-// 4. 이름과 영상은 서버로 보내지 않는다
+// 3. 소리는 완성 음원(main) 또는 선택한 녹음을 쓴다. 악기 하나 크게 듣기나 자리에서 듣기를 켜 두었어도 그렇다
+// 4. 이름과 영상은 서버로 보내지 않는다. 홍보를 위해 오른쪽 아래에 openkapell.com 워터마크가 작게 들어간다
 window.Clip = (() => {
-  const W = 1920, H = 1080, FPS = 30, RATE = 48000, SITE = ['github.com/openkapell', 'openkapell.com'], me = { on: false }, S = () => window.Specials;
+  const W = 1920, H = 1080, FPS = 30, RATE = 48000, SITE = ['openkapell.com', 'github.com/openkapell'], me = { on: false }, S = () => window.Specials, SC = () => window.StageClip;
   const ICON = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9M6.200 8.600 10 12.400l3.800-3.800M3.500 16.500h13"/></svg>', X = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15"/></svg>';
   const SOFT = /Chrome\//.test(navigator.userAgent) ? 'medium' : 'high'; // 앱 화면(app.js 의 SMOOTH)과 같게. 크롬은 high 에서 큰 그림을 한 장에 0.1초 가까이 걸려 줄인다
-  let def = null, who = '', view = '', was = false, job = null, part = null, fine = true, made = new Map(); // part: 고른 대목(def.clip.parts 의 하나), fine: 고화질 // made: 이 이름으로 만든 영상들. 'full-hd' → { blob, url, poster }. 자리를 아끼려고 마지막 둘만 둔다
-  const mmss = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`, size = (n) => `${Math.max(1, Math.round(n / 1e6))}MB`;
-  const mainFile = () => { const m = metaOf(state.scoreName), by = (m && m.synthByPiano) || {}; return m ? by[state.preset] || by.steinway || m.synthFile || null : null; };
-  const here = () => { const d = spec.on && state.mode !== 'recording' ? specialHere() : null; return d && d.clip && d.clip.look === S().look(d, state.scoreName) && mainFile() ? d : null; };
+  const SANS = "-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif";
+  let def = null, who = '', view = '', was = false, job = null, part = null, fine = true, made = new Map();
+  let mode = 'full', spanKey = '30', startSec = 0, totalSec = 0, songTitle = '', stageNote = '', pvTimer = 0; // 일반 곡 상태
+  const mmss = (s) => `${Math.floor(Math.max(0, s) / 60)}:${String(Math.floor(Math.max(0, s) % 60)).padStart(2, '0')}`, size = (n) => `${Math.max(1, Math.round(n / 1e6))}MB`;
+  const mainFile = () => (SC() ? SC().audioFile() : null);
+  const specialClip = () => { const d = spec.on && state.mode !== 'recording' ? specialHere() : null; return d && d.clip && d.clip.look === S().look(d, state.scoreName) && mainFile() ? d : null; };
+  const generalReady = () => Boolean(state.parsed && !state.home && SC() && mainFile());
   const nameOf = (d) => S().answers(d)[d.ask[0].key] || '';
 
   // ----- mp4 상자 -----
@@ -18,7 +21,6 @@ window.Clip = (() => {
   const join = (L) => { const o = new Uint8Array(L.reduce((a, x) => a + x.length, 0)); let p = 0; L.forEach((x) => { o.set(x, p); p += x.length; }); return o; };
   const box = (t, ...L) => { const b = join(L); return join([u32(b.length + 8), str(t), b]); }, list32 = (a) => { const o = new DataView(new ArrayBuffer(a.length * 4)); a.forEach((n, i) => o.setUint32(i * 4, n >>> 0)); return new Uint8Array(o.buffer); };
   const MAT = list32([65536, 0, 0, 0, 65536, 0, 0, 0, 1073741824]);
-  // T = { video, w, h, scale, step, conf(avcC 또는 AudioSpecificConfig), color, list:[{ data, key, pts }], skip(앞에서 버릴 만큼, scale 단위), len(보일 길이, scale 단위) }
   function trak(T, id, chunks) {
     const n = T.list.length, ms = Math.round(T.len / T.scale * 1000), off = T.video ? T.list.map((s, i) => s.pts - i * T.step) : [0], shift = Math.max(0, -Math.min(...off)), late = off.some((x) => x !== 0);
     const entry = T.video
@@ -52,9 +54,10 @@ window.Clip = (() => {
     }
     return null;
   }
-  async function sound(url, from, len, sig) { const rise = from > 0 ? .3 : .02; // 그 대목만 잘라 앞뒤를 부드럽게
+  async function sound(url, from, len, sig, tailFade = 2.3) {
+    const rise = from > 0 ? Math.min(0.3, len * 0.15) : 0.02, drop = Math.min(tailFade, Math.max(0.05, len * 0.25));
     const r = await fetch(url, { signal: sig }); if (!r.ok) throw new Error(tr('소리를 받지 못했습니다', 'Could not load the sound')); const raw = await r.arrayBuffer(), o = new OfflineAudioContext(2, Math.round(len * RATE), RATE), b = await o.decodeAudioData(raw);
-    const s = o.createBufferSource(), g = o.createGain(); s.buffer = b; g.gain.setValueAtTime(0, 0); g.gain.linearRampToValueAtTime(1, rise); g.gain.setValueAtTime(1, len - 2.3); g.gain.linearRampToValueAtTime(0, len - .02); s.connect(g).connect(o.destination); s.start(0, from); return o.startRendering();
+    const s = o.createBufferSource(), g = o.createGain(); s.buffer = b; g.gain.setValueAtTime(0, 0); g.gain.linearRampToValueAtTime(1, rise); g.gain.setValueAtTime(1, Math.max(rise, len - drop)); g.gain.linearRampToValueAtTime(0, Math.max(rise + 0.01, len - 0.02)); s.connect(g).connect(o.destination); s.start(0, from); return o.startRendering();
   }
   // AAC 인코더는 소리 앞에 빈 조각을 붙인다(애플 2112표본, 다른 기기는 다르다). 앞부분을 다시 풀어 원래 소리와 맞대어 얼마나 밀렸는지 잰다. 그만큼을 목차에서 건너뛴다
   async function lag(list, conf, L) {
@@ -68,7 +71,7 @@ window.Clip = (() => {
       return best > .9 ? k + cut : 2112;
     } catch (e) { return 2112; }
   }
-  function asc(b) { // 소리 설정(AudioSpecificConfig). 사파리는 이것을 상자 몇 겹(3 → 4 → 5)으로 싸서 준다
+  function asc(b) {
     if (b[0] !== 3) return b; let p = 0; const head = () => { const t = b[p++]; let n = 0, x; do { x = b[p++]; n = n << 7 | x & 127; } while (x & 128); return [t, n]; };
     head(); p += 3; while (p < b.length) { const [t, n] = head(); if (t === 5) return b.slice(p, p + n); p += t === 4 ? 13 : n; } return null;
   }
@@ -80,34 +83,56 @@ window.Clip = (() => {
     const own = (conf && asc(conf)) || u8(0x11, 0x90); return { video: false, scale: RATE, step: 1024, conf: own, list, len: n, skip: await lag(list, conf || own, L) };
   }
   const bytes = (d) => new Uint8Array(d.buffer ? d.buffer.slice(d.byteOffset, d.byteOffset + d.byteLength) : d.slice(0));
-  function painter(d, to, q, w, h) { // 무대 한 장 + 구석의 주소 + 끝 카드
+
+  function drawWatermark(g, alpha) {
+    g.font = `500 30px ${SANS}`; g.textAlign = 'right'; g.textBaseline = 'middle'; g.lineJoin = 'round';
+    g.globalAlpha = alpha; g.strokeStyle = 'rgba(8,10,16,.58)'; g.lineWidth = 5; g.strokeText(SITE[0], 1876, 1042);
+    g.fillStyle = '#ffffff'; g.fillText(SITE[0], 1876, 1042);
+  }
+  function painterSpecial(d, to, q, w, h) { // 스페셜 무대 한 장 + 오른쪽 아래 openkapell.com + 끝 카드
     const N = state.syncedNotes || state.parsed.notes, at = S().beatOf(d, N), sec = (b) => S().secOf(d, N, b), c = d.clip, cv = document.createElement('canvas'); cv.width = w; cv.height = h; const g = cv.getContext('2d', { alpha: false });
     const inst = lanes.list.map((x) => { const r = lanes.range.get(x.id) || [60, 60]; return [x.id, x.short, x.tone, x.row, r[0], r[1], x.ord]; }), st = S().open(d, N, inst, W, H, state.scoreName, { clip: !q.guide }), k = w / W, from = q.from ? sec(q.from) : 0, end = state.parsed.durationSec, card = q.after ? end : sec(q.card), len = Math.round(((q.after ? end + q.after : sec(q.to)) - from) * FPS) / FPS;
     const say = (s, x, y, z, al, col, side = 'center') => { let q = z; g.font = `400 ${q}px ${c.font}, sans-serif`; const m = g.measureText(s).width; if (m > 1700) { q = z * 1700 / m; g.font = `400 ${q}px ${c.font}, sans-serif`; } g.globalAlpha = al; g.textAlign = side; g.lineWidth = q * .16; g.strokeText(s, x, y); g.fillStyle = col; g.fillText(s, x, y); };
-    return { cv, from, len, poster: sec(c.poster) - from, end: () => { cv.width = cv.height = 0; }, paint(t) { // t: 영상의 초
+    return { cv, from, len, poster: sec(c.poster) - from, tailFade: 2.3, end: () => { cv.width = cv.height = 0; }, paint(t) {
       g.setTransform(k, 0, 0, k, 0, 0); g.globalAlpha = 1; g.imageSmoothingQuality = SOFT; g.save(); st.draw(g, from + t, -1, at(from + t)); g.restore();
       const u = Math.min(1, Math.max(0, (from + t - card) / .6)), e = u * u * (3 - 2 * u); g.save(); g.setTransform(k, 0, 0, k, 0, 0); g.textBaseline = 'middle'; g.lineJoin = 'round'; g.strokeStyle = 'rgba(30,20,80,.55)';
-      if (e < 1) say(SITE[0], 1884, 1042, 32, .8 * (1 - e), '#fff', 'right');
+      if (e < 1) say(SITE[0], 1884, 1042, 32, .72 * (1 - e), '#fff', 'right');
       if (e > 0) { g.globalAlpha = e * .93; g.fillStyle = '#0d1038'; g.fillRect(0, 0, W, H); say(c.title(to), 960, 455, 132, e, '#ffe08a'); say('Orchestra by OpenKapell', 960, 630, 58, e, '#fff7e6'); say(SITE[0], 960, 720, 54, e, '#cfd4ff'); say(SITE[1], 960, 796, 40, e * .7, '#cfd4ff'); }
-      if (t < .4) { g.globalAlpha = 1 - t / .4; g.fillStyle = '#000'; g.fillRect(0, 0, W, H); } g.restore(); // 어둠에서 열린다
+      if (t < .4) { g.globalAlpha = 1 - t / .4; g.fillStyle = '#000'; g.fillRect(0, 0, W, H); } g.restore();
+    } };
+  }
+  function painterGeneral(from, len, w, h) { // 일반 곡 무대 한 장 + 오른쪽 아래 은은한 openkapell.com 워터마크 (끝 카드 없음)
+    const cv = document.createElement('canvas'); cv.width = w; cv.height = h; const g = cv.getContext('2d', { alpha: false });
+    const st = SC().open(W, H), k = w / W, cleanLen = Math.max(1, Math.round(len * FPS) / FPS);
+    return { cv, from, len: cleanLen, poster: Math.min(cleanLen * 0.25, 2), note: st.note || '', tailFade: 1.0, end: () => { cv.width = cv.height = 0; }, paint(t) {
+      g.setTransform(k, 0, 0, k, 0, 0); g.globalAlpha = 1; g.imageSmoothingQuality = SOFT; g.save(); st.draw(g, from + t); g.restore();
+      g.save(); g.setTransform(k, 0, 0, k, 0, 0);
+      const fadeOut = cleanLen > 1 && t > cleanLen - 0.45 ? Math.min(1, (t - (cleanLen - 0.45)) / 0.45) : 0;
+      const fadeIn = t < 0.35 ? 1 - t / 0.35 : 0;
+      drawWatermark(g, 0.62 * (1 - Math.max(fadeIn, fadeOut)));
+      if (fadeIn > 0) { g.globalAlpha = fadeIn; g.fillStyle = '#000'; g.fillRect(0, 0, W, H); }
+      else if (fadeOut > 0) { g.globalAlpha = fadeOut; g.fillStyle = '#000'; g.fillRect(0, 0, W, H); }
+      g.restore();
     } };
   }
   const soon = (p, ms) => { let k; return Promise.race([p, new Promise((_, no) => { k = setTimeout(() => no(new Error(tr('인코더가 답하지 않음', 'The encoder did not answer'))), ms); })]).finally(() => clearTimeout(k)); };
-  async function mode(c) { // 사파리(WebKit)는 품질 우선(quality)으로 넣으면 그림이 나오지 않고 멈춘다. 몇 장을 넣어 보고 안 되면 실시간(realtime)으로 만든다
+  async function modeOf(c) { // 사파리(WebKit)는 품질 우선(quality)으로 넣으면 그림이 나오지 않고 멈춘다. 몇 장을 넣어 보고 안 되면 실시간(realtime)으로 만든다
     const cv = document.createElement('canvas'); cv.width = c.width; cv.height = c.height; cv.getContext('2d').fillRect(0, 0, 8, 8); let n = 0, e = null;
     try { e = new VideoEncoder({ output: () => { n++; }, error: () => {} }); e.configure(c); for (let i = 0; i < 8; i++) { const f = new VideoFrame(cv, { timestamp: Math.round(i * 1e6 / FPS) }); e.encode(f, { keyFrame: !i }); f.close(); } await soon(e.flush(), 1500); } catch (x) { n = 0; } finally { if (e && e.state !== 'closed') e.close(); cv.width = 0; }
     return n === 8 ? c : { ...c, latencyMode: 'realtime' };
   }
-  async function build(d, to, q, high, J, tell) {
-    const ok = await able(high); if (!ok) throw Object.assign(new Error(tr('못 만드는 기기', 'Not supported on this device')), { cannot: true }); await S().letters(d, d.clip.look); if (J.stop) throw gone();
-    const P = painter(d, to, q, ok.width, ok.height), n = Math.round(P.len * FPS), step = 512, list = []; let enc = null, conf = null, color = null, bad = null, lock = null;
+  async function build(specDef, to, q, genFrom, genLen, high, J, tell) {
+    const ok = await able(high); if (!ok) throw Object.assign(new Error(tr('못 만드는 기기', 'Not supported on this device')), { cannot: true });
+    if (specDef) { await S().letters(specDef, specDef.clip.look); if (J.stop) throw gone(); }
+    const P = specDef ? painterSpecial(specDef, to, q, ok.width, ok.height) : painterGeneral(genFrom, genLen, ok.width, ok.height);
+    const n = Math.round(P.len * FPS), step = 512, list = []; let enc = null, conf = null, color = null, bad = null, lock = null;
     try {
       try { lock = navigator.wakeLock && await navigator.wakeLock.request('screen'); } catch (e) { /* 화면이 꺼질 수 있다 */ }
-      const a = await encodeSound(await sound(PKG.sound(J.file) || `/api/audio/${encodeURIComponent(J.file)}`, P.from, P.len, J.net.signal)); if (J.stop) throw gone();
+      const a = await encodeSound(await sound(PKG.sound(J.file) || `/api/audio/${encodeURIComponent(J.file)}`, P.from, P.len, J.net.signal, P.tailFade)); if (J.stop) throw gone();
       enc = new VideoEncoder({ output: (c, m) => { const b = new Uint8Array(c.byteLength); c.copyTo(b); list.push({ data: b, key: c.type === 'key', pts: Math.round(c.timestamp * FPS / 1e6) * step }); const x = m && m.decoderConfig; if (x && x.description) { conf = bytes(x.description); const s = x.colorSpace; color = s && [{ bt709: 1, bt470bg: 5, smpte170m: 6 }[s.primaries], { bt709: 1, smpte170m: 6, 'iec61966-2-1': 13 }[s.transfer], { rgb: 0, bt709: 1, bt470bg: 5, smpte170m: 6 }[s.matrix]]; if (color && color.some((v) => v === undefined)) color = null; } }, error: (e) => { bad = e; } });
-      enc.configure(await mode(ok)); let idle = 0;
+      enc.configure(await modeOf(ok)); let idle = 0;
       for (let i = 0; i < n; i++) {
-        idle = 0; while (enc.encodeQueueSize > 6 && !J.stop && !bad) { if (++idle > 400) throw new Error(tr('인코더가 멈춤', 'The encoder stopped')); await new Promise((r) => { enc.addEventListener('dequeue', r, { once: true }); setTimeout(r, 50); }); } // 화면이 가려지면 시계가 느려지므로 인코더의 알림을 먼저 믿는다
+        idle = 0; while (enc.encodeQueueSize > 6 && !J.stop && !bad) { if (++idle > 400) throw new Error(tr('인코더가 멈춤', 'The encoder stopped')); await new Promise((r) => { enc.addEventListener('dequeue', r, { once: true }); setTimeout(r, 50); }); }
         if (J.stop) throw gone(); if (bad) throw bad;
         P.paint(i / FPS); const f = new VideoFrame(P.cv, { timestamp: Math.round(i * 1e6 / FPS), duration: Math.round(1e6 / FPS), alpha: 'discard' }); enc.encode(f, { keyFrame: i % 60 === 0 }); f.close(); tell(i + 1, n, P.cv, i === Math.round(P.poster * FPS)); await breath();
       }
@@ -116,18 +141,67 @@ window.Clip = (() => {
     } finally { if (enc && enc.state !== 'closed') enc.close(); if (lock) lock.release().catch(() => {}); P.end(); }
   }
 
+  // ----- 일반 곡 구간 계산 -----
+  const genSpans = () => {
+    const D = Math.max(1, Math.floor(totalSec));
+    if (D <= 65) return [{ key: 'all', label: tr('전체 곡', 'Full piece'), len: totalSec }, ...(D >= 35 ? [{ key: '30', label: tr('30초', '30 sec'), len: 30 }] : [])];
+    return [{ key: '30', label: tr('30초', '30 sec'), len: 30 }, { key: '60', label: tr('1분', '1 min'), len: 60 }, { key: 'all', label: tr('전체 곡', 'Full piece'), len: totalSec }];
+  };
+  const genLenNow = () => (spanKey === 'all' ? totalSec : Math.min(Number(spanKey) || 30, totalSec));
+  const genMaxStart = () => Math.max(0, Math.floor(totalSec - genLenNow()));
+  const genFromNow = () => (spanKey === 'all' ? 0 : Math.min(Math.max(0, Math.floor(startSec)), genMaxStart()));
+
   // ----- 화면 -----
-  function place() { // '받는 사람' 단추의 오른쪽. 자리가 모자라면 그 아래. ask.js 가 자리를 잡을 때마다 부른다
-    const b = $('clip-btn'), a = $('ask-btn'), d = here(); b.hidden = !d || a.hidden; if (b.hidden || full.on) return; if (!b.firstChild) b.innerHTML = `${ICON}${tr('영상 받기', 'Get a video')}`;
-    const s = $('stream'), x = a.offsetLeft + a.offsetWidth + 8, tight = x + b.offsetWidth > s.offsetLeft + s.offsetWidth - 54; b.style.left = `${tight ? a.offsetLeft : x}px`; b.style.top = `${a.offsetTop + (tight ? 46 : 0)}px`;
+  function place() { // 스페셜(def.clip)은 '받는 사람' 옆 금색, 일반 곡은 무대 왼쪽 위 차분한 단추. ask.js 가 자리를 잡을 때마다 부른다
+    const b = $('clip-btn'), a = $('ask-btn'), d = specialClip(), any = !d && generalReady();
+    b.hidden = (!d && !any) || (d && a.hidden);
+    if (b.hidden || full.on) return;
+    if (!b.firstChild) b.innerHTML = `${ICON}${tr('영상 받기', 'Get a video')}`;
+    b.classList.toggle('plain', !d);
+    const s = $('stream');
+    if (d) {
+      const x = a.offsetLeft + a.offsetWidth + 8, tight = x + b.offsetWidth > s.offsetLeft + s.offsetWidth - 54;
+      b.style.left = `${tight ? a.offsetLeft : x}px`; b.style.top = `${a.offsetTop + (tight ? 46 : 0)}px`;
+    } else {
+      b.style.left = `${s.offsetLeft + 8}px`; b.style.top = `${s.offsetTop + 8}px`;
+    }
   }
-  const B = () => $('clip-box'), title = () => `${def.clip.name(who)}${part === def.clip.parts[0] ? '' : ` ${part.label}`}${fine ? '' : tr(' 저화질', ' low quality')}`, id = () => `${part.key}-${fine ? 'hd' : 'sd'}`, pic = '<div class="pv"><canvas width="960" height="540"></canvas><span class="ln"></span></div>', act = (...L) => `<div class="act">${L.join('')}</div>`, btn = (v, t, c = '') => `<button type="button" data-clip="${v}"${c && ` class="${c}"`}>${t}</button>`;
+  const B = () => $('clip-box');
+  const title = () => (def
+    ? `${def.clip.name(who)}${part === def.clip.parts[0] ? '' : ` ${part.label}`}${fine ? '' : tr(' 저화질', ' low quality')}`
+    : `${songTitle}${spanKey === 'all' ? '' : ` ${mmss(genFromNow()).replace(':', 'm')}s`}${fine ? '' : tr(' 저화질', ' low quality')}`);
+  const id = () => (def
+    ? `sp|${def.id}|${who}|${part.key}|${fine ? 'hd' : 'sd'}`
+    : `gn|${SC().key()}|${spanKey}|${genFromNow()}|${fine ? 'hd' : 'sd'}`);
+  const pic = '<div class="pv"><canvas width="960" height="540"></canvas><span class="ln"></span></div>';
+  const act = (...L) => `<div class="act">${L.join('')}</div>`;
+  const btn = (v, t, c = '') => `<button type="button" data-clip="${v}"${c && ` class="${c}"`}>${t}</button>`;
   const text = (sel, s) => { const e = B().querySelector(sel); if (e) e.textContent = s; };
   const show = (src) => { const c = B().querySelector('.pv canvas'); if (c && src.width) c.getContext('2d').drawImage(src, 0, 0, c.width, c.height); };
   const shareable = (f) => { try { return matchMedia('(pointer:coarse)').matches && Boolean(navigator.canShare && navigator.canShare({ files: [f] })); } catch (e) { return false; } };
+
+  function previewGeneral() {
+    if (!me.on || view !== 'ask' || def) return;
+    try {
+      const from = genFromNow(), len = genLenNow(), P = painterGeneral(from, len, 960, 540);
+      stageNote = P.note; P.paint(Math.min(len * 0.25, 2)); show(P.cv); P.end();
+    } catch (e) { console.error(tr('영상 미리보기', 'Video preview'), e); }
+    mark();
+  }
   function paint(v) { // 이름은 글자로만 넣는다(textContent)
     view = v; const b = B(); let first = '';
-    if (v === 'ask') { b.innerHTML = `<h3></h3>${pic}<div class="pk" role="group" aria-label="${tr('담을 부분', 'What to include')}">${def.clip.parts.map((q) => `<button type="button" data-clip="pick" data-part="${q.key}">${q.label}<i></i></button>`).join('')}</div><div class="pk ql" role="group" aria-label="${tr('화질', 'Quality')}">${btn('hd', `${tr('고화질', 'High')}<i></i>`)}${btn('sd', `${tr('저화질', 'Low')}<i></i>`)}</div><p class="sy"></p><p class="m">${tr('이 기기에서 만듭니다. 이름은 서버로 보내지 않습니다. 끝에 OpenKapell 주소가 잠깐 나옵니다.', 'The video is made on this device. The name is not sent to a server. The OpenKapell address appears briefly at the end.')}</p>${act(btn('close', tr('취소', 'Cancel')), btn('make', tr('영상 만들기', 'Make the video'), 'g'))}`; text('h3', `${tr(`${def.clip.name(who)} 영상`, `${def.clip.name(who)} video`)}`); mark(); first = 'make'; }
+    if (v === 'ask' && def) {
+      b.innerHTML = `<h3></h3>${pic}<div class="pk" role="group" aria-label="${tr('담을 부분', 'What to include')}">${def.clip.parts.map((q) => `<button type="button" data-clip="pick" data-part="${q.key}">${q.label}<i></i></button>`).join('')}</div><div class="pk ql" role="group" aria-label="${tr('화질', 'Quality')}">${btn('hd', `${tr('고화질', 'High')}<i></i>`)}${btn('sd', `${tr('저화질', 'Low')}<i></i>`)}</div><p class="sy"></p><p class="m">${tr('이 기기에서 만듭니다. 이름은 서버로 보내지 않습니다. 오른쪽 아래에 openkapell.com이 작게 들어가고 끝에 주소가 잠깐 나옵니다.', 'The video is made on this device. The name is not sent to a server. A small openkapell.com watermark appears in the bottom right, and the address shows briefly at the end.')}</p>${act(btn('close', tr('취소', 'Cancel')), btn('make', tr('영상 만들기', 'Make the video'), 'g'))}`;
+      text('h3', `${tr(`${def.clip.name(who)} 영상`, `${def.clip.name(who)} video`)}`); mark(); first = 'make';
+    }
+    if (v === 'ask' && !def) {
+      const spans = genSpans();
+      b.innerHTML = `<h3></h3>${pic}<div class="pk" role="group" aria-label="${tr('담을 길이', 'Length')}">${spans.map((q) => `<button type="button" data-clip="span" data-span="${q.key}">${q.label}<i>${mmss(q.len)}</i></button>`).join('')}</div><div class="rg"><div class="rh"><span>${tr('시작 위치', 'Start time')}</span><b></b></div><input type="range" id="clip-from" min="0" max="0" step="1" value="0" aria-label="${tr('시작 위치', 'Start time')}"></div><div class="pk ql" role="group" aria-label="${tr('화질', 'Quality')}">${btn('hd', `${tr('고화질', 'High')}<i></i>`)}${btn('sd', `${tr('저화질', 'Low')}<i></i>`)}</div><p class="sy"></p><p class="m">${tr('이 기기에서 만듭니다. 오른쪽 아래에 openkapell.com이 작게 들어갑니다.', 'Made on this device. A small openkapell.com watermark appears in the bottom right.')}</p>${act(btn('close', tr('취소', 'Cancel')), btn('make', tr('영상 만들기', 'Make the video'), 'g'))}`;
+      text('h3', `${tr(`${songTitle} 영상`, `${songTitle} video`)}`);
+      const rng = b.querySelector('#clip-from');
+      rng.addEventListener('input', () => { startSec = Number(rng.value); mark(); clearTimeout(pvTimer); pvTimer = setTimeout(previewGeneral, 80); });
+      mark(); first = 'make';
+    }
     if (v === 'make') { b.innerHTML = `<h3>${tr('영상을 만들고 있어요', 'Making your video')}</h3>${pic}<div class="pn"><span></span><b>0%</b></div><div class="bar" role="progressbar" aria-label="${tr('영상 만들기', 'Making the video')}" aria-valuemin="0" aria-valuemax="100"><i></i></div><p class="m">${tr('다 될 때까지 이 화면을 켜 두세요.', 'Please keep this screen on until it is done.')}</p>${act(btn('stop', tr('그만두기', 'Stop'), 'e'))}`; text('.pn span', `${tr(`${title()} 영상`, `${title()} video`)}`); first = 'stop'; }
     if (v === 'done') { const f = file(), s = shareable(f); b.innerHTML = `<h3>${tr('영상이 다 됐어요', 'Your video is ready')}</h3><button type="button" class="x" data-clip="close" aria-label="${tr('닫기', 'Close')}">${X}</button><div class="pv"><video controls playsinline preload="metadata"></video></div><p><span></span> <i></i></p>${s ? act(btn('save', tr('저장', 'Save'), 'e'), btn('send', tr('친구에게 보내기', 'Send to a friend'), 'g')) : act(btn('close', tr('닫기', 'Close')), btn('save', tr('내려받기', 'Download'), 'g'))}${act(btn('other', tr('다른 영상도 만들기', 'Make another video'), 'e'))}<p class="m">${s ? tr('친구에게 보내기를 누르면 공유 창이 열립니다.', '“Send to a friend” opens the share sheet.') : tr('메신저로 보낼 때 파일로 보내면 화질이 그대로입니다.', 'In a messenger, send it as a file to keep the quality.')}</p>`; text('p span', f.name); text('p i', `· ${size(f.size)}`); const e = b.querySelector('video'); const m = made.get(id()); if (m.poster) e.poster = m.poster; e.src = m.url; first = s ? 'send' : 'save'; }
     if (v === 'fail' || v === 'cannot') { b.innerHTML = v === 'fail' ? `<h3>${tr('영상을 만들지 못했어요', 'Could not make the video')}</h3><p>${tr('인터넷 연결을 확인하고 다시 해 보세요. 만드는 동안 다른 앱으로 가면 멈출 수 있습니다.', 'Check your connection and try again. It may stop if you switch to another app while it is being made.')}</p>${act(btn('close', tr('닫기', 'Close')), btn('make', tr('다시 하기', 'Try again'), 'g'))}` : `<h3>${tr('이 브라우저에서는 만들 수 없어요', 'This browser cannot make videos')}</h3><p>${tr('영상을 만드는 기능이 없는 브라우저입니다. 새 버전으로 올리거나 컴퓨터의 크롬에서 열어 주세요.', 'This browser has no video maker. Update it, or open the app in Chrome on a computer.')}</p>${act(btn('close', tr('닫기', 'Close'), 'e'))}`; first = v === 'fail' ? 'make' : 'close'; }
@@ -135,36 +209,88 @@ window.Clip = (() => {
   }
   const file = () => new File([made.get(id()).blob], `${title().replace(/[\\/:*?"<>|]/g, '')}.mp4`, { type: 'video/mp4' });
   function open() {
-    const d = here(); if (!d || me.on) return; who = nameOf(d); if (!who) { window.Ask.open(open); return; } // 이름을 먼저 적는다
-    def = d; was = state.playing; if (was) audioEl.pause(); me.on = true; if (made.who !== who || made.def !== d) { drop(); part = null; } made.who = who; made.def = d; if (!part || !def.clip.parts.includes(part) || !made.has(id())) { part = def.clip.parts[0]; fine = true; } B().showModal(); if (made.has(id())) paint('done'); else ask();
+    if (me.on) return;
+    const d = specialClip();
+    if (d) {
+      who = nameOf(d); if (!who) { window.Ask.open(open); return; }
+      def = d; mode = 'special'; was = state.playing; if (was) audioEl.pause(); me.on = true;
+      if (made.who !== who || made.def !== d) { drop(); part = null; }
+      made.who = who; made.def = d;
+      if (!part || !def.clip.parts.includes(part) || !made.has(id())) { part = def.clip.parts[0]; fine = true; }
+      B().showModal(); if (made.has(id())) paint('done'); else ask();
+      return;
+    }
+    if (!generalReady()) return;
+    def = null; mode = 'general'; was = state.playing; if (was) audioEl.pause(); me.on = true;
+    totalSec = Math.max(1, SC().duration()); songTitle = SC().title(); stageNote = '';
+    const spans = genSpans(); spanKey = spans[0].key;
+    const maxS = genMaxStart(); startSec = Math.min(Math.floor(SC().now()), maxS); fine = true;
+    B().showModal(); if (made.has(id())) paint('done'); else ask();
   }
-  function mark() { // 고른 대목을 보인다. 길이는 그림을 그릴 때 안다
-    const on = { pick: (b) => b.dataset.part === part.key, hd: () => fine, sd: () => !fine }; B().querySelectorAll('.pk button').forEach((b) => b.setAttribute('aria-pressed', on[b.dataset.clip](b))); text('.sy', part.say); text('[data-clip=make]', made.has(id()) ? tr('만든 영상 보기', 'Watch the finished video') : tr('영상 만들기', 'Make a video'));
-    const n = lens[part.key]; if (n) { text('.ln', mmss(n)); text('[data-clip=hd] i', `${tr(`최대 ${size((6e6 + 192e3) * n / 8)}`, `Up to ${size((6e6 + 192e3) * n / 8)}`)}`); text('[data-clip=sd] i', `${tr(`최대 ${size((3.5e6 + 192e3) * n / 8)}`, `Up to ${size((3.5e6 + 192e3) * n / 8)}`)}`); }
+  function mark() {
+    const b = B();
+    if (def) {
+      const on = { pick: (x) => x.dataset.part === part.key, hd: () => fine, sd: () => !fine }; b.querySelectorAll('.pk button').forEach((x) => x.setAttribute('aria-pressed', on[x.dataset.clip](x))); text('.sy', part.say); text('[data-clip=make]', made.has(id()) ? tr('만든 영상 보기', 'Watch the finished video') : tr('영상 만들기', 'Make a video'));
+      const n = lens[part.key]; if (n) { text('.ln', mmss(n)); text('[data-clip=hd] i', `${tr(`최대 ${size((6e6 + 192e3) * n / 8)}`, `Up to ${size((6e6 + 192e3) * n / 8)}`)}`); text('[data-clip=sd] i', `${tr(`최대 ${size((3.5e6 + 192e3) * n / 8)}`, `Up to ${size((3.5e6 + 192e3) * n / 8)}`)}`); }
+      return;
+    }
+    const on = { span: (x) => x.dataset.span === spanKey, hd: () => fine, sd: () => !fine };
+    b.querySelectorAll('.pk button').forEach((x) => x.setAttribute('aria-pressed', on[x.dataset.clip](x)));
+    const len = genLenNow(), from = genFromNow(), maxS = genMaxStart(), rg = b.querySelector('.rg'), rng = b.querySelector('#clip-from');
+    if (rg && rng) {
+      rg.hidden = spanKey === 'all' || maxS < 1;
+      rng.max = String(maxS); rng.value = String(from);
+      text('.rh b', `${mmss(from)} – ${mmss(Math.min(totalSec, from + len))}`);
+    }
+    text('.ln', mmss(len));
+    text('[data-clip=hd] i', `${tr(`최대 ${size((6e6 + 192e3) * len / 8)}`, `Up to ${size((6e6 + 192e3) * len / 8)}`)}`);
+    text('[data-clip=sd] i', `${tr(`최대 ${size((3.5e6 + 192e3) * len / 8)}`, `Up to ${size((3.5e6 + 192e3) * len / 8)}`)}`);
+    const warn = len > 180 ? tr('긴 곡은 만드는 데 시간이 걸릴 수 있어요. 30초나 1분으로 자르면 빠릅니다.', 'Long pieces take longer to render. Try 30 sec or 1 min for a quicker video.') : '';
+    const sy = b.querySelector('.sy');
+    if (sy) { sy.textContent = [stageNote, warn].filter(Boolean).join(' '); sy.hidden = !sy.textContent; }
+    text('[data-clip=make]', made.has(id()) ? tr('만든 영상 보기', 'Watch the finished video') : tr('영상 만들기', 'Make a video'));
   }
-  const pick = (b) => { part = def.clip.parts.find((q) => q.key === b.dataset.part); mark(); }, hd = () => { fine = true; mark(); }, sd = () => { fine = false; mark(); }, other = () => { part = def.clip.parts.find((q) => q !== part) || part; ask(); }; let lens = {}; // lens: 대목마다의 길이(초)
+  const pick = (b) => { part = def.clip.parts.find((q) => q.key === b.dataset.part); mark(); };
+  const span = (b) => { spanKey = b.dataset.span; startSec = Math.min(startSec, genMaxStart()); previewGeneral(); };
+  const hd = () => { fine = true; mark(); }, sd = () => { fine = false; mark(); };
+  const other = () => { if (def) part = def.clip.parts.find((q) => q !== part) || part; ask(); };
+  let lens = {};
   function ask() {
-    const d = def; paint('ask'); able().then((ok) => { if (!me.on || view !== 'ask') return; if (!ok) paint('cannot'); else if (ok.width < W) { fine = false; B().querySelector('.ql').hidden = true; mark(); } }); // 고화질을 못 만드는 기기에서는 묻지 않는다
-    S().letters(d, d.clip.look).then(() => { if (!me.on || view !== 'ask') return; d.clip.parts.forEach((q, i) => { const P = painter(d, who, q, 960, 540); if (!i) { P.paint(P.poster); show(P.cv); } lens[q.key] = P.len; text(`.pk [data-part=${q.key}] i`, mmss(P.len)); P.end(); }); mark(); }).catch((e) => { console.error(tr('영상 미리보기', 'Video preview'), e); });
+    const d = def; paint('ask');
+    able().then((ok) => { if (!me.on || view !== 'ask') return; if (!ok) paint('cannot'); else if (ok.width < W) { fine = false; B().querySelector('.ql').hidden = true; mark(); } });
+    if (d) {
+      S().letters(d, d.clip.look).then(() => { if (!me.on || view !== 'ask') return; d.clip.parts.forEach((q, i) => { const P = painterSpecial(d, who, q, 960, 540); if (!i) { P.paint(P.poster); show(P.cv); } lens[q.key] = P.len; text(`.pk [data-part=${q.key}] i`, mmss(P.len)); P.end(); }); mark(); }).catch((e) => { console.error(tr('영상 미리보기', 'Video preview'), e); });
+    } else {
+      previewGeneral();
+    }
   }
   function drop() { made.forEach((m) => URL.revokeObjectURL(m.url)); made.clear(); }
-  function halt() { if (job) { job.stop = true; job.net.abort(); job = null; } }
+  function halt() { clearTimeout(pvTimer); if (job) { job.stop = true; job.net.abort(); job = null; } }
   function close() { if (!me.on) return; halt(); const w = was; was = false; me.on = false; B().close(); B().innerHTML = ''; scene.key = ''; renderFrame(true); place(); $('clip-btn').focus({ preventScroll: true }); if (w && !state.playing && !held) togglePlay(); }
   async function make() {
-    if (made.has(id())) { paint('done'); return; } halt(); const J = job = { stop: false, net: new AbortController(), file: mainFile() }, to = who, q = part, high = fine, key = id(); paint('make'); let pct = -1, poster = '';
+    if (made.has(id())) { paint('done'); return; } halt();
+    const J = job = { stop: false, net: new AbortController(), file: mainFile() }, specDef = def, to = who, q = part, gFrom = genFromNow(), gLen = genLenNow(), high = fine, key = id();
+    paint('make'); let pct = -1, poster = '';
     try {
-      const blob = await build(def, to, q, high, J, (i, n, cv, best) => { if (J !== job) return; if (best) { const c = document.createElement('canvas'); c.width = 960; c.height = 540; c.getContext('2d').drawImage(cv, 0, 0, 960, 540); poster = c.toDataURL('image/jpeg', .85); } // 표지: 이름이 다 핀 장면
-        const p = Math.floor(i / n * 100); if (i % 6 === 1) { show(cv); text('.ln', `${mmss(i / FPS)} / ${mmss(n / FPS)}`); } if (p !== pct) { pct = p; text('.pn b', `${p}%`); const b = B().querySelector('.bar'); if (b) { b.setAttribute('aria-valuenow', p); b.firstChild.style.width = `${p}%`; } } });
-      if (J !== job) return; job = null; for (const [k, m] of [...made].slice(0, Math.max(0, made.size - 1))) { URL.revokeObjectURL(m.url); made.delete(k); } made.set(key, { blob, poster, url: URL.createObjectURL(blob) }); paint('done');
+      const blob = await build(specDef, to, q, gFrom, gLen, high, J, (i, n, cv, best) => {
+        if (J !== job) return;
+        if (best) { const c = document.createElement('canvas'); c.width = 960; c.height = 540; c.getContext('2d').drawImage(cv, 0, 0, 960, 540); poster = c.toDataURL('image/jpeg', .85); }
+        const p = Math.floor(i / n * 100);
+        if (i % 6 === 1) { show(cv); text('.ln', `${mmss(i / FPS)} / ${mmss(n / FPS)}`); }
+        if (p !== pct) { pct = p; text('.pn b', `${p}%`); const b = B().querySelector('.bar'); if (b) { b.setAttribute('aria-valuenow', p); b.firstChild.style.width = `${p}%`; } }
+      });
+      if (J !== job) return; job = null;
+      for (const [k, m] of [...made].slice(0, Math.max(0, made.size - 1))) { URL.revokeObjectURL(m.url); made.delete(k); }
+      made.set(key, { blob, poster, url: URL.createObjectURL(blob) }); paint('done');
     } catch (e) { if (J !== job) return; job = null; console.error(tr('영상 만들기', 'Make a video'), e); paint(e.cannot ? 'cannot' : 'fail'); }
   }
   function save() { const a = document.createElement('a'); a.href = made.get(id()).url; a.download = file().name; a.hidden = true; document.body.append(a); a.click(); a.remove(); }
   const send = () => navigator.share({ files: [file()] }).catch((e) => { if (e.name !== 'AbortError') { console.error(tr('공유', 'Share'), e); save(); } });
   document.addEventListener('click', (e) => {
-    if (!me.on) return; const b = e.target.closest('#clip-box [data-clip]'); if (b) ({ close, make, save, send, pick, hd, sd, other, stop: close })[b.dataset.clip](b);
-    else if (e.target === B() && view !== 'make') { const r = B().getBoundingClientRect(); if (e.clientY < r.top || e.clientY > r.bottom || e.clientX < r.left || e.clientX > r.right) close(); } // 바깥을 누르면 닫는다. 만드는 중에는 그대로 둔다
+    if (!me.on) return; const b = e.target.closest('#clip-box [data-clip]'); if (b) ({ close, make, save, send, pick, span, hd, sd, other, stop: close })[b.dataset.clip](b);
+    else if (e.target === B() && view !== 'make') { const r = B().getBoundingClientRect(); if (e.clientY < r.top || e.clientY > r.bottom || e.clientX < r.left || e.clientX > r.right) close(); }
   });
-  window.addEventListener('keydown', (e) => { if (!me.on) return; e.stopImmediatePropagation(); if (e.key === 'Escape') { e.preventDefault(); if (view !== 'make') close(); } }, true); // 평소 화면의 단축키가 듣지 않게 먼저 받는다
+  window.addEventListener('keydown', (e) => { if (!me.on) return; e.stopImmediatePropagation(); if (e.key === 'Escape') { e.preventDefault(); if (view !== 'make') close(); } }, true);
   document.addEventListener('cancel', (e) => { if (e.target.id === 'clip-box') { e.preventDefault(); if (me.on && view !== 'make') close(); } }, true);
   document.addEventListener('play', (e) => { if (me.on && e.target === audioEl && !audioEl.paused) { was = true; audioEl.pause(); } }, true);
   return Object.assign(me, { open, close, place, able });

@@ -1,0 +1,26 @@
+{
+ "format": "orchestra-parts/0",
+ "score": "vivaldi-winter-largo@1",
+ "parts": [
+  {
+   "id": "Solo Violin",
+   "app": "solo_violin"
+  },
+  {
+   "id": "Violin 1 (pizz.)",
+   "app": "violin1"
+  },
+  {
+   "id": "Violin 2 (pizz.)",
+   "app": "violin2"
+  },
+  {
+   "id": "Viola",
+   "app": "viola"
+  },
+  {
+   "id": "Violoncello",
+   "app": "cello"
+  }
+ ]
+}

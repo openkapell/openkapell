@@ -1,0 +1,80 @@
+{
+ "format": "orchestra-person/0",
+ "lang": "en",
+ "id": "debussy",
+ "name": {
+  "ko": "클로드 드뷔시",
+  "short": "Debussy",
+  "en": "Claude Debussy"
+ },
+ "years": [
+  1862,
+  1918
+ ],
+ "birthday": "08-22",
+ "from": "Saint-Germain-en-Laye, France",
+ "lead": "A French composer who turned the movement of light and water into colors of sound.",
+ "who": "He was born into a family without much money and entered the Paris Conservatoire at about ten. In 1884 he won the Prix de Rome and went to Italy, but he felt stifled there. Ten years later he opened up a new world of sound with “Prélude à l’après-midi d’un faune”. People called it impressionism, a word he disliked. He was a friend of Satie and arranged his “Gymnopédies” for orchestra.",
+ "path": [
+  {
+   "year": 1884,
+   "text": "Wins the Prix de Rome"
+  },
+  {
+   "year": 1894,
+   "text": "Presents “Prélude à l’après-midi d’un faune”"
+  },
+  {
+   "year": 1897,
+   "text": "Presents Satie’s “Gymnopédies” arranged for orchestra"
+  },
+  {
+   "year": 1902,
+   "text": "First performance of the opera “Pelléas et Mélisande”"
+  },
+  {
+   "year": 1905,
+   "text": "The suite with “Clair de lune” and the orchestral work “La mer” appear",
+   "piece": "clair-de-lune"
+  },
+  {
+   "year": 1918,
+   "text": "Dies in Paris"
+  }
+ ],
+ "next": [
+  {
+   "name": "Prélude à l’après-midi d’un faune",
+   "note": "A piece that a single drowsy flute opens",
+   "orig": "Prélude à l’après-midi d’un faune"
+  },
+  {
+   "name": "Arabesque No. 1",
+   "note": "A piano piece where the two hands weave different waves",
+   "orig": "Arabesque No. 1"
+  }
+ ],
+ "links": [
+  {
+   "name": "EBSCO biography",
+   "url": "https://ebsco.com/research-starters/history/claude-debussy"
+  },
+  {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Claude_Debussy"
+  },
+  {
+   "name": "World History Encyclopedia",
+   "url": "https://www.worldhistory.org/wiki/D/Claude-Debussy.htm"
+  }
+ ],
+ "search": "Debussy",
+ "face": {
+  "by": {
+   "ko": "마르셀 바셰",
+   "en": "Marcel Baschet"
+  },
+  "year": 1884,
+  "source": "https://commons.wikimedia.org/wiki/File:Claude_Debussy,_portrait_by_Marcel_Baschet_(1884).jpg"
+ }
+}

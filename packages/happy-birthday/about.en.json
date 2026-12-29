@@ -1,0 +1,69 @@
+{
+ "format": "orchestra-about/0",
+ "lang": "en",
+ "year": 1893,
+ "lead": "A tune born as a kindergarten morning greeting that became the birthday song of the whole world.",
+ "what": "Its first title was “Good Morning to All”. Mildred, the older sister, wrote the tune and her younger sister Patty wrote the words, a morning greeting for kindergarten teachers to sing to the children. This orchestral version sings that tune four new ways. It passes through a music box, a waltz and the stillness before the candles, until at last the whole band sings together.",
+ "behind": "To this day nobody is sure who put the birthday words to it. Even so, a fee was charged for the song for many years. A producer making a documentary was asked for 1,500 dollars and went to court in 2013. In 2015 a United States court found that the music publisher could not be said to own the copyright in the words. The publisher agreed to pay back up to 14 million dollars, and the song came to belong to everyone.",
+ "listen": {
+  "performance": "open",
+  "at": [
+   {
+    "atSec": 10,
+    "say": "The first song, sung by the celesta alone. The accompaniment steps so far aside that you can hardly hear it."
+   },
+   {
+    "atSec": 33.4,
+    "say": "The tune is in the violins, and the answer is in the cellos."
+   },
+   {
+    "atSec": 87.6,
+    "say": "Wait for the silence after the flute’s breath. About seven seconds later the whole band bursts in."
+   }
+  ]
+ },
+ "path": [
+  {
+   "year": 1893,
+   "text": "Printed as “Good Morning to All” in a kindergarten songbook published in Chicago"
+  },
+  {
+   "year": 1911,
+   "text": "The birthday words appear in a book, with no author named"
+  },
+  {
+   "year": 1935,
+   "text": "The Summy company of Chicago registers the copyright of a piano arrangement"
+  },
+  {
+   "year": 2015,
+   "text": "On September 22 a United States court rejects the publisher’s claim to the copyright"
+  },
+  {
+   "year": 2016,
+   "text": "The settlement is completed, and anyone may sing the song freely"
+  }
+ ],
+ "near": [],
+ "play": [],
+ "links": [
+  {
+   "kind": "text",
+   "name": "Wikipedia: Happy Birthday to You",
+   "note": "The first songbook, the lawsuit and the settlement",
+   "url": "https://en.wikipedia.org/wiki/Happy_Birthday_to_You"
+  },
+  {
+   "kind": "text",
+   "name": "WIPO Magazine: legal status of “Happy Birthday to You”",
+   "note": "How the lawsuit began and what the 2015 ruling means",
+   "url": "https://www.wipo.int/web/wipo-magazine/articles/in-the-courts-court-confirms-legal-status-of-happy-birthday-to-you-55581"
+  },
+  {
+   "kind": "text",
+   "name": "JSTOR Daily: the woman behind “Happy Birthday”",
+   "note": "The songbook and the work of Patty Hill",
+   "url": "https://daily.jstor.org/woman-behind-happy-birthday"
+  }
+ ]
+}

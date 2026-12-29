@@ -1,0 +1,73 @@
+{
+ "format": "orchestra-about/0",
+ "lang": "en",
+ "year": 1905,
+ "lead": "A piano piece that paints moonlight with the spaces between sounds.",
+ "what": "It is the third of the four pieces in the “Suite bergamasque”. The other three carry the names of old music: prelude, minuet and passepied. Soft chords settle slowly, and in the middle the waves of the left hand spread out and lift the melody. The title comes from Paul Verlaine’s poem “Clair de lune”.",
+ "behind": "This piece took fifteen years to reach the world. Debussy wrote the suite around 1890 and put it away, then revised and published it in 1905. Its first title was “Promenade sentimentale”, also the name of a Verlaine poem, and it became “Clair de lune” around the time it was published. No one can say how much of what we hear today was written in his youth.",
+ "listen": {
+  "performance": "open",
+  "at": [
+   {
+    "atSec": 0,
+    "say": "Do not count the beats. Listen to how far the space between the notes can stretch."
+   },
+   {
+    "atSec": 105.6,
+    "say": "When the left hand unrolls its waves, the melody rises above them."
+   },
+   {
+    "atSec": 189.9,
+    "say": "The first melody is back, but the harmony beneath it has changed."
+   }
+  ]
+ },
+ "path": [
+  {
+   "year": 1869,
+   "text": "Verlaine’s poem “Clair de lune” appears"
+  },
+  {
+   "year": 1890,
+   "text": "Writes the first version of the suite around this time"
+  },
+  {
+   "year": 1905,
+   "text": "Published in June by Fromont in Paris, when he was forty-two"
+  }
+ ],
+ "near": [],
+ "play": [],
+ "links": [
+  {
+   "kind": "score",
+   "name": "Mutopia 1778",
+   "note": "The score this performance was made from (public domain)",
+   "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1778"
+  },
+  {
+   "kind": "score",
+   "name": "IMSLP: Suite bergamasque",
+   "note": "The first edition by Fromont, 1905",
+   "url": "https://imslp.org/wiki/Suite_bergamasque_(Debussy,_Claude)"
+  },
+  {
+   "kind": "text",
+   "name": "Wikipedia: Suite bergamasque",
+   "note": "The fifteen-year gap and the changed title",
+   "url": "https://en.wikipedia.org/wiki/Suite_bergamasque"
+  },
+  {
+   "kind": "text",
+   "name": "Henle preface",
+   "note": "April and June 1905",
+   "url": "https://www.henle.de/media/89/c7/c1/1690886061/0391-1690886061-sync.pdf"
+  },
+  {
+   "kind": "text",
+   "name": "The Conversation: reading “Clair de lune”",
+   "note": "Verlaine’s two poems",
+   "url": "https://theconversation.com/decoding-the-music-masterpieces-debussys-clair-de-lune-79765"
+  }
+ ]
+}

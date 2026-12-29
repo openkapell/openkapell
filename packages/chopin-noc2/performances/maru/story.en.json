@@ -1,0 +1,36 @@
+{
+ "format": "orchestra-story/0",
+ "lang": "en",
+ "entries": [
+  {
+   "atSec": 0,
+   "title": "The first song · An evening song over the left hand",
+   "body": "The left hand walks evenly, one low note and two chords at a time. Above it the right hand sings, breathing like a person. I kept the left hand like a clock and let only the melody linger and hurry a little."
+  },
+  {
+   "atSec": 29.6,
+   "title": "The second song · The same words, a little more adorned",
+   "body": "The same melody returns, but not quite the same. Small ornaments fill the empty places. It is like hearing a story again, told a little more tenderly."
+  },
+  {
+   "atSec": 57.5,
+   "title": "A side path · Where the breath grows quiet",
+   "body": "The voice softens and the harmony steps slightly aside. Then it gathers strength and climbs once, hesitates over six steps, and comes back to the opening song."
+  },
+  {
+   "atSec": 141.8,
+   "title": "The song returns for the last time · The richest ornaments",
+   "body": "This is the fourth time you hear the same melody. Near the end the right hand slides upward in close half steps, the most delicate moment of the piece."
+  },
+  {
+   "atSec": 204.8,
+   "title": "The heart breaks open · A confession in octaves",
+   "body": "For the first time this quiet piece raises its voice. The score itself says “with force”. The right hand climbs high in octaves."
+  },
+  {
+   "atSec": 224.2,
+   "title": "The right hand alone · Time without a beat",
+   "body": "The left hand stops, and the right hand circles alone around four notes. It starts slowly, quickens, then slows again and fades. After that only the stillness of the opening remains, and the piece ends very softly."
+  }
+ ]
+}

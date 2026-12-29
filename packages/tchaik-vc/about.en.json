@@ -1,0 +1,78 @@
+{
+ "format": "orchestra-about/0",
+ "lang": "en",
+ "year": 1878,
+ "lead": "The first movement of a concerto in which a long-awaited violin begins to speak in a low voice and ends by running.",
+ "what": "This is the first movement of a concerto written in less than a month at Clarens, on the shore of Lake Geneva in Switzerland. The spark was playing through Lalo’s “Symphonie espagnole” with Iosif Kotek, a pupil and violinist who was staying there with him. Tchaikovsky was no violinist, and Kotek helped him with the solo part. In the middle comes a long cadenza led by the violin alone.",
+ "behind": "Leopold Auer, who was to give the first performance, withdrew because he found it too difficult, and the concert planned for March 1879 was cancelled. More than two years later it was Adolph Brodsky who played it in Vienna. The critic Hanslick wrote harshly, in the vein that the violin was not played but beaten, and Tchaikovsky did not forget the article for a long time. The name in the dedication changed from Auer to Brodsky.",
+ "listen": {
+  "performance": "open",
+  "at": [
+   {
+    "atSec": 51.9,
+    "say": "The violin you have been waiting for begins on a low note, as if talking to itself."
+   },
+   {
+    "atSec": 374,
+    "say": "The orchestra, held back for six minutes, rises all at once."
+   },
+   {
+    "atSec": 579.2,
+    "say": "The accompaniment stops, and the violin leads on alone for almost three minutes."
+   }
+  ]
+ },
+ "path": [
+  {
+   "year": 1878,
+   "text": "Finishes the full score on April 11, at the age of thirty-seven"
+  },
+  {
+   "year": 1879,
+   "text": "The performance planned for March in St. Petersburg is cancelled"
+  },
+  {
+   "year": 1881,
+   "text": "Brodsky plays the solo at a Vienna Philharmonic concert on December 4, conducted by Hans Richter"
+  }
+ ],
+ "near": [
+  {
+   "id": "grieg-king",
+   "year": 1875
+  }
+ ],
+ "play": [],
+ "links": [
+  {
+   "kind": "score",
+   "name": "Mutopia 466",
+   "note": "The score this performance was made from (public domain)",
+   "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=466"
+  },
+  {
+   "kind": "text",
+   "name": "Tchaikovsky Research: Violin Concerto",
+   "note": "When it was written, Auer’s refusal and the changed dedication",
+   "url": "https://en.tchaikovsky-research.net/pages/Violin_Concerto"
+  },
+  {
+   "kind": "text",
+   "name": "Wikipedia: Violin Concerto (Tchaikovsky)",
+   "note": "Kotek’s help and the reviews in Vienna",
+   "url": "https://en.wikipedia.org/wiki/Violin_Concerto_(Tchaikovsky)"
+  },
+  {
+   "kind": "text",
+   "name": "Boston Symphony Orchestra program note",
+   "note": "The days in Clarens and Lalo’s piece",
+   "url": "https://www.bso.org/works/tchaikovsky-violin-concerto-in-d"
+  },
+  {
+   "kind": "text",
+   "name": "Austrian Academy of Sciences: Hanslick",
+   "note": "The review printed on December 24, 1881",
+   "url": "https://hanslick.acdh.oeaw.ac.at/bedeutung-hanslick-engl.html"
+  }
+ ]
+}

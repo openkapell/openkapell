@@ -1,0 +1,153 @@
+{
+ "format": "orchestra-package/0",
+ "id": "tchaik-vc",
+ "title": {
+  "ko": "바이올린 협주곡 1악장",
+  "en": "Violin Concerto in D Major, Op. 35: I. Allegro moderato"
+ },
+ "short": {
+  "ko": "바이올린 협주곡",
+  "en": "Violin Concerto"
+ },
+ "composer": {
+  "id": "tchaikovsky",
+  "ko": "표트르 차이콥스키",
+  "en": "Pyotr Ilyich Tchaikovsky"
+ },
+ "season": {
+  "path": [
+   "봄",
+   "여름"
+  ],
+  "why": "D장조의 포근하고 환한 싹틈에서 출발해 눈부신 관현악 환희로 뻗어 나간다",
+  "by": "narae"
+ },
+ "cover": {
+  "file": "cover.webp",
+  "name": "tchaikovsky-vc35-1",
+  "bg": "#d9d5e8",
+  "draw": {
+   "c": {
+    "solo": "#3a2a7a",
+    "s": "#9a8cc9",
+    "w": "#9a8cc9",
+    "b": "#9a8cc9",
+    "p": "#9a8cc9"
+   },
+   "at": [
+    0.98,
+    0.5
+   ],
+   "r": [
+    0.12,
+    0.92
+   ],
+   "w": 2.8,
+   "a": 0.6
+  },
+  "rights": "cover"
+ },
+ "score": {
+  "id": "tchaik-vc@1",
+  "grid": null,
+  "rights": "score"
+ },
+ "about": [
+  "about.en.json",
+  "about.ko.json"
+ ],
+ "appMain": "open",
+ "performances": [
+  {
+   "id": "open",
+   "kind": "agent",
+   "title": {
+    "ko": "오케스트라",
+    "en": "Orchestra"
+   },
+   "note": {
+    "ko": "말하듯 부르는 독주 · 지휘 · 도슨트",
+    "en": "A solo that sings as if speaking · Conducted · With a guide"
+   },
+   "by": "maru",
+   "legacyId": "tchaikovsky-vc35-1-open-maru.mid",
+   "credit": {
+    "ko": "소리: MuseSounds (감상 전용) · 악보: Mutopia 466 (저작권 없음)",
+    "en": "Sound: MuseSounds (listening only) · Score: Mutopia 466 (public domain)"
+   },
+   "audio": {
+    "main": {
+     "file": "audio/main.mp3",
+     "rights": "mix-listen",
+     "rev": "fbb77aac"
+    },
+    "small": {
+     "file": "audio/small.m4a",
+     "rights": "mix-listen",
+     "rev": "cd6b4b9f"
+    }
+   },
+   "seconds": 1104.2,
+   "bowing": {
+    "rights": "bowing-open"
+   },
+   "files": [
+    "bowing.json",
+    "parts.json",
+    "score.mid",
+    "story.en.json",
+    "story.ko.json"
+   ]
+  }
+ ],
+ "rights": {
+  "tables": {
+   "status": "open",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-29",
+   "license": "CC0-1.0",
+   "note": "우리가 만든 목차와 표"
+  },
+  "story": {
+   "status": "open",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-29",
+   "license": "CC-BY-4.0",
+   "note": "앱 해설과 곡 이야기"
+  },
+  "score": {
+   "status": "open",
+   "license": "Public Domain",
+   "credit": "Will Oram (Mutopia Project)",
+   "source": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=466",
+   "checkedAt": "2026-12-29",
+   "note": "Mutopia 466. 악보의 음을 연주로 바꿈(빠르기, 세기, 호흡은 우리가 정함)"
+  },
+  "cover": {
+   "status": "open",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-29",
+   "license": "CC-BY-4.0",
+   "note": "악보의 음표로 그린 표지"
+  },
+  "bowing-open": {
+   "status": "open",
+   "license": "Public Domain",
+   "credit": "Will Oram (Mutopia Project)",
+   "source": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=466",
+   "checkedAt": "2026-12-29",
+   "note": "활 표. 이음줄을 가져온 악보의 출처"
+  },
+  "mix-listen": {
+   "status": "listen",
+   "license": "listen-only",
+   "credit": "MuseSounds (Muse Group)",
+   "note": "완성된 연주를 듣기만 할 수 있습니다. 악기별 소리는 싣지 않습니다",
+   "source": "https://sounds.musescore.org/",
+   "checkedAt": "2026-12-29"
+  }
+ }
+}

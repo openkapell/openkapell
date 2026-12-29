@@ -1,0 +1,72 @@
+{
+ "format": "orchestra-about/0",
+ "lang": "en",
+ "year": 1832,
+ "lead": "Night music in which the same song gathers a few more ornaments each time it returns.",
+ "what": "A nocturne is a short piano piece that holds the mood of the night. The Irishman John Field used the name first, and Chopin took it up. The left hand walks evenly while the right hand sings like a singer. The opening melody comes back three more times, and its ornaments grow denser each time. At the end the beat seems to vanish and the right hand circles alone.",
+ "behind": "Chopin dedicated his first three published nocturnes to the pianist Marie Pleyel. She had been engaged to Berlioz, then married Camille Pleyel, of the family of piano makers. Chopin changed the ornaments a little whenever he played this piece, and whenever he taught it. The different ornaments he wrote into his pupils’ scores still survive, so each pianist chooses slightly different notes.",
+ "listen": {
+  "performance": "maru",
+  "at": [
+   {
+    "atSec": 0,
+    "say": "The left hand is as even as a clock. Only the right hand breathes."
+   },
+   {
+    "atSec": 141.8,
+    "say": "The same melody for the fourth time, with its richest ornaments."
+   },
+   {
+    "atSec": 224.2,
+    "say": "The left hand stops, and the right hand circles alone around four notes."
+   }
+  ]
+ },
+ "path": [
+  {
+   "year": 1831,
+   "text": "Settles in Paris"
+  },
+  {
+   "year": 1832,
+   "text": "Published as the three pieces of Opus 9, aged twenty-two"
+  },
+  {
+   "year": 1833,
+   "text": "The book of studies, Opus 10, follows"
+  }
+ ],
+ "near": [
+  {
+   "id": "chopin-et1",
+   "year": 1833
+  }
+ ],
+ "play": [],
+ "links": [
+  {
+   "kind": "score",
+   "name": "Mutopia 1590",
+   "note": "The score this performance was made from (CC BY-SA 3.0)",
+   "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1590"
+  },
+  {
+   "kind": "text",
+   "name": "Wikipedia: Nocturnes, Op. 9",
+   "note": "The dedication and the structure",
+   "url": "https://en.wikipedia.org/wiki/Nocturnes,_Op._9_(Chopin)"
+  },
+  {
+   "kind": "text",
+   "name": "Chopin National Edition: commentary",
+   "note": "The different ornaments in his pupils’ scores",
+   "url": "https://www.chopin-nationaledition.com/wp-content/uploads/2017/05/nocturnes_commentaries.pdf"
+  },
+  {
+   "kind": "text",
+   "name": "Interlude: a guide to Chopin’s Nocturnes",
+   "note": "John Field and Marie Pleyel",
+   "url": "https://interlude.hk/?p=153493"
+  }
+ ]
+}

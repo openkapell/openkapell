@@ -3,22 +3,32 @@
  "albums": [
   "pachelbel-canon",
   "bach-cello1",
+  "brahms-pc1",
   "satie-gym1",
   "chopin-et1",
+  "chopin-noc2",
+  "clair-de-lune",
   "grieg-king",
   "poet-peasant",
   "tchaik-december",
+  "tchaik-vc",
+  "vivaldi-winter-largo",
+  "happy-birthday",
   "auld-lang-syne"
  ],
  "composers": [
   "pachelbel",
   "bach",
+  "vivaldi",
   "burns",
   "chopin",
   "suppe",
+  "brahms",
   "tchaikovsky",
   "grieg",
-  "satie"
+  "debussy",
+  "satie",
+  "hill"
  ],
  "off": []
 }

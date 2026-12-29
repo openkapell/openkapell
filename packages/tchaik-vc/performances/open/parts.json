@@ -1,0 +1,58 @@
+{
+ "format": "orchestra-parts/0",
+ "score": "tchaik-vc@1",
+ "parts": [
+  {
+   "id": "Solo Violin",
+   "app": "solo_violin"
+  },
+  {
+   "id": "1st Violins",
+   "app": "violin1"
+  },
+  {
+   "id": "2nd Violins",
+   "app": "violin2"
+  },
+  {
+   "id": "Violas",
+   "app": "viola"
+  },
+  {
+   "id": "Cellos",
+   "app": "cello"
+  },
+  {
+   "id": "Contrabass",
+   "app": "contrabass"
+  },
+  {
+   "id": "Flutes",
+   "app": "flute"
+  },
+  {
+   "id": "Oboes",
+   "app": "oboe"
+  },
+  {
+   "id": "Clarinets",
+   "app": "clarinet"
+  },
+  {
+   "id": "Bassoons",
+   "app": "bassoon"
+  },
+  {
+   "id": "French Horns",
+   "app": "horn"
+  },
+  {
+   "id": "Trumpets",
+   "app": "trumpet"
+  },
+  {
+   "id": "Timpani",
+   "app": "timpani"
+  }
+ ]
+}

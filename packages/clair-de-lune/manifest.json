@@ -1,0 +1,144 @@
+{
+ "format": "orchestra-package/0",
+ "id": "clair-de-lune",
+ "title": {
+  "ko": "달빛",
+  "en": "Suite bergamasque: Clair de lune"
+ },
+ "short": {
+  "ko": "달빛",
+  "en": "Clair de lune"
+ },
+ "composer": {
+  "id": "debussy",
+  "ko": "클로드 드뷔시",
+  "en": "Claude Debussy"
+ },
+ "season": {
+  "path": [
+   "가을",
+   "겨울"
+  ],
+  "why": "따뜻한 물결을 지난 뒤 맑고 여린 고음만 남기며 달빛 속으로 가라앉는다",
+  "by": "narae"
+ },
+ "themes": [
+  "night"
+ ],
+ "cover": {
+  "file": "cover.webp",
+  "name": "debussy-clair-de-lune",
+  "bg": "#17264a",
+  "draw": {
+   "c": {
+    "solo": "#f4e7c2"
+   },
+   "at": [
+    0.66,
+    0.36
+   ],
+   "r": [
+    0.1,
+    0.6
+   ],
+   "w": 4.2,
+   "a": 0.85
+  },
+  "rights": "cover"
+ },
+ "score": {
+  "id": "clair-de-lune@1",
+  "grid": null,
+  "rights": "score"
+ },
+ "about": [
+  "about.en.json",
+  "about.ko.json"
+ ],
+ "appMain": "open",
+ "performances": [
+  {
+   "id": "open",
+   "kind": "agent",
+   "title": {
+    "ko": "마루",
+    "en": "Maru"
+   },
+   "note": {
+    "ko": "악보에서 새로 정한 호흡",
+    "en": "Breathing decided afresh from the score"
+   },
+   "by": "maru",
+   "tagline": {
+    "ko": "야마하 C5",
+    "en": "Yamaha C5"
+   },
+   "legacyId": "debussy-clair-de-lune-maru.mid",
+   "credit": {
+    "ko": "피아노 소리: Salamander Grand Piano V3, Alexander Holm (CC BY 3.0) · 악보: Mutopia, Keith OHara (Public Domain)",
+    "en": "Piano sound: Salamander Grand Piano V3, Alexander Holm (CC BY 3.0) · Score: Mutopia, Keith OHara (Public Domain)"
+   },
+   "audio": {
+    "main": {
+     "file": "audio/main.mp3",
+     "rights": "mix-open",
+     "rev": "f082309c"
+    },
+    "small": {
+     "file": "audio/small.m4a",
+     "rights": "mix-open",
+     "rev": "e52b6d55"
+    }
+   },
+   "seconds": 292.64,
+   "files": [
+    "parts.json",
+    "score.mid",
+    "story.en.json",
+    "story.ko.json"
+   ]
+  }
+ ],
+ "rights": {
+  "tables": {
+   "status": "open",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-29",
+   "license": "CC0-1.0",
+   "note": "우리가 만든 목차와 표"
+  },
+  "story": {
+   "status": "open",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-29",
+   "license": "CC-BY-4.0",
+   "note": "앱 해설과 곡 이야기"
+  },
+  "score": {
+   "status": "open",
+   "license": "Public Domain",
+   "credit": "Keith OHara",
+   "source": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1778",
+   "checkedAt": "2026-12-29",
+   "note": "Mutopia 1778. 악보의 음을 연주로 바꿈(빠르기, 세기, 호흡은 우리가 정함). 잘못 적힌 것으로 보이는 음 셋을 고침"
+  },
+  "cover": {
+   "status": "open",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-29",
+   "license": "CC-BY-4.0",
+   "note": "악보의 음표로 그린 표지"
+  },
+  "mix-open": {
+   "status": "open",
+   "license": "CC-BY-3.0",
+   "credit": "Alexander Holm",
+   "source": "https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html",
+   "checkedAt": "2026-12-29",
+   "note": "Salamander Grand Piano V3. 음마다 뽑아 연주로 엮음."
+  }
+ }
+}

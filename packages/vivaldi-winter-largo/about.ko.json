@@ -1,0 +1,72 @@
+{
+ "format": "orchestra-about/0",
+ "lang": "ko",
+ "year": 1725,
+ "lead": "밖에는 비가 내리고, 안에서는 난롯불이 타는 겨울날의 노래입니다.",
+ "what": "바이올린 협주곡 네 곡 〈사계〉의 마지막, 〈겨울〉의 느린 가운데 악장입니다. 줄을 뜯는 바이올린들은 창밖의 빗방울이고, 독주 바이올린은 난롯가에서 부르는 노래입니다. 이가 부딪치도록 추운 첫 악장과 얼음 위를 걷는 끝 악장 사이에서 이 악장만 따뜻합니다. 2분 남짓한 짧은 곡입니다.",
+ "behind": "비발디는 협주곡마다 소네트 한 편을 붙이고, 시의 어느 줄이 악보의 어느 대목인지까지 적어 넣었습니다. 시를 누가 썼는지는 알려져 있지 않습니다. 〈사계〉는 1725년 암스테르담에서 나온 협주곡집에 실렸고 보헤미아의 모르친 백작에게 바쳤습니다. 바치는 글을 보면 백작은 악보가 나오기 전부터 이 곡들을 알고 있었습니다. 실제로 언제 썼는지는 분명하지 않습니다.",
+ "listen": {
+  "performance": "real",
+  "at": [
+   {
+    "atSec": 0,
+    "say": "뜯는 소리는 창밖의 비, 긴 노래는 방 안의 온기입니다."
+   },
+   {
+    "atSec": 29.7,
+    "say": "한 음을 오래 붙듭니다. 그 사이에도 비는 계속 내립니다."
+   },
+   {
+    "atSec": 108,
+    "say": "노래가 끝난 뒤에도 빗방울은 몇 걸음 더 떨어집니다."
+   }
+  ]
+ },
+ "path": [
+  {
+   "year": 1703,
+   "text": "베네치아의 피에타 보육원에서 바이올린을 가르치기 시작"
+  },
+  {
+   "year": 1725,
+   "text": "암스테르담에서 〈사계〉가 든 협주곡집을 펴냄"
+  },
+  {
+   "year": 1741,
+   "text": "비발디가 빈에서 세상을 떠남. 음악도 오래 잊힘"
+  }
+ ],
+ "near": [
+  {
+   "id": "bach-cello1",
+   "year": 1720
+  }
+ ],
+ "play": [],
+ "links": [
+  {
+   "kind": "score",
+   "name": "Mutopia 351",
+   "note": "〈겨울〉의 악보 (CC BY-SA 3.0)",
+   "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=351"
+  },
+  {
+   "kind": "text",
+   "name": "위키백과 〈The Four Seasons (Vivaldi)〉",
+   "note": "소네트와 펴낸 해",
+   "url": "https://en.wikipedia.org/wiki/The_Four_Seasons_(Vivaldi)"
+  },
+  {
+   "kind": "text",
+   "name": "케임브리지 대학교 출판부 논문",
+   "note": "모르친 백작과 쓴 때의 수수께끼",
+   "url": "https://www.cambridge.org/core/product/6AD14437E4F346C06896C04AEDC79C51/core-reader"
+  },
+  {
+   "kind": "text",
+   "name": "할리우드 볼 곡 해설",
+   "note": "난롯가와 빗방울",
+   "url": "https://www.hollywoodbowl.com/musicdb/pieces/4753/summer-and-winter-from-the-four-seasons"
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "format": "orchestra-person/0",
+ "lang": "en",
+ "id": "vivaldi",
+ "name": {
+  "ko": "안토니오 비발디",
+  "short": "Vivaldi",
+  "en": "Antonio Vivaldi"
+ },
+ "years": [
+  1678,
+  1741
+ ],
+ "birthday": "03-04",
+ "from": "Venice, Italy",
+ "lead": "A master violinist from Venice whose red hair earned him the name “the Red Priest”.",
+ "who": "He learned the violin from his father and became a priest in 1703. From that same year he taught the violin at the Pietà, a home for abandoned children, and wrote many works for its orchestra of girls. He left close to five hundred concertos. Late in life he went to Vienna hoping for the emperor’s support, but the emperor soon died, and Vivaldi too died there in poverty.",
+ "path": [
+  {
+   "year": 1703,
+   "text": "Becomes a priest and begins teaching at the Pietà"
+  },
+  {
+   "year": 1711,
+   "text": "Publishes the concerto collection “L’estro armonico” in Amsterdam"
+  },
+  {
+   "year": 1725,
+   "text": "Publishes the set of concertos containing “The Four Seasons”",
+   "piece": "vivaldi-winter-largo"
+  },
+  {
+   "year": 1741,
+   "text": "Dies in Vienna"
+  }
+ ],
+ "next": [
+  {
+   "name": "Gloria in D major",
+   "note": "Its opening chorus bursts out like sunlight",
+   "orig": "Gloria in D Major, RV 589"
+  },
+  {
+   "name": "Concerto for Two Mandolins",
+   "note": "Two mandolins toss phrases back and forth as if at play",
+   "orig": "Concerto for 2 Mandolins in G Major, RV 532"
+  }
+ ],
+ "links": [
+  {
+   "name": "World History Encyclopedia",
+   "url": "https://www.worldhistory.org/wiki/A/Antonio-Vivaldi.htm"
+  },
+  {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Antonio_Vivaldi"
+  },
+  {
+   "name": "Classic FM: Vivaldi’s life",
+   "url": "https://www.classicfm.com/composers/vivaldi/guides/vivaldi-life/"
+  }
+ ],
+ "search": "Vivaldi",
+ "face": {
+  "by": {
+   "ko": "작가 모름",
+   "en": "Unknown painter"
+  },
+  "year": 1723,
+  "circa": true,
+  "note": "A portrait thought to be of Vivaldi",
+  "source": "https://commons.wikimedia.org/wiki/File:Vivaldi.jpg"
+ }
+}

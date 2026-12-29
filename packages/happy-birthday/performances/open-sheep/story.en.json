@@ -1,0 +1,31 @@
+{
+ "format": "orchestra-story/0",
+ "lang": "en",
+ "entries": [
+  {
+   "atSec": 0,
+   "title": "The door to the night · A stillness opened by the harp",
+   "body": "The harp climbs slowly from its low notes while the strings, barely audible, spread out a night sky. Nobody sings yet. For ten seconds everyone holds their breath, like a room where something is being prepared in secret."
+  },
+  {
+   "atSec": 10,
+   "title": "First song · A celesta like a music box",
+   "body": "The celesta sings the birthday song all by itself. Everyone knows this tune, so the accompaniment steps back. When the song ends, the clarinet and flute speed up as if opening a door and lead you into a waltz."
+  },
+  {
+   "atSec": 33.4,
+   "title": "Waltz one · The violins take up the tune",
+   "body": "Over an oom-pah-pah beat the first violins take up the melody, and underneath, the cellos answer with a song of their own. Listen to how the two lines make way for each other and weave together."
+  },
+  {
+   "atSec": 51.9,
+   "title": "Waltz two · The whole band together",
+   "body": "The second violins join in, the oboe and horns add melodies on the side, and the dance grows. At about 1:08 it suddenly turns quiet: you are standing in front of the candles. While the oboe and flute make a wish, the band catches its breath."
+  },
+  {
+   "atSec": 87.6,
+   "title": "After the candles go out · The biggest cheer",
+   "body": "The flute blows, and for a moment no sound is left. The timpani roll in from far away, and at 1:35 the whole band bursts into song. Trumpets and violins carry the tune while the brass play newly written harmonies. From two minutes on, the celesta returns to the music box of the opening and brings everything to a quiet close."
+  }
+ ]
+}

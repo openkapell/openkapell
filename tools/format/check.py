@@ -146,8 +146,8 @@ def scan(root, heads, form, err, say):
 def grants(rights, err):
     for k, r in rights.items():
         s = r.get('status')
-        if s not in ('open', 'private', 'unknown'): err(f'rights.{k}', f'모르는 상태 {s!r}')
-        if s == 'open' and not all(r.get(x) for x in ('license', 'source', 'checkedAt')): err(f'rights.{k}', 'open 에는 license, source, checkedAt 이 모두 있어야 함')
+        if s not in ('open', 'listen', 'private', 'unknown'): err(f'rights.{k}', f'모르는 상태 {s!r}')
+        if s in ('open', 'listen') and not all(r.get(x) for x in ('license', 'source', 'checkedAt')): err(f'rights.{k}', f'{s} 에는 license, source, checkedAt 이 모두 있어야 함')
 
 
 def tier(rights, have, link, err):
@@ -160,6 +160,18 @@ def tier(rights, have, link, err):
         if f not in have: err(where, f'파일이 없음: {f}'); return False
         return True
     return tie
+
+
+def hearing(P, rights, ledger, err):
+    """감상 전용(listen): 들려주기만 하고 가져다 쓰게 하지는 않는 완성 연주(MuseSounds, 규격 9-1절). 전체 소리(main, small)에만 쓰고, 그런 연주에는 공개하는 악기별 소리를 두지 않는다"""
+    state = lambda x: (rights.get(x.get('rights')) or {}).get('status') if isinstance(x, dict) else None; whole = set()
+    for p in P:
+        A = p.get('audio') or {}; whole |= {f'performances/{p.get("id")}/{A[k].get("file")}' for k in ('main', 'small') if isinstance(A.get(k), dict)}
+        if state(A.get('main')) == 'listen':
+            for k in SETS:
+                if state(A.get(k)) in ('open', 'listen'): err(f'공연 {p.get("id")}', f'감상 전용 연주의 {k} 는 공개할 수 없음')
+    for x in ledger:
+        if x['status'] == 'listen' and x['file'] not in whole: err(x['file'], '감상 전용(listen)은 전체 소리(main, small)에만 쓴다')
 
 
 def tally(root, files, link, rights, err):
@@ -263,7 +275,7 @@ def check(root):
             except (ValueError, RecursionError, AttributeError, TypeError) as e: say.append(f'공연 {i}: 스페셜 무대 {p["special"]["id"]} 의 목차를 읽지 못함: {e}')
 
     # 4. 권리 대장: 폴더의 모든 파일
-    ledger = tally(root, files, link, rights, err)
+    ledger = tally(root, files, link, rights, err); hearing(P, rights, ledger, err)
     return bad, say, ledger, J
 
 

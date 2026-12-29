@@ -36,7 +36,12 @@
    "text": "The second book of studies appears"
   }
  ],
- "near": [],
+ "near": [
+  {
+   "id": "chopin-noc2",
+   "year": 1832
+  }
+ ],
  "play": [],
  "links": [
   {

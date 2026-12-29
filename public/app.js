@@ -564,13 +564,13 @@ function splashOf(N) { // 음마다 튀는 모양(씨앗)과, 같은 음이 빠�
   for (let i = 0; i < N.length; i++) { const n = N[i], k = `${n.inst}|${n.note}`, gap = last[k] === undefined ? 9 : n.start - last[k]; last[k] = n.start; I.s[i] = (Math.imul(i + 1, 2654435761) >>> 0) / 4294967296; I.q[i] = clamp(gap / 0.3, 0.22, 1); }
   splashInfo.set(N, I); return I;
 }
-function drawWater(g, W, H) {
-  const gr = waterGeo(W, H), hz = clamp((gr.back - H * 0.075) / H, 0.2, 0.88);
+function drawWater(g, W, H, tAt) {
+  const gr = waterGeo(W, H), hz = clamp((gr.back - H * 0.075) / H, 0.2, 0.88), clip = tAt !== undefined;
   const bg = g.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, '#05070b'); bg.addColorStop(hz - 0.12, '#070b12'); bg.addColorStop(hz, '#0d1722'); bg.addColorStop(hz + 0.1, '#0a121c'); bg.addColorStop(1, '#05080d'); g.fillStyle = bg; g.fillRect(0, 0, W, H);
   if (!state.parsed || !lanes.list.length) return;
   const sig = `${W}|${H}|${full.on}|${full.lift.toFixed(3)}`;
-  if (sig !== lanes.placed) { lanes.placed = sig; seatEls.forEach((s, id) => { const p = gr.seats.get(id); if (!p) return; const w = Math.max(40, p.w); s.el.style.cssText += `;left:${(p.x - w / 2).toFixed(1)}px;top:${(p.y + 3).toFixed(1)}px;width:${w.toFixed(1)}px;height:${gr.small ? 27 : 34}px;padding-top:${gr.small ? 5 : 12}px;font-size:${((gr.small ? 11.5 : 13.5) * (0.84 + 0.16 * Math.min(1, p.z))).toFixed(1)}px`; }); }
-  const rec = state.syncedNotes, N = rec || state.parsed.notes, t = rec ? (state.wantSeek ?? audioEl.currentTime ?? 0) : state.t, f = focusInst(), I = splashOf(N), [lo, hi] = state.pitch, win = gr.win, LIFE = 1.7, sounding = [];
+  if (!clip && sig !== lanes.placed) { lanes.placed = sig; seatEls.forEach((s, id) => { const p = gr.seats.get(id); if (!p) return; const w = Math.max(40, p.w); s.el.style.cssText += `;left:${(p.x - w / 2).toFixed(1)}px;top:${(p.y + 3).toFixed(1)}px;width:${w.toFixed(1)}px;height:${gr.small ? 27 : 34}px;padding-top:${gr.small ? 5 : 12}px;font-size:${((gr.small ? 11.5 : 13.5) * (0.84 + 0.16 * Math.min(1, p.z))).toFixed(1)}px`; }); }
+  const rec = state.syncedNotes, N = rec || state.parsed.notes, t = clip ? tAt : rec ? (state.wantSeek ?? audioEl.currentTime ?? 0) : state.t, f = focusInst(), I = splashOf(N), [lo, hi] = state.pitch, win = gr.win, LIFE = 1.7, sounding = [];
   const X = (n, i, s) => { const r = lanes.range.get(n.inst), sp = r ? r[1] - r[0] : 0; return s.x + (sp ? ((n.note - r[0]) / sp - 0.5) * s.w * 0.82 : (I.s[i] - 0.5) * s.w * 0.25); };
   const fade = (y, yS) => clamp((y / yS - (full.on ? 0.13 : 0.02)) / 0.34, 0, 1);
   g.imageSmoothingQuality = 'high'; g.globalCompositeOperation = 'lighter';
@@ -603,9 +603,9 @@ function drawWater(g, W, H) {
     }
   }
   g.globalCompositeOperation = 'source-over';
-  if (full.on && full.cap > 0.01) { const h = H * (W < 900 ? 0.36 : 0.3), v = g.createLinearGradient(0, 0, 0, h); v.addColorStop(0, 'rgba(5,7,11,.96)'); v.addColorStop(0.62, 'rgba(5,7,11,.88)'); v.addColorStop(1, 'rgba(5,7,11,0)'); g.globalAlpha = full.cap; g.fillStyle = v; g.fillRect(0, 0, W, h); }
+  if (!clip && full.on && full.cap > 0.01) { const h = H * (W < 900 ? 0.36 : 0.3), v = g.createLinearGradient(0, 0, 0, h); v.addColorStop(0, 'rgba(5,7,11,.96)'); v.addColorStop(0.62, 'rgba(5,7,11,.88)'); v.addColorStop(1, 'rgba(5,7,11,0)'); g.globalAlpha = full.cap; g.fillStyle = v; g.fillRect(0, 0, W, h); }
   if (sounding.length) { const [x, y, n, a] = sounding[sounding.length - 1]; g.globalAlpha = Math.min(1, a / 0.08) * Math.max(0.3, 1 - a / 1.4); g.fillStyle = '#fff'; g.textAlign = 'center'; g.textBaseline = 'alphabetic'; g.font = `600 ${gr.small ? 14 : 18}px -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif`; g.fillText(SOL[n.note % 12], x, y - (gr.small ? 34 : 52) - Math.min(14, a * 26)); }
-  g.globalAlpha = 1; if (f && !full.on && lanes.list.length > 1) drawFocusLabel(g, W, N, t, f, N.slice(at(N, t - state.maxLen), at(N, t + 0.0005)).filter((n) => n.inst === f && n.end >= t));
+  g.globalAlpha = 1; if (!clip && f && !full.on && lanes.list.length > 1) drawFocusLabel(g, W, N, t, f, N.slice(at(N, t - state.maxLen), at(N, t + 0.0005)).filter((n) => n.inst === f && n.end >= t));
 }
 
 // ===== 풍경: 곡의 편성에 어울리는 장면을 고른다 (그림은 scenes.js) =====
@@ -873,13 +873,13 @@ function circleAge(G, x, y) { // 누른 자리가 몇 초 전인지
   let best = 0, d = 9; for (let k = 0; k <= TURNS + 1; k++) { const q = Math.max(0, 1 - (a + k) * TURN / 1.5), e = Math.abs(G.gap * (0.5 + a + k) * (1 - 0.92 * q * q) - r); if (e < d) { d = e; best = (a + k) * TURN; } }
   return Math.min(best, TURN * TURNS);
 }
-function drawCircle(g, W, H) {
-  const G = circleGeo(W, H), span = TURN * TURNS;
+function drawCircle(g, W, H, tAt) {
+  const G = circleGeo(W, H), span = TURN * TURNS, clip = tAt !== undefined;
   g.strokeStyle = '#1a1f2b'; g.lineWidth = 1; g.beginPath();
   for (let a = 1; a <= span; a += 0.08) { const [x, y] = circleAt(G, a, -0.5); if (a > 1) g.lineTo(x, y); else g.moveTo(x, y); } g.stroke();
   if (!state.parsed) return;
-  const rec = state.syncedNotes, N = rec || state.parsed.notes, t = rec ? (state.wantSeek ?? audioEl.currentTime ?? 0) : state.t, [lo, hi] = state.pitch, f = focusInst(), now = [];
-  const k = clamp(H / 300, 0.72, 1.3), glow = g.createRadialGradient(G.cx, G.cy, 0, G.cx, G.cy, G.gap * G.ry * 1.5), loud = activeAt(state.t);
+  const rec = state.syncedNotes, N = rec || state.parsed.notes, t = clip ? tAt : rec ? (state.wantSeek ?? audioEl.currentTime ?? 0) : state.t, [lo, hi] = state.pitch, f = focusInst(), now = [];
+  const k = clamp(H / 300, 0.72, 1.3), glow = g.createRadialGradient(G.cx, G.cy, 0, G.cx, G.cy, G.gap * G.ry * 1.5), loud = activeAt(clip ? tAt : state.t);
   let v = 0; loud.forEach((x) => { v = Math.max(v, x); });
   glow.addColorStop(0, `rgba(232,184,109,${(0.10 + v * 0.22).toFixed(3)})`); glow.addColorStop(1, 'rgba(232,184,109,0)'); g.fillStyle = glow; g.fillRect(0, 0, W, H);
   const from = at(N, t - span - state.maxLen), to = at(N, t + 0.0005);
@@ -955,12 +955,12 @@ function spiralStaff(G, W, H, span, win) { // 다섯 줄은 움직이지 않으�
   }
   staffLayer = { key, cv }; return cv;
 }
-function drawSpiral(g, W, H) {
-  const G = spiralGeo(W, H), span = IN_TURN * IN_TURNS, win = (W - G.cx) / G.v + 0.3;
+function drawSpiral(g, W, H, tAt) {
+  const G = spiralGeo(W, H), span = IN_TURN * IN_TURNS, win = (W - G.cx) / G.v + 0.3, clip = tAt !== undefined;
   g.drawImage(spiralStaff(G, W, H, span, win), 0, 0, W, H);
   const [nx, y0] = spiralAt(G, 0, -0.5), y1 = spiralAt(G, 0, 0.5)[1]; g.fillStyle = '#e8b86d'; g.fillRect(nx - 0.9, y1 - 3, 1.8, y0 - y1 + 6);
   if (!state.parsed) return;
-  const rec = state.syncedNotes, N = rec || state.parsed.notes, t = rec ? (state.wantSeek ?? audioEl.currentTime ?? 0) : state.t, [lo, hi] = state.pitch, f = focusInst(), now = [];
+  const rec = state.syncedNotes, N = rec || state.parsed.notes, t = clip ? tAt : rec ? (state.wantSeek ?? audioEl.currentTime ?? 0) : state.t, [lo, hi] = state.pitch, f = focusInst(), now = [];
   const k0 = clamp(G.band / 72, 0.62, 1.35), from = at(N, t - span - state.maxLen), to = at(N, t + win);
   for (const pass of f ? [0, 1] : [1]) for (let i = from; i < to; i++) {
     const n = N[i], mine = !f || n.inst === f; if (mine !== (pass === 1) || n.end < t - span) continue;
@@ -1373,7 +1373,7 @@ function openSheet(id) {
   lastFocus = document.activeElement; s.hidden = false; document.body.classList.add('covered');
   const f = s.querySelector('.box,.lib,#notes'); if (f) { f.tabIndex = -1; f.style.outline = 'none'; f.focus({ preventScroll: true }); }
 }
-function closeSheet(id) { const s = $(id); if (s.hidden) return; s.hidden = true; if (id === 'sheet-lib' && state.home) { state.home = false; state.lib.fresh = false; if (state.layout === 'pc') { s.innerHTML = ''; renderLibrary(); } } if (id === 'sheet-inst') { sampleEl.pause(); if (sampleEl.onended) sampleEl.onended(); sampleEl.onended = null; } if (lastFocus && lastFocus.isConnected) lastFocus.focus({ preventScroll: true }); }
+function closeSheet(id) { const s = $(id); if (s.hidden) return; s.hidden = true; if (id === 'sheet-lib' && state.home) { state.home = false; state.lib.fresh = false; if (state.layout === 'pc') { s.innerHTML = ''; renderLibrary(); } if (window.Clip) window.Clip.place(); } if (id === 'sheet-inst') { sampleEl.pause(); if (sampleEl.onended) sampleEl.onended(); sampleEl.onended = null; } if (lastFocus && lastFocus.isConnected) lastFocus.focus({ preventScroll: true }); }
 function closeTop() { if (window.Ask && window.Ask.on) { window.Ask.close(); return true; } if (window.Marks && window.Marks.on) { window.Marks.close(); return true; } const s = ['sheet-menu', 'sheet-inst', 'sheet-notes', 'sheet-lib'].find((x) => !$(x).hidden); if (s) closeSheet(s); return Boolean(s); }
 
 // ===== 화면 크기에 맞춘 배치 =====
@@ -1534,4 +1534,92 @@ async function init() {
   bootPlayer(); renderLibrary(); fillMissing(); Sync.done(); if (window.Marks) window.Marks.learn().then(window.Marks.tell);
   if (window.Tour && !to) window.Tour.boot(); // 튜토리얼(tutorial.js). 처음 여는 기기이거나 설정에서 켰을 때만
 }
+// ===== 모든 곡 영상 만들기용 무대 렌더러 (clip.js) =====
+window.StageClip = (() => {
+  const audioFile = () => {
+    if (!state.parsed) return null;
+    if (state.mode === 'recording') return (state.rec && state.rec.audioFile) || null;
+    const m = metaOf(state.scoreName), by = (m && m.synthByPiano) || {};
+    return m ? by[state.preset] || by.steinway || m.synthFile || null : null;
+  };
+  const title = () => ($('title-name') && $('title-name').textContent.trim()) || (state.scoreName || '').replace(/\.midi?$/i, '');
+  const duration = () => {
+    if (!state.parsed) return 0;
+    const N = state.syncedNotes;
+    return N ? Math.max((state.rec && state.rec.audioDuration) || 0, state.parsed.durationSec) : state.parsed.durationSec;
+  };
+  const now = () => (state.parsed ? Math.max(0, stageTime()) : 0);
+  const key = () => `${state.scoreName}|${state.mode}|${state.rec ? state.rec.id : state.preset}|${state.streamStyle}|${scene.kind}|${spec.on ? 1 : 0}|${focusInst() || ''}`;
+
+  function drawLineAt(g, W, H, t, style) {
+    g.fillStyle = '#07090d'; g.fillRect(0, 0, W, H);
+    const D = stageData(), f = focusInst(), fi = f ? D.I.findIndex((c) => c[0] === f) : -1, [lo, hi] = state.pitch;
+    const B = window.FullStage.flowAt(D, t, W, H, 0, fi), pad0 = 8 * clamp(B.h / 100, 0.72, 1.35);
+    const Y = (n) => B.y + B.h - pad0 - (clamp(n, lo, hi) - lo) / (hi - lo) * (B.h - pad0 * 2);
+    g.save(); g.imageSmoothingQuality = SMOOTH; const S = window.FullStage.draw(g, D, t, W, H, fi, 0, 0, Y); g.restore();
+    const kit = (S && S.kit) ? ((x) => x * x * (3 - 2 * x))(S.kit) : 0, kitN = kit ? D.N : null, spot = Boolean(S && S.spot > 0.5);
+    g.save(); g.translate(B.x, B.y);
+    const w = B.w, h = B.h, win = clamp(w / 74, 5.5, 10), past = win * 0.25, nx = 0.25 * w;
+    g.strokeStyle = '#1c212d'; g.lineWidth = 1;
+    for (let i = 0; i < 5; i++) { const y = Math.round(h * (0.2 + i * 0.15)) + 0.5; g.beginPath(); g.moveTo(0, y); g.lineTo(w, y); g.stroke(); }
+    g.fillStyle = '#e8b86d'; g.fillRect(nx - 0.75, 0, 1.5, h);
+    const rec = state.syncedNotes, N = rec || state.parsed.notes, k0 = clamp(h / 100, 0.72, 1.35), pad = 8 * k0, alone = state.parsed.instruments.length === 1 || spot;
+    const E = state.parsed.instruments.length > 2 && !f && !spot ? window.FullStage.leadOf(D, t) : null, V = E ? Object.fromEntries(D.I.map((c, i) => [c[0], E[i]])) : null;
+    for (const pass of f ? [0, 1] : [1]) for (let i = at(N, t - past - state.maxLen); i < N.length && N[i].start < t + win - past; i++) {
+      const n = N[i], mine = !f || n.inst === f; if (mine !== (pass === 1) || n.end < t - past) continue;
+      const v = V ? V[n.inst] : 0, k = k0 * (f && mine ? 1.2 : 1 + 0.14 * v), x = nx + (n.start - t) / win * w, x2 = nx + (n.end - t) / win * w, dn = kit && kitN[i] && kitN[i].drum ? kitN[i] : null;
+      const y0 = h - pad - (clamp(n.note, lo, hi) - lo) / (hi - lo) * (h - pad * 2), y = dn ? y0 + (h - pad - window.Drums.lane(n.note) * (h - pad * 2) - y0) * kit : y0, on = n.start <= t && n.end >= t;
+      const a = (!mine ? 0.12 : on ? 1 : n.start < t ? (f ? 0.6 : 0.35) : (f ? 1 : 0.82 + 0.18 * v)) * (E ? 1 - 0.34 * (E.max - v) : 1) * (dn && !dn.pick ? 1 - 0.82 * kit : 1);
+      if (f && on && mine) { g.globalAlpha = 0.9; g.fillStyle = '#fff'; g.beginPath(); if (style === 'bar') g.roundRect(x - 1.5, y - 4.8 * k, Math.max(4, x2 - x - 1.5) + 3, 9.6 * k, 3); else g.ellipse(x, y, 7.2 * k, 5.8 * k, -0.35, 0, 7); g.fill(); }
+      if (on && mine && !(dn && !dn.pick && kit > 0.5)) { g.globalCompositeOperation = 'lighter'; window.FullStage.glow(g, CAT[n.inst].tone, x, y, 16 * k, 16 * k, (alone ? 0.35 : 0.6) * n.vel); g.globalCompositeOperation = 'source-over'; }
+      g.globalAlpha = a; g.fillStyle = alone && on ? '#ffe3b3' : CAT[n.inst].tone;
+      if (style === 'bar') { g.beginPath(); g.roundRect(x, y - (on ? 3.2 : 2.2) * k, Math.max(4, x2 - x - 1.5), (on ? 6.4 : 4.4) * k, 2); g.fill(); continue; }
+      if (x2 - x > 11) { g.globalAlpha = a * 0.35; g.fillRect(x, y - 1.5, x2 - x, 3); g.globalAlpha = a; }
+      g.beginPath(); g.ellipse(x, y, (on ? 5.4 : 4.3) * k, (on ? 4 : 3.1) * k, -0.35, 0, 7); g.fill();
+      if (y < h * 0.45) g.fillRect(x - 4.4 * k, y, 1.2, 15 * k); else g.fillRect(x + 3.3 * k, y - 15 * k, 1.2, 15 * k);
+    }
+    g.restore(); g.globalAlpha = 1;
+  }
+
+  function open(W, H) {
+    if (lanes.key !== state.scoreName) { prepLanes(); pickScene(); }
+    const rec = state.syncedNotes, N = rec || state.parsed.notes, f = focusInst();
+    const ix = new Map(lanes.list.map((c, i) => [c.id, i])), fi = f ? (ix.get(f) ?? -1) : -1;
+    const inst = lanes.list.map((c) => { const r = lanes.range.get(c.id) || [60, 60]; return [c.id, c.short, c.tone, c.row, r[0], r[1], c.ord]; });
+
+    if (spec.on) {
+      const d = specialHere();
+      if (d) {
+        const st = window.Specials.open(d, N, inst, W, H, state.scoreName, { clip: true });
+        return { note: '', draw: (g, t) => { g.fillStyle = '#07090d'; g.fillRect(0, 0, W, H); st.draw(g, t, fi); } };
+      }
+    }
+    if (isJacket()) {
+      const J = jacketData(), c = window.Jacket.tone(J), S = Math.round(H * 0.78), x = Math.round((W - S) / 2), y = Math.round((H - S) / 2);
+      return {
+        note: '',
+        draw: (g, t) => {
+          g.fillStyle = '#07090d'; g.fillRect(0, 0, W, H);
+          const A = g.createRadialGradient(x + S / 2, y + S / 2, S * 0.3, x + S / 2, y + S / 2, S * 1.05);
+          A.addColorStop(0, c + (J.light ? '2c' : '66')); A.addColorStop(1, c + '00'); g.fillStyle = A; g.fillRect(0, 0, W, H);
+          g.save(); g.shadowColor = 'rgba(0,0,0,.6)'; g.shadowBlur = 30; g.shadowOffsetY = 12; g.fillStyle = c; g.beginPath(); g.roundRect(x, y, S, S, 14); g.fill(); g.restore();
+          g.save(); g.translate(x, y); window.Jacket.draw(g, J, t, S, { k: 1, only: f, r: 1, round: 14 }); g.restore();
+        }
+      };
+    }
+    if (state.streamStyle === 'fall') {
+      const isSeats = scene.kind === 'seats', kind = isSeats ? sceneList()[0] : scene.kind;
+      const note = isSeats ? tr('3D 자리 화면 대신 기본 풍경으로 만들어집니다.', 'Uses the default scenery instead of the 3D seat view.') : '';
+      if (kind === 'water') return { note, draw: (g, t) => { drawWater(g, W, H, t); } };
+      const obj = new window.Scenes.make[kind]({ ...window.Scenes.notes(N, ix), season: LIB.seasonOf(state.scoreName), inst }, W, H);
+      return { note, draw: (g, t) => { obj.draw(g, t, fi); } };
+    }
+    if (state.streamStyle === 'circle') return { note: '', draw: (g, t) => { g.fillStyle = '#07090d'; g.fillRect(0, 0, W, H); drawCircle(g, W, H, t); } };
+    if (state.streamStyle === 'spiral') return { note: '', draw: (g, t) => { g.fillStyle = '#07090d'; g.fillRect(0, 0, W, H); drawSpiral(g, W, H, t); } };
+    const st = state.streamStyle === 'bar' ? 'bar' : 'note';
+    return { note: '', draw: (g, t) => { drawLineAt(g, W, H, t, st); } };
+  }
+  return { open, title, duration, now, audioFile, key };
+})();
+
 init();

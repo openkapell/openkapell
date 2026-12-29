@@ -1,0 +1,61 @@
+{
+ "format": "orchestra-person/0",
+ "lang": "en",
+ "id": "hill",
+ "name": {
+  "ko": "밀드레드 힐 · 패티 힐",
+  "short": "The Hill sisters",
+  "en": "Mildred J. Hill · Patty Smith Hill"
+ },
+ "years": [
+  1859,
+  1916
+ ],
+ "from": "Kentucky, USA",
+ "lead": "Two sisters who made a songbook for children: the elder wrote the tunes, the younger the words.",
+ "who": "Mildred Hill was a musician who played the piano, composed, and studied African American music. Patty Hill, nine years younger, ran a kindergarten in Louisville and later taught early childhood education at Columbia University. It was also Patty who gave children wooden blocks big enough to climb into and play in, instead of tiny toys. Mildred did not live to see her tune become the world’s birthday song.",
+ "path": [
+  {
+   "year": 1859,
+   "text": "Mildred is born in Louisville, Kentucky"
+  },
+  {
+   "year": 1868,
+   "text": "Patty is born in Anchorage, Kentucky"
+  },
+  {
+   "year": 1893,
+   "text": "Their kindergarten songbook is published in Chicago",
+   "piece": "happy-birthday"
+  },
+  {
+   "year": 1916,
+   "text": "Mildred dies in Chicago"
+  },
+  {
+   "year": 1946,
+   "text": "Patty dies in New York"
+  },
+  {
+   "year": 1996,
+   "text": "The two enter the Songwriters Hall of Fame"
+  }
+ ],
+ "next": [],
+ "links": [
+  {
+   "name": "Wikipedia: Mildred J. Hill",
+   "url": "https://en.wikipedia.org/wiki/Mildred_J._Hill"
+  },
+  {
+   "name": "Wikipedia: Patty Hill",
+   "url": "https://en.wikipedia.org/wiki/Patty_Hill"
+  },
+  {
+   "name": "JSTOR Daily: the woman behind “Happy Birthday”",
+   "url": "https://daily.jstor.org/woman-behind-happy-birthday"
+  }
+ ],
+ "search": "Mildred J. Hill",
+ "noFace": "We could not confirm a picture that is free to use"
+}

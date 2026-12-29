@@ -1,0 +1,80 @@
+{
+ "format": "orchestra-person/0",
+ "lang": "ko",
+ "id": "debussy",
+ "name": {
+  "ko": "클로드 드뷔시",
+  "short": "드뷔시",
+  "en": "Claude Debussy"
+ },
+ "years": [
+  1862,
+  1918
+ ],
+ "birthday": "08-22",
+ "from": "프랑스 생제르맹앙레",
+ "lead": "빛과 물의 움직임을 소리의 빛깔로 옮긴 프랑스 작곡가입니다.",
+ "who": "넉넉하지 않은 집에서 태어나 열 살 무렵 파리 음악원에 들어갔습니다. 1884년 로마 대상을 받아 이탈리아로 갔지만 그곳 생활을 답답해했습니다. 십 년 뒤 〈목신의 오후에 부치는 전주곡〉으로 새로운 소리를 열었습니다. 사람들은 인상주의라고 불렀지만 본인은 그 말을 싫어했습니다. 사티와 친구로 지내며 그의 〈짐노페디〉를 관현악으로 옮겨 주기도 했습니다.",
+ "path": [
+  {
+   "year": 1884,
+   "text": "로마 대상을 받음"
+  },
+  {
+   "year": 1894,
+   "text": "〈목신의 오후에 부치는 전주곡〉을 발표"
+  },
+  {
+   "year": 1897,
+   "text": "사티의 〈짐노페디〉를 관현악으로 옮겨 들려줌"
+  },
+  {
+   "year": 1902,
+   "text": "오페라 〈펠레아스와 멜리장드〉 첫 공연"
+  },
+  {
+   "year": 1905,
+   "text": "〈달빛〉이 든 모음곡과 관현악곡 〈바다〉가 나옴",
+   "piece": "clair-de-lune"
+  },
+  {
+   "year": 1918,
+   "text": "파리에서 세상을 떠남"
+  }
+ ],
+ "next": [
+  {
+   "name": "목신의 오후에 부치는 전주곡",
+   "note": "플루트 하나가 나른하게 문을 여는 곡",
+   "orig": "Prélude à l’après-midi d’un faune"
+  },
+  {
+   "name": "아라베스크 1번",
+   "note": "두 손이 서로 다른 물결로 얽히는 피아노곡",
+   "orig": "Arabesque No. 1"
+  }
+ ],
+ "links": [
+  {
+   "name": "EBSCO 인물 소개",
+   "url": "https://ebsco.com/research-starters/history/claude-debussy"
+  },
+  {
+   "name": "위키백과",
+   "url": "https://en.wikipedia.org/wiki/Claude_Debussy"
+  },
+  {
+   "name": "World History Encyclopedia",
+   "url": "https://www.worldhistory.org/wiki/D/Claude-Debussy.htm"
+  }
+ ],
+ "search": "Debussy",
+ "face": {
+  "by": {
+   "ko": "마르셀 바셰",
+   "en": "Marcel Baschet"
+  },
+  "year": 1884,
+  "source": "https://commons.wikimedia.org/wiki/File:Claude_Debussy,_portrait_by_Marcel_Baschet_(1884).jpg"
+ }
+}

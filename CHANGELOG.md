@@ -3,6 +3,22 @@
 판은 날짜로 부릅니다. 쓰고 있는 판은 앱의 **설정 → 정보**에 나옵니다.
 Versions are named by date. The version you are using is shown in the app under **Settings → About**.
 
+## 2026-12-29
+
+여섯 곡을 더하고, 모든 곡을 영상으로 저장 · Six more pieces, and any piece saved as a video
+
+**한국어**
+- 새 곡 여섯: 드뷔시 〈달빛〉, 쇼팽 〈녹턴 작품 9-2〉, 비발디 〈겨울〉 2악장, 차이콥스키 〈바이올린 협주곡〉 1악장, 브람스 〈피아노 협주곡 1번〉 3악장, 〈생일 축하 노래〉(동물 음악회와 양 2027마리, 두 무대). 이제 모두 열네 곡(연주 열일곱)입니다
+- 〈달빛〉은 공개된 악보를 보고 빠르기와 세기를 새로 정했습니다. 〈겨울〉은 실제 연주 녹음입니다
+- 영상 받기: 어느 곡이든 지금 보는 무대를 30초, 1분, 또는 전체 곡 길이의 영상으로 저장합니다. 영상은 쓰는 기기에서 만들고, 오른쪽 아래에 `openkapell.com`이 작게 들어갑니다
+- 웹 체험판과 이 저장소의 앱은 같은 판이고 곡도 같습니다. 새 곡 가운데 바이올린 협주곡, 피아노 협주곡, 생일 축하 노래의 연주는 **감상 전용**이고 MIT가 아닙니다. 듣는 것과 만든 영상으로 나누는 것은 괜찮지만, 소리 파일만 따로 나눠 주거나 고치지는 말아 주세요. 곡마다의 조건은 `ASSET_LICENSES.md`에 있습니다
+
+**English**
+- Six new pieces: Debussy's Clair de lune, Chopin's Nocturne Op. 9 No. 2, the second movement of Vivaldi's Winter, the first movement of Tchaikovsky's Violin Concerto, the third movement of Brahms's Piano Concerto No. 1, and Happy Birthday (two stages: an animal concert and 2027 sheep). That makes fourteen pieces (seventeen performances)
+- For Clair de lune, we set the tempo and dynamics anew from a public-domain score. Winter is a recording of real players
+- Get a video: save the stage you are watching, for any piece, as a video of 30 seconds, 1 minute or the full piece. The video is made on your device, with a small `openkapell.com` in the bottom right
+- The web trial and the app in this repository are the same version with the same pieces. Among the new ones, the performances of the Violin Concerto, the Piano Concerto and Happy Birthday are **for listening only** and are not under MIT. You are free to listen to them and to share the videos you make, but please do not hand out the sound files on their own or modify them. The terms for each piece are in `ASSET_LICENSES.md`
+
 ## 2026-12-28
 
 첫 공개 · First release

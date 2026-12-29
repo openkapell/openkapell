@@ -1,0 +1,85 @@
+{
+ "format": "orchestra-special/0",
+ "id": "birthday",
+ "contract": 1,
+ "title": {
+  "ko": "생일 축하 노래",
+  "en": "Happy Birthday"
+ },
+ "scores": [
+  "happy-birthday@1"
+ ],
+ "looks": [
+  {
+   "id": "animals",
+   "title": {
+    "ko": "동물 악단",
+    "en": "Animal band"
+   }
+  },
+  {
+   "id": "night",
+   "title": {
+    "ko": "밤의 꽃 정원",
+    "en": "Flower garden at night"
+   }
+  }
+ ],
+ "code": {
+  "file": "stage.js",
+  "rev": "9546ed59",
+  "rights": "code"
+ },
+ "safety": {
+  "flash": {
+   "rev": "9546ed59",
+   "fps": 60,
+   "limit": 100,
+   "pass": true,
+   "checkedAt": "2026-12-28",
+   "max": {
+    "393x852": 4,
+    "744x1133": 12,
+    "1133x744": 59,
+    "1440x900": 76
+   }
+  }
+ },
+ "ask": [
+  {
+   "key": "to",
+   "label": {
+    "ko": "받는 사람"
+   },
+   "max": 4,
+   "default": {
+    "ko": "그대"
+   }
+  }
+ ],
+ "rights": {
+  "tables": {
+   "status": "open",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-29",
+   "license": "CC0-1.0"
+  },
+  "code": {
+   "status": "open",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-29",
+   "license": "MIT",
+   "note": "무대 코드와 코드로 그린 그림. 전문은 licenses/mit.txt"
+  },
+  "font": {
+   "status": "open",
+   "license": "OFL-1.1",
+   "credit": "The Jua Project Authors · The Nanum Project Authors",
+   "source": "https://github.com/google/fonts/tree/main/ofl/jua",
+   "checkedAt": "2026-12-27",
+   "note": "주아와 나눔명조 모두 구글 글꼴 공식 저장소의 원본(OFL 1.1)에서 쓰는 글자만 남겨 줄인 것이다. tools/birthday_fonts.py 로 다시 만든다. 나눔명조는 예약된 이름이 있어 안쪽 이름을 바꿨다 (https://github.com/google/fonts/tree/main/ofl/nanummyeongjo)"
+  }
+ }
+}

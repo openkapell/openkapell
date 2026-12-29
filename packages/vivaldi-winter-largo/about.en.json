@@ -1,0 +1,72 @@
+{
+ "format": "orchestra-about/0",
+ "lang": "en",
+ "year": 1725,
+ "lead": "A song for a winter’s day, with rain falling outside and a fire burning within.",
+ "what": "This is the slow middle movement of “Winter”, the last of the four violin concertos called “The Four Seasons”. The plucked violins are raindrops outside the window, and the solo violin is a song by the fireside. The first movement shivers until its teeth chatter and the last one walks on ice; only this movement, between them, is warm. It lasts little more than two minutes.",
+ "behind": "Vivaldi attached a sonnet to each concerto and even wrote into the score which line of the poem belongs to which passage. Nobody knows who wrote the poems. “The Four Seasons” appeared in a set of concertos published in Amsterdam in 1725 and dedicated to Count Morzin of Bohemia. The dedication shows that the count already knew the pieces before they were printed. When they were actually written is not clear.",
+ "listen": {
+  "performance": "real",
+  "at": [
+   {
+    "atSec": 0,
+    "say": "The plucking is the rain outside; the long song is the warmth of the room."
+   },
+   {
+    "atSec": 29.7,
+    "say": "One note is held for a long time. Even then the rain keeps falling."
+   },
+   {
+    "atSec": 108,
+    "say": "After the song has ended, the raindrops fall for a few more steps."
+   }
+  ]
+ },
+ "path": [
+  {
+   "year": 1703,
+   "text": "Begins teaching the violin at the Pietà orphanage in Venice"
+  },
+  {
+   "year": 1725,
+   "text": "Publishes the set of concertos containing “The Four Seasons” in Amsterdam"
+  },
+  {
+   "year": 1741,
+   "text": "Vivaldi dies in Vienna, and his music is forgotten for a long time"
+  }
+ ],
+ "near": [
+  {
+   "id": "bach-cello1",
+   "year": 1720
+  }
+ ],
+ "play": [],
+ "links": [
+  {
+   "kind": "score",
+   "name": "Mutopia 351",
+   "note": "The score of “Winter” (CC BY-SA 3.0)",
+   "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=351"
+  },
+  {
+   "kind": "text",
+   "name": "Wikipedia: The Four Seasons (Vivaldi)",
+   "note": "The sonnets and the year of publication",
+   "url": "https://en.wikipedia.org/wiki/The_Four_Seasons_(Vivaldi)"
+  },
+  {
+   "kind": "text",
+   "name": "Cambridge University Press article",
+   "note": "Count Morzin and the riddle of when the pieces were written",
+   "url": "https://www.cambridge.org/core/product/6AD14437E4F346C06896C04AEDC79C51/core-reader"
+  },
+  {
+   "kind": "text",
+   "name": "Hollywood Bowl program note",
+   "note": "The fireside and the raindrops",
+   "url": "https://www.hollywoodbowl.com/musicdb/pieces/4753/summer-and-winter-from-the-four-seasons"
+  }
+ ]
+}

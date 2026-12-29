@@ -1,0 +1,78 @@
+{
+ "format": "orchestra-special/0",
+ "id": "birthday-2027",
+ "contract": 1,
+ "title": {
+  "ko": "생일 축하 노래 · 2027",
+  "en": "Happy Birthday · 2027"
+ },
+ "scores": [
+  "happy-birthday@1"
+ ],
+ "looks": [
+  {
+   "id": "sheep",
+   "title": {
+    "ko": "2027 붉은 양의 해",
+    "en": "2027, the Year of the Sheep"
+   }
+  }
+ ],
+ "code": {
+  "file": "stage.js",
+  "rev": "53ef4ca6",
+  "rights": "code"
+ },
+ "safety": {
+  "flash": {
+   "rev": "53ef4ca6",
+   "fps": 60,
+   "limit": 100,
+   "pass": true,
+   "checkedAt": "2026-12-28",
+   "max": {
+    "393x852": 2,
+    "744x1133": 7,
+    "1133x744": 39,
+    "1440x900": 50
+   }
+  }
+ },
+ "ask": [
+  {
+   "key": "to",
+   "label": {
+    "ko": "받는 사람"
+   },
+   "max": 4,
+   "default": {
+    "ko": "그대"
+   }
+  }
+ ],
+ "rights": {
+  "tables": {
+   "status": "open",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-29",
+   "license": "CC0-1.0"
+  },
+  "code": {
+   "status": "open",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-29",
+   "license": "MIT",
+   "note": "무대 코드와 코드로 그린 그림. 전문은 licenses/mit.txt"
+  },
+  "font": {
+   "status": "open",
+   "license": "OFL-1.1",
+   "credit": "The Jua Project Authors",
+   "source": "https://github.com/google/fonts/tree/main/ofl/jua",
+   "checkedAt": "2026-12-27",
+   "note": "배달의민족 주아체를 줄인 사본. 글꼴 파일의 이름표에 OFL 1.1. 예약된 글꼴 이름 없음(google/fonts ofl/jua/OFL.txt, 2026-12-27 확인). 나눔명조는 쓰지 않는다"
+  }
+ }
+}

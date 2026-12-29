@@ -1,0 +1,138 @@
+{
+ "format": "orchestra-package/0",
+ "id": "brahms-pc1",
+ "title": {
+  "ko": "피아노 협주곡 1번 3악장",
+  "en": "Piano Concerto No. 1 in D Minor, Op. 15: III. Rondo. Allegro non troppo"
+ },
+ "short": {
+  "ko": "브람스 협주곡 1번",
+  "en": "Brahms Concerto No. 1"
+ },
+ "composer": {
+  "id": "brahms",
+  "ko": "요하네스 브람스",
+  "en": "Johannes Brahms"
+ },
+ "season": {
+  "path": [
+   "겨울",
+   "봄",
+   "여름"
+  ],
+  "why": "어둡고 거친 라단조로 달리다가 따뜻한 노래를 지나, 라장조로 바뀌어 가장 크고 힘차게 끝난다",
+  "by": "maru"
+ },
+ "cover": {
+  "file": "cover.webp",
+  "name": "brahms-pc1-3-maru",
+  "bg": "#33241d",
+  "draw": {
+   "c": {
+    "solo": "#f3c983",
+    "s": "#c06a3e",
+    "w": "#8fae9b",
+    "b": "#e8893c",
+    "p": "#140d0a"
+   },
+   "r": [
+    0.1,
+    0.47
+   ],
+   "w": 2.4,
+   "a": 0.62
+  },
+  "rights": "cover"
+ },
+ "score": {
+  "id": "brahms-pc1@1",
+  "grid": null,
+  "rights": "score"
+ },
+ "about": [
+  "about.en.json",
+  "about.ko.json"
+ ],
+ "appMain": "open",
+ "performances": [
+  {
+   "id": "open",
+   "kind": "agent",
+   "title": {
+    "ko": "오케스트라",
+    "en": "Orchestra"
+   },
+   "note": {
+    "ko": "야마하 C5 피아노 · 지휘 · 도슨트",
+    "en": "Yamaha C5 piano · Conducted · With a guide"
+   },
+   "by": "maru",
+   "legacyId": "brahms-pc1-3-open-maru.mid",
+   "credit": {
+    "ko": "피아노 소리: Salamander Grand Piano V3, Alexander Holm (CC BY 3.0) · 관현악 소리: MuseSounds (감상 전용) · 악보: 브라이트코프 전집 총보 (IMSLP 317582, Public Domain), 1875년 초판 총보와 대조",
+    "en": "Piano: Salamander Grand Piano V3, Alexander Holm (CC BY 3.0) · Orchestra: MuseSounds (listening only) · Score: Breitkopf complete edition (IMSLP 317582, public domain), checked against the 1875 first edition"
+   },
+   "audio": {
+    "main": {
+     "file": "audio/main.mp3",
+     "rights": "mix-listen",
+     "rev": "7959c207"
+    },
+    "small": {
+     "file": "audio/small.m4a",
+     "rights": "mix-listen",
+     "rev": "9711af7c"
+    }
+   },
+   "seconds": 714.94,
+   "files": [
+    "parts.json",
+    "score.mid",
+    "story.en.json",
+    "story.ko.json"
+   ]
+  }
+ ],
+ "rights": {
+  "tables": {
+   "status": "open",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-29",
+   "license": "CC0-1.0",
+   "note": "우리가 만든 목차와 표"
+  },
+  "story": {
+   "status": "open",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-29",
+   "license": "CC-BY-4.0",
+   "note": "앱 해설과 곡 이야기"
+  },
+  "score": {
+   "status": "open",
+   "license": "Public Domain",
+   "credit": "Breitkopf & Härtel, Brahms Sämtliche Werke 6 (1926-27, Hans Gál)",
+   "source": "https://imslp.org/wiki/Piano_Concerto_No.1,_Op.15_(Brahms,_Johannes)",
+   "checkedAt": "2026-12-29",
+   "note": "IMSLP #317582. 인쇄 악보를 보고 우리가 옮김. 1875년 초판 총보와 대조"
+  },
+  "cover": {
+   "status": "open",
+   "credit": "OpenKapell",
+   "source": "오픈카펠이 만듦",
+   "checkedAt": "2026-12-29",
+   "license": "CC-BY-4.0",
+   "note": "악보의 음표로 그린 표지"
+  },
+  "mix-listen": {
+   "status": "listen",
+   "license": "CC-BY-3.0, listen-only",
+   "credit": "Alexander Holm (Salamander Grand Piano V3, CC BY 3.0) · MuseSounds (Muse Group)",
+   "note": "피아노는 Salamander Grand Piano V3, 음마다 뽑아 연주로 엮음. 완성된 연주를 듣기만 할 수 있습니다. 악기별 소리는 싣지 않습니다",
+   "source": "https://sounds.musescore.org/",
+   "checkedAt": "2026-12-29"
+  }
+ }
+}

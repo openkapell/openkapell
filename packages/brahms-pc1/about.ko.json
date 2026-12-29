@@ -1,0 +1,67 @@
+{
+ "format": "orchestra-about/0",
+ "lang": "ko",
+ "year": 1859,
+ "lead": "피아노가 혼자 뛰쳐나가며 시작하는, 젊은 브람스의 거친 춤입니다.",
+ "what": "라단조로 달리던 주제가 여러 번 돌아오는 사이에 따뜻한 노래와 작은 푸가가 끼어듭니다. 끝에서는 조가 밝은 라장조로 바뀌어 환하게 닫힙니다. 뼈대는 베토벤의 피아노 협주곡 3번 마지막 악장을 본떴습니다. 곡 전체는 피아노 두 대를 위한 소나타로 시작했다가 교향곡이 될 뻔한 뒤 협주곡이 되었습니다.",
+ "behind": "1859년 1월 22일 하노버의 첫 공연은 친구 요아힘이 지휘하고 브람스가 피아노를 쳤습니다. 청중의 반응은 차가웠습니다. 닷새 뒤 라이프치히에서는 몇 사람이 손뼉을 치려 하자 사방에서 야유가 쏟아졌습니다. 스물다섯 살의 브람스는 요아힘에게 자기는 아직 시험하며 길을 더듬는 중이라고 담담하게 적으면서도, 야유는 좀 심했다고 덧붙였습니다.",
+ "listen": {
+  "performance": "open",
+  "at": [
+   {
+    "atSec": 0,
+    "say": "서주 없이 피아노가 곧장 뛰어나갑니다."
+   },
+   {
+    "atSec": 309.1,
+    "say": "현악기가 차례로 쫓아 들어오는 작은 푸가입니다. 피아노는 쉽니다."
+   },
+   {
+    "atSec": 623,
+    "say": "거칠던 첫 주제가 밝은 라장조로 옷을 갈아입었습니다."
+   }
+  ]
+ },
+ "path": [
+  {
+   "year": 1854,
+   "text": "피아노 두 대를 위한 소나타로 시작함"
+  },
+  {
+   "year": 1859,
+   "text": "1월 22일 하노버에서 첫 공연. 피아노 브람스, 지휘 요제프 요아힘"
+  },
+  {
+   "year": 1859,
+   "text": "1월 27일 라이프치히 게반트하우스에서 야유를 받음"
+  }
+ ],
+ "near": [],
+ "play": [],
+ "links": [
+  {
+   "kind": "score",
+   "name": "IMSLP 피아노 협주곡 1번",
+   "note": "이 연주를 만든 브라이트코프 전집 총보와 견준 1875년 총보",
+   "url": "https://imslp.org/wiki/Piano_Concerto_No.1,_Op.15_(Brahms,_Johannes)"
+  },
+  {
+   "kind": "text",
+   "name": "위키백과 〈Piano Concerto No. 1 (Brahms)〉",
+   "note": "소나타에서 협주곡까지, 라이프치히의 야유",
+   "url": "https://en.wikipedia.org/wiki/Piano_Concerto_No._1_(Brahms)"
+  },
+  {
+   "kind": "text",
+   "name": "휴스턴 심포니 곡 해설",
+   "note": "요아힘에게 보낸 편지와 베토벤의 본보기",
+   "url": "https://houstonsymphony.org/brahms-piano-concerto-1/"
+  },
+  {
+   "kind": "text",
+   "name": "할리우드 볼 곡 해설",
+   "note": "마지막 악장의 짜임",
+   "url": "https://www.hollywoodbowl.com/musicdb/pieces/2735/piano-concerto-no-1"
+  }
+ ]
+}
