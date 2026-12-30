@@ -4,19 +4,19 @@
 
 The code is under the [MIT License](LICENSE). This page lists the terms of everything that is not code: scores, sounds, texts, photos and fonts. When you share this folder again or take a piece from it, credit the maker and include the terms listed on its row.
 
-## 오픈카펠이 만든 것 · Made by OpenKapell
+## 룸포니가 만든 것 · Made by Roomphony
 
 | 무엇 · What | 어디 · Where | 만든 이 · By | 조건 · License |
 |---|---|---|---|
-| 해설, 곡 이야기, 작곡가 글, 표지 · Guides, stories, texts about composers, covers | `packages/*/about.*.json`, `story.*.json`, `cover.webp`, `people/*.json` | OpenKapell (Jiwoong) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 설명서와 문서의 화면 그림 · Screen pictures in the manual and documents | `public/manual/`, `docs/*.webp` | OpenKapell (Jiwoong)<br>그림 속 악기 사진은 아래의 조건 · Instrument photos inside follow the terms below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 곡의 목차, 시각과 세기의 표, 계산으로 만든 홀 울림 · Manifests, tables of times and dynamics, the calculated hall sound | `manifest.json`, `parts.json`, `public/seats/` … | OpenKapell | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
-| 무대 그림(코드로 그림) · Stage pictures (drawn by code) | `public/`, `specials/` | OpenKapell | [MIT](LICENSE) |
+| 해설, 곡 이야기, 작곡가 글, 표지 · Guides, stories, texts about composers, covers | `packages/*/about.*.json`, `story.*.json`, `cover.webp`, `people/*.json` | Roomphony (Jiwoong) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| 설명서와 문서의 화면 그림 · Screen pictures in the manual and documents | `public/manual/`, `docs/*.webp` | Roomphony (Jiwoong)<br>그림 속 악기 사진은 아래의 조건 · Instrument photos inside follow the terms below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| 곡의 목차, 시각과 세기의 표, 계산으로 만든 홀 울림 · Manifests, tables of times and dynamics, the calculated hall sound | `manifest.json`, `parts.json`, `public/seats/` … | Roomphony | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| 무대 그림(코드로 그림) · Stage pictures (drawn by code) | `public/`, `specials/` | Roomphony | [MIT](LICENSE) |
 
 ## 곡마다 · Piece by piece
 
-악보는 음을 그대로 쓰되 연주로 바꾸었습니다. 빠르기, 세기, 호흡은 오픈카펠이 정했습니다. 〈올드 랭 사인〉과 〈생일 축하 노래〉는 관현악 편곡도 새로 썼습니다. 여러 조건이 적힌 줄은 그 소리들을 섞은 것입니다.
-We kept the notes of the scores and turned them into performances; OpenKapell decided tempo, dynamics and breathing. For Auld Lang Syne and Happy Birthday to You we also wrote the orchestral arrangement. A line with several licenses is a mix of those sounds.
+악보는 음을 그대로 쓰되 연주로 바꾸었습니다. 빠르기, 세기, 호흡은 룸포니가 정했습니다. 〈올드 랭 사인〉과 〈생일 축하 노래〉는 관현악 편곡도 새로 썼습니다. 여러 조건이 적힌 줄은 그 소리들을 섞은 것입니다.
+We kept the notes of the scores and turned them into performances; Roomphony decided tempo, dynamics and breathing. For Auld Lang Syne and Happy Birthday to You we also wrote the orchestral arrangement. A line with several licenses is a mix of those sounds.
 
 ### 산속 마왕의 궁전에서 · In the Hall of the Mountain King
 `packages/grieg-king/`
@@ -88,7 +88,7 @@ We kept the notes of the scores and turned them into performances; OpenKapell de
 
 | 무엇 · What | 만든 이 · By | 조건 · License | 온 곳 · Source | 고친 것 · Changes |
 |---|---|---|---|---|
-| 악보 · Score | OpenKapell | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | OpenKapell | 가락은 저작권이 없는 스코틀랜드 옛 노래. 관현악 편곡은 오픈카펠이 새로 씀<br>The tune is a traditional Scottish song in the public domain. The orchestral arrangement was newly written by OpenKapell |
+| 악보 · Score | Roomphony | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Roomphony | 가락은 저작권이 없는 스코틀랜드 옛 노래. 관현악 편곡은 룸포니가 새로 씀<br>The tune is a traditional Scottish song in the public domain. The orchestral arrangement was newly written by Roomphony |
 | 소리 · Sound<br>오케스트라 · Orchestra | Frank Wen, Michael Cowgill, S. Christian Collins, Ethan Winer, Michael Schorsch | [MIT](#mit) | [ftp.osuosl.org](https://ftp.osuosl.org/pub/musescore/soundfont/MuseScore_General/MuseScore_General_License.md) | 말발굽과 손뼉 장단, 울림은 계산으로 만듦<br>The hoofbeats, claps and reverb were calculated, not recorded |
 | 악기별 소리 · Single instruments<br>오케스트라 · Orchestra | Frank Wen, Michael Cowgill, S. Christian Collins, Ethan Winer, Michael Schorsch | [MIT](#mit) | [ftp.osuosl.org](https://ftp.osuosl.org/pub/musescore/soundfont/MuseScore_General/MuseScore_General_License.md) | 완성본을 줄이고 한 악기를 앞세움<br>The full mix turned down, with one instrument brought forward |
 
@@ -97,7 +97,7 @@ We kept the notes of the scores and turned them into performances; OpenKapell de
 
 | 무엇 · What | 만든 이 · By | 조건 · License | 온 곳 · Source | 고친 것 · Changes |
 |---|---|---|---|---|
-| 악보 · Score | OpenKapell | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | OpenKapell | 가락은 저작권이 끝난 밀드레드 힐의 〈Good Morning to All〉(1893). 관현악 편곡은 오픈카펠이 새로 씀<br>The tune is “Good Morning to All” (1893) by Mildred J. Hill, whose copyright has ended. The orchestral arrangement was newly written by OpenKapell |
+| 악보 · Score | Roomphony | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Roomphony | 가락은 저작권이 끝난 밀드레드 힐의 〈Good Morning to All〉(1893). 관현악 편곡은 룸포니가 새로 씀<br>The tune is “Good Morning to All” (1893) by Mildred J. Hill, whose copyright has ended. The orchestral arrangement was newly written by Roomphony |
 | 소리 · Sound | MuseSounds (Muse Group) | **[감상 전용 · Listening only](#listening-only)** | [sounds.musescore.org](https://sounds.musescore.org/) | 완성된 연주를 듣기만 할 수 있습니다. 악기별 소리는 싣지 않습니다<br>You can only listen to the finished performance. Single-instrument sounds are not included |
 
 ### 사계 중 겨울 2악장 (라르고) · Winter: Largo
@@ -151,8 +151,9 @@ Performances marked "Listening only" above are finished performances made with M
 
 | 무엇 · What | 만든 이 · By | 조건 · License | 온 곳 · Source |
 |---|---|---|---|
-| 악기 도감의 짧은 소리 · Short sounds in the instrument guide<br>`audio/inst-*.mp3` | MuseScore_General: Frank Wen, Michael Cowgill, S. Christian Collins, Ethan Winer, Michael Schorsch | [MIT](#mit) | [ftp.osuosl.org](https://ftp.osuosl.org/pub/musescore/soundfont/MuseScore_General/) |
+| 악기 도감의 짧은 소리 · Short sounds in the instrument guide<br>`audio/inst-*.mp3` (국악기는 아래 줄 · Korean instruments: see below) | MuseScore_General: Frank Wen, Michael Cowgill, S. Christian Collins, Ethan Winer, Michael Schorsch | [MIT](#mit) | [ftp.osuosl.org](https://ftp.osuosl.org/pub/musescore/soundfont/MuseScore_General/) |
 | '지휘 전과 후'의 짧은 소리 · Short sounds of “Before and after”<br>`public/two/*.m4a` | VSCO 2 Community Edition: Sam Gossner, Simon Dalzell, Elan Hickler/Soundemote (CC0) · MuseScore_General: Frank Wen, Michael Cowgill, S. Christian Collins, Ethan Winer, Michael Schorsch (MIT) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), [MIT](#mit) | [github.com](https://github.com/sgossner/VSCO-2-CE)<br>[ftp.osuosl.org](https://ftp.osuosl.org/pub/musescore/soundfont/MuseScore_General/) |
+| 국악기 소리(악기 도감과 귀 뜨기) · Korean instruments (the instrument guide and the ear quiz)<br>`audio/inst-haegeum.mp3`, `audio/inst-ajaeng.mp3`, `audio/inst-piri.mp3`, `audio/inst-taepyeongso.mp3`, `audio/inst-daegeum.mp3`, `audio/inst-sogeum.mp3`, `audio/inst-gayageum.mp3`, `audio/inst-geomungo.mp3`, `audio/inst-janggu.mp3`, `audio/inst-buk.mp3`, `public/ear/*.mp3`<br>필요한 만큼 잘라 모노로 바꾸고 크기를 맞추었습니다. Cut to length, turned into mono and matched in loudness. | 국립국악원, 국악기 디지털 음원 · National Gugak Center, Gugak digital sound | [공공누리 제1유형 · KOGL Type 1](https://www.kogl.or.kr/info/licenseType1.do) | [gugak.go.kr](https://www.gugak.go.kr/digitaleum/front/phrase/list.do)<br>[gugak.go.kr](https://www.gugak.go.kr/digitaleum/front/monotone/list.do) |
 | `packs/pack-brass.flac` | VSCO 2 Community Edition: Sam Gossner, Simon Dalzell, Elan Hickler/Soundemote | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | [github.com](https://github.com/sgossner/VSCO-2-CE) |
 | `packs/pack-perc.flac` | VSCO 2 Community Edition: Sam Gossner, Simon Dalzell, Elan Hickler/Soundemote | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | [github.com](https://github.com/sgossner/VSCO-2-CE) |
 | `packs/pack-rock.flac` | MuseScore_General: Frank Wen, Michael Cowgill, S. Christian Collins, Ethan Winer, Michael Schorsch | [MIT](#mit) | [ftp.osuosl.org](https://ftp.osuosl.org/pub/musescore/soundfont/MuseScore_General/) |
@@ -247,8 +248,8 @@ Bill Gardner, Keith Martin. *HRTF Measurements of a KEMAR Dummy-Head Microphone.
 이 전문은 MuseScore_General로 만든 소리에도 해당합니다. · This text also covers the sounds made with MuseScore_General.
 
 ```text
-OpenKapell
-Copyright (c) 2026 Jiwoong (OpenKapell)
+Roomphony
+Copyright (c) 2026 Jiwoong (Roomphony)
 
 MuseScore_General
 FluidR3 (original version) by Frank Wen Copyright (c) 2000-02

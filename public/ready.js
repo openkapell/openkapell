@@ -6,12 +6,12 @@
 window.Ready = (function () {
   var EN = /^en/.test(document.documentElement.lang || ''), opened = false, broke = '', wall = null, bar = null, prompt = null, asked = 0, later = '';
   var T = EN ? {
-    old: ['This browser is too old', 'OpenKapell needs Chrome or Edge 113, Safari or iOS 16.4, or Firefox 121, or anything newer. Update your browser or your device, then open the app again.'], anyway: 'Open anyway',
+    old: ['This browser is too old', 'Roomphony needs Chrome or Edge 113, Safari or iOS 16.4, or Firefox 121, or anything newer. Update your browser or your device, then open the app again.'], anyway: 'Open anyway',
     file: ['The app could not open', 'Some of its files did not arrive. Check your connection and try again.'], server: ['Could not reach the app’s computer', 'Check your internet connection. If the app runs on your own computer, make sure that computer is on.'], again: 'Try again',
     none: ['No music yet', 'Open a piece file (.orchestra) and you can listen right away.'], pick: 'Open a piece file',
     fresh: 'A new version is ready.', reload: 'Reload', wait: 'Later'
   } : {
-    old: ['브라우저가 오래되었습니다', '오픈카펠은 크롬과 엣지 113, 사파리와 iOS 16.4, 파이어폭스 121부터 열립니다. 브라우저나 기기를 업데이트한 뒤 다시 열어 주세요.'], anyway: '그래도 열기',
+    old: ['브라우저가 오래되었습니다', '룸포니는 크롬과 엣지 113, 사파리와 iOS 16.4, 파이어폭스 121부터 열립니다. 브라우저나 기기를 업데이트한 뒤 다시 열어 주세요.'], anyway: '그래도 열기',
     file: ['앱을 열지 못했습니다', '앱의 파일을 다 받지 못했습니다. 인터넷 연결을 확인하고 다시 열어 주세요.'], server: ['앱이 설치된 컴퓨터에 닿지 못했습니다', '인터넷 연결을 확인해 주세요. 내 컴퓨터에 설치했다면 그 컴퓨터가 켜져 있는지 봐 주세요.'], again: '다시 열기',
     none: ['아직 곡이 없습니다', '곡 파일(.orchestra)을 열면 바로 들을 수 있습니다.'], pick: '곡 파일 열기',
     fresh: '새 판이 나왔습니다.', reload: '새로 열기', wait: '나중에'

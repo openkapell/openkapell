@@ -1,0 +1,38 @@
+{
+  "about": "귀 뜨기의 문제. 짝을 더하거나 고칠 때 이 파일만 고친다(코드는 public/ear.js). clip 은 public/ear/<clip>.mp3, inst 는 instruments-db.js 의 id. 소리는 tools/gugak-maru-20261229/cut.py 가 자른다",
+  "sets": [
+    {
+      "id": "gugak",
+      "title": { "ko": "국악기에 귀를 떴습니다", "en": "My ear for Korean instruments" },
+      "all": { "ko": "이제 국악기가 들립니다", "en": "I can hear them all now" },
+      "credit": { "ko": "소리: 국립국악원, 공공누리 제1유형", "en": "Sound: National Gugak Center, KOGL Type 1", "url": "https://www.gugak.go.kr/digitaleum/front/phrase/list.do" },
+      "pairs": [
+        {
+          "id": "haegeum-ajaeng", "a": { "inst": "haegeum", "clip": "e07" }, "b": { "inst": "ajaeng", "clip": "e02" },
+          "same": { "ko": "〈진도아리랑〉의 같은 대목입니다.", "en": "Both play the same passage of “Jindo Arirang”." },
+          "how": { "ko": "해금은 두 줄 사이에 활을 끼워 높고 가늘게 노래합니다. 아쟁은 바닥에 눕힌 굵은 줄을 켜서 낮고 거칠게 울립니다.", "en": "The haegeum sings high and thin, with its bow caught between two strings. The ajaeng lies flat, and its thick strings sound low and rough under the bow." }
+        },
+        {
+          "id": "piri-taepyeongso", "a": { "inst": "piri", "clip": "e09" }, "b": { "inst": "taepyeongso", "clip": "e04" },
+          "same": { "ko": "〈아리랑〉의 첫 대목입니다.", "en": "Both play the opening of “Arirang”." },
+          "how": { "ko": "둘 다 겹서를 물고 붑니다. 태평소는 끝에 쇠 나팔이 달려 훨씬 쨍하게 뻗습니다.", "en": "Both are blown through a double reed. The taepyeongso ends in a metal bell, so its sound is far brighter and carries further." }
+        },
+        {
+          "id": "daegeum-sogeum", "a": { "inst": "daegeum", "clip": "e01" }, "b": { "inst": "sogeum", "clip": "e10" },
+          "same": { "ko": "〈군악〉의 첫 대목입니다.", "en": "Both play the opening of “Gunak”." },
+          "how": { "ko": "소금은 대금보다 한 옥타브 높습니다. 대금은 세게 불면 갈대 속껍질로 만든 청이 떨려 까슬한 소리가 섞입니다.", "en": "The sogeum plays an octave above the daegeum. Blown hard, the daegeum adds a buzz: a thin reed membrane on its side starts to tremble." }
+        },
+        {
+          "id": "gayageum-geomungo", "a": { "inst": "gayageum", "clip": "e05" }, "b": { "inst": "geomungo", "clip": "e08" },
+          "same": { "ko": "산조의 빠른 대목입니다. 곡은 서로 다릅니다.", "en": "Both play a quick passage of sanjo, but not the same piece." },
+          "how": { "ko": "가야금은 손가락으로 뜯어 맑게 튕깁니다. 거문고는 술대라는 막대로 내리쳐 음 앞에 ‘탁’ 소리가 붙습니다.", "en": "The gayageum is plucked with the fingers and rings clear. The geomungo is struck with a small bamboo stick, so each note starts with a knock." }
+        },
+        {
+          "id": "janggu-buk", "a": { "inst": "janggu", "clip": "e03" }, "b": { "inst": "buk", "clip": "e06" },
+          "same": { "ko": "같은 삼채장단입니다.", "en": "Both play the same rhythm, samchae." },
+          "how": { "ko": "장구는 양쪽 가죽의 소리가 달라 높고 낮은 소리가 번갈아 납니다. 북은 낮은 소리 하나로 둥둥 울립니다.", "en": "The two heads of the janggu sound different, so high and low strokes take turns. The buk booms on a single low note." }
+        }
+      ]
+    }
+  ]
+}

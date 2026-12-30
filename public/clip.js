@@ -2,9 +2,9 @@
 // 1. 스페셜 무대(def.clip)는 기존대로 '받는 사람' 옆에 금색 단추로 뜨고, 일반 곡은 무대 왼쪽 위에 차분한 단추로 뜬다. 전체 화면에서는 보이지 않는다
 // 2. 무대를 화면 밖에 1920×1080 으로 한 장씩 그려 브라우저의 인코더(WebCodecs)로 옮긴다. 재생 빠르기와 상관없어 느린 기기에서도 장면이 빠지지 않는다
 // 3. 소리는 완성 음원(main) 또는 선택한 녹음을 쓴다. 악기 하나 크게 듣기나 자리에서 듣기를 켜 두었어도 그렇다
-// 4. 이름과 영상은 서버로 보내지 않는다. 홍보를 위해 오른쪽 아래에 openkapell.com 워터마크가 작게 들어간다
+// 4. 이름과 영상은 서버로 보내지 않는다. 홍보를 위해 오른쪽 아래에 roomphony.com 워터마크가 작게 들어간다
 window.Clip = (() => {
-  const W = 1920, H = 1080, FPS = 30, RATE = 48000, SITE = ['openkapell.com', 'github.com/openkapell'], me = { on: false }, S = () => window.Specials, SC = () => window.StageClip;
+  const W = 1920, H = 1080, FPS = 30, RATE = 48000, SITE = ['roomphony.com', 'github.com/roomphony'], me = { on: false }, S = () => window.Specials, SC = () => window.StageClip;
   const ICON = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9M6.200 8.600 10 12.400l3.800-3.800M3.500 16.500h13"/></svg>', X = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15"/></svg>';
   const SOFT = /Chrome\//.test(navigator.userAgent) ? 'medium' : 'high'; // 앱 화면(app.js 의 SMOOTH)과 같게. 크롬은 high 에서 큰 그림을 한 장에 0.1초 가까이 걸려 줄인다
   const SANS = "-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif";
@@ -89,7 +89,7 @@ window.Clip = (() => {
     g.globalAlpha = alpha; g.strokeStyle = 'rgba(8,10,16,.58)'; g.lineWidth = 5; g.strokeText(SITE[0], 1876, 1042);
     g.fillStyle = '#ffffff'; g.fillText(SITE[0], 1876, 1042);
   }
-  function painterSpecial(d, to, q, w, h) { // 스페셜 무대 한 장 + 오른쪽 아래 openkapell.com + 끝 카드
+  function painterSpecial(d, to, q, w, h) { // 스페셜 무대 한 장 + 오른쪽 아래 roomphony.com + 끝 카드
     const N = state.syncedNotes || state.parsed.notes, at = S().beatOf(d, N), sec = (b) => S().secOf(d, N, b), c = d.clip, cv = document.createElement('canvas'); cv.width = w; cv.height = h; const g = cv.getContext('2d', { alpha: false });
     const inst = lanes.list.map((x) => { const r = lanes.range.get(x.id) || [60, 60]; return [x.id, x.short, x.tone, x.row, r[0], r[1], x.ord]; }), st = S().open(d, N, inst, W, H, state.scoreName, { clip: !q.guide }), k = w / W, from = q.from ? sec(q.from) : 0, end = state.parsed.durationSec, card = q.after ? end : sec(q.card), len = Math.round(((q.after ? end + q.after : sec(q.to)) - from) * FPS) / FPS;
     const say = (s, x, y, z, al, col, side = 'center') => { let q = z; g.font = `400 ${q}px ${c.font}, sans-serif`; const m = g.measureText(s).width; if (m > 1700) { q = z * 1700 / m; g.font = `400 ${q}px ${c.font}, sans-serif`; } g.globalAlpha = al; g.textAlign = side; g.lineWidth = q * .16; g.strokeText(s, x, y); g.fillStyle = col; g.fillText(s, x, y); };
@@ -97,11 +97,11 @@ window.Clip = (() => {
       g.setTransform(k, 0, 0, k, 0, 0); g.globalAlpha = 1; g.imageSmoothingQuality = SOFT; g.save(); st.draw(g, from + t, -1, at(from + t)); g.restore();
       const u = Math.min(1, Math.max(0, (from + t - card) / .6)), e = u * u * (3 - 2 * u); g.save(); g.setTransform(k, 0, 0, k, 0, 0); g.textBaseline = 'middle'; g.lineJoin = 'round'; g.strokeStyle = 'rgba(30,20,80,.55)';
       if (e < 1) say(SITE[0], 1884, 1042, 32, .72 * (1 - e), '#fff', 'right');
-      if (e > 0) { g.globalAlpha = e * .93; g.fillStyle = '#0d1038'; g.fillRect(0, 0, W, H); say(c.title(to), 960, 455, 132, e, '#ffe08a'); say('Orchestra by OpenKapell', 960, 630, 58, e, '#fff7e6'); say(SITE[0], 960, 720, 54, e, '#cfd4ff'); say(SITE[1], 960, 796, 40, e * .7, '#cfd4ff'); }
+      if (e > 0) { g.globalAlpha = e * .93; g.fillStyle = '#0d1038'; g.fillRect(0, 0, W, H); say(c.title(to), 960, 455, 132, e, '#ffe08a'); say('Orchestra by Roomphony', 960, 630, 58, e, '#fff7e6'); say(SITE[0], 960, 720, 54, e, '#cfd4ff'); say(SITE[1], 960, 796, 40, e * .7, '#cfd4ff'); }
       if (t < .4) { g.globalAlpha = 1 - t / .4; g.fillStyle = '#000'; g.fillRect(0, 0, W, H); } g.restore();
     } };
   }
-  function painterGeneral(from, len, w, h) { // 일반 곡 무대 한 장 + 오른쪽 아래 은은한 openkapell.com 워터마크 (끝 카드 없음)
+  function painterGeneral(from, len, w, h) { // 일반 곡 무대 한 장 + 오른쪽 아래 은은한 roomphony.com 워터마크 (끝 카드 없음)
     const cv = document.createElement('canvas'); cv.width = w; cv.height = h; const g = cv.getContext('2d', { alpha: false });
     const st = SC().open(W, H), k = w / W, cleanLen = Math.max(1, Math.round(len * FPS) / FPS);
     return { cv, from, len: cleanLen, poster: Math.min(cleanLen * 0.25, 2), note: st.note || '', tailFade: 1.0, end: () => { cv.width = cv.height = 0; }, paint(t) {
@@ -191,12 +191,12 @@ window.Clip = (() => {
   function paint(v) { // 이름은 글자로만 넣는다(textContent)
     view = v; const b = B(); let first = '';
     if (v === 'ask' && def) {
-      b.innerHTML = `<h3></h3>${pic}<div class="pk" role="group" aria-label="${tr('담을 부분', 'What to include')}">${def.clip.parts.map((q) => `<button type="button" data-clip="pick" data-part="${q.key}">${q.label}<i></i></button>`).join('')}</div><div class="pk ql" role="group" aria-label="${tr('화질', 'Quality')}">${btn('hd', `${tr('고화질', 'High')}<i></i>`)}${btn('sd', `${tr('저화질', 'Low')}<i></i>`)}</div><p class="sy"></p><p class="m">${tr('이 기기에서 만듭니다. 이름은 서버로 보내지 않습니다. 오른쪽 아래에 openkapell.com이 작게 들어가고 끝에 주소가 잠깐 나옵니다.', 'The video is made on this device. The name is not sent to a server. A small openkapell.com watermark appears in the bottom right, and the address shows briefly at the end.')}</p>${act(btn('close', tr('취소', 'Cancel')), btn('make', tr('영상 만들기', 'Make the video'), 'g'))}`;
+      b.innerHTML = `<h3></h3>${pic}<div class="pk" role="group" aria-label="${tr('담을 부분', 'What to include')}">${def.clip.parts.map((q) => `<button type="button" data-clip="pick" data-part="${q.key}">${q.label}<i></i></button>`).join('')}</div><div class="pk ql" role="group" aria-label="${tr('화질', 'Quality')}">${btn('hd', `${tr('고화질', 'High')}<i></i>`)}${btn('sd', `${tr('저화질', 'Low')}<i></i>`)}</div><p class="sy"></p><p class="m">${tr('이 기기에서 만듭니다. 이름은 서버로 보내지 않습니다. 오른쪽 아래에 roomphony.com이 작게 들어가고 끝에 주소가 잠깐 나옵니다.', 'The video is made on this device. The name is not sent to a server. A small roomphony.com watermark appears in the bottom right, and the address shows briefly at the end.')}</p>${act(btn('close', tr('취소', 'Cancel')), btn('make', tr('영상 만들기', 'Make the video'), 'g'))}`;
       text('h3', `${tr(`${def.clip.name(who)} 영상`, `${def.clip.name(who)} video`)}`); mark(); first = 'make';
     }
     if (v === 'ask' && !def) {
       const spans = genSpans();
-      b.innerHTML = `<h3></h3>${pic}<div class="pk" role="group" aria-label="${tr('담을 길이', 'Length')}">${spans.map((q) => `<button type="button" data-clip="span" data-span="${q.key}">${q.label}<i>${mmss(q.len)}</i></button>`).join('')}</div><div class="rg"><div class="rh"><span>${tr('시작 위치', 'Start time')}</span><b></b></div><input type="range" id="clip-from" min="0" max="0" step="1" value="0" aria-label="${tr('시작 위치', 'Start time')}"></div><div class="pk ql" role="group" aria-label="${tr('화질', 'Quality')}">${btn('hd', `${tr('고화질', 'High')}<i></i>`)}${btn('sd', `${tr('저화질', 'Low')}<i></i>`)}</div><p class="sy"></p><p class="m">${tr('이 기기에서 만듭니다. 오른쪽 아래에 openkapell.com이 작게 들어갑니다.', 'Made on this device. A small openkapell.com watermark appears in the bottom right.')}</p>${act(btn('close', tr('취소', 'Cancel')), btn('make', tr('영상 만들기', 'Make the video'), 'g'))}`;
+      b.innerHTML = `<h3></h3>${pic}<div class="pk" role="group" aria-label="${tr('담을 길이', 'Length')}">${spans.map((q) => `<button type="button" data-clip="span" data-span="${q.key}">${q.label}<i>${mmss(q.len)}</i></button>`).join('')}</div><div class="rg"><div class="rh"><span>${tr('시작 위치', 'Start time')}</span><b></b></div><input type="range" id="clip-from" min="0" max="0" step="1" value="0" aria-label="${tr('시작 위치', 'Start time')}"></div><div class="pk ql" role="group" aria-label="${tr('화질', 'Quality')}">${btn('hd', `${tr('고화질', 'High')}<i></i>`)}${btn('sd', `${tr('저화질', 'Low')}<i></i>`)}</div><p class="sy"></p><p class="m">${tr('이 기기에서 만듭니다. 오른쪽 아래에 roomphony.com이 작게 들어갑니다.', 'Made on this device. A small roomphony.com watermark appears in the bottom right.')}</p>${act(btn('close', tr('취소', 'Cancel')), btn('make', tr('영상 만들기', 'Make the video'), 'g'))}`;
       text('h3', `${tr(`${songTitle} 영상`, `${songTitle} video`)}`);
       const rng = b.querySelector('#clip-from');
       rng.addEventListener('input', () => { startSec = Number(rng.value); mark(); clearTimeout(pvTimer); pvTimer = setTimeout(previewGeneral, 80); });

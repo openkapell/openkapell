@@ -87,7 +87,7 @@ window.Manual = (() => {
   }
   // 만든 사람의 한마디와 이용 조건으로 가는 길. 긴 글은 public/credits/index.html 에만 둔다. 서버는 폴더 주소를 열지 못해 설치판은 파일 이름까지 적는다
   const credits = (cls = '') => `<a ${cls && `class="${cls}" `}href="/credits/${tr('', 'en/')}${WEB ? '' : 'index.html'}" target="_blank" rel="noopener noreferrer">${tr('만든 생각과 이용 조건', 'Why it was made and terms of use')}</a>`;
-  const hello = () => `<p class="hi">${tr('악보를 읽지 못하는 클래식 초보가 지금 울리는 악기의 이름과 소리를 눈으로 보며 구별해 보려고 만든 작은 웹 악단입니다.', 'A small web orchestra made by a beginner in classical music who cannot read scores, to see which instrument is playing and learn to tell their sounds apart.')} <span>— Jiwoong · OpenKapell</span> ${credits()}</p>`;
+  const hello = () => `<p class="hi">${tr('악보를 읽지 못하는 클래식 초보가 지금 울리는 악기의 이름과 소리를 눈으로 보며 구별해 보려고 만든 작은 웹 악단입니다.', 'A small web orchestra made by a beginner in classical music who cannot read scores, to see which instrument is playing and learn to tell their sounds apart.')} <span>— Jiwoong · Roomphony</span> ${credits()}</p>`;
   const html = () => `<div class="man">${hello()}${sections().map(([k, n, h]) => `<details data-k="${k}" ${open.has(k) ? 'open' : ''}><summary>${n}<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5.500 7.500L10 12l4.500-4.500"/></svg></summary><div class="in">${h}</div></details>`).join('')}</div>`;
   return { html, home, credits, more: MORE, who };
 })();

@@ -10,6 +10,6 @@ if ! command -v node >/dev/null 2>&1; then
   exit 1
 fi
 
-echo "🎼 오픈카펠을 시작합니다. · Starting. (http://127.0.0.1:3890)"
+echo "🎼 룸포니를 시작합니다. · Starting. (http://127.0.0.1:3890)"
 (sleep 1 && open "http://127.0.0.1:3890") &
 node server.js

@@ -12,6 +12,7 @@ dur=lambda f:float(subprocess.run(['ffprobe','-v','error','-show_entries','forma
 def loud(f):
     o=subprocess.run(['ffmpeg','-hide_banner','-nostats','-i',f,'-af','aformat=sample_fmts=flt,ebur128=peak=true','-f','null','-'],capture_output=True,text=True).stderr
     g=lambda p:(re.findall(p,o) or [None])[-1];return [None if x is None or 'inf' in x else float(x) for x in(g(r'I:\s+(-?[\d.]+) LUFS'),g(r'LRA:\s+([\d.]+) LU'),g(r'Peak:\s+(-?[\d.]+|-inf) dBFS'))]
+ONLY={nfc(p['legacyId']):set(p['audio']['solo']['only']) for d in os.listdir(J('packages')) if os.path.exists(J('packages',d,'manifest.json')) for p in json.load(open(J('packages',d,'manifest.json')))['performances'] if p.get('legacyId') and (p['audio'].get('solo') or {}).get('only')} # 몇 악기만 따로 듣는 곡(국악기만)
 bad=0
 def check(slug):
     global bad
@@ -34,7 +35,8 @@ def check(slug):
         if S and (not BT or BT['at']<int(max(os.path.getmtime(x) for x in [A]+[AUDIO[s] for s in S]))):say(f'함께 듣기 크기 표가 없거나 옛것: 곡을 다시 넣으세요(tools/package/new.py … --replace)')
         q=LIB.get(f) or LIB.get(nfc(f)) or {};ids=set(q.get('act',{}));have={s[:-4].split('--')[-1] for s in S}
         if have and have-ids:say(f'악보에 없는 크게 듣기 {sorted(have-ids)}')
-        if have and ids-have:say(f'크게 듣기가 없는 악기 {sorted(ids-have)}')
+        need=ONLY.get(nfc(f),ids)
+        if have and need-have:say(f'크게 듣기가 없는 악기 {sorted(need-have)}')
         if not q:say('library-data.json 에 없음: node tools/build-library.js')
         elif q.get('size')!=os.path.getsize(at('scores',f)):say('library-data.json 이 옛 악보 기준: build-library.js 다시')
     else:say('기본 음원 없음')

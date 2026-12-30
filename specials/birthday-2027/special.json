@@ -53,15 +53,15 @@
  "rights": {
   "tables": {
    "status": "open",
-   "credit": "OpenKapell",
-   "source": "오픈카펠이 만듦",
+   "credit": "Roomphony",
+   "source": "룸포니가 만듦",
    "checkedAt": "2026-12-29",
    "license": "CC0-1.0"
   },
   "code": {
    "status": "open",
-   "credit": "OpenKapell",
-   "source": "오픈카펠이 만듦",
+   "credit": "Roomphony",
+   "source": "룸포니가 만듦",
    "checkedAt": "2026-12-29",
    "license": "MIT",
    "note": "무대 코드와 코드로 그린 그림. 전문은 licenses/mit.txt"

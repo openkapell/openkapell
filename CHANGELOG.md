@@ -3,6 +3,22 @@
 판은 날짜로 부릅니다. 쓰고 있는 판은 앱의 **설정 → 정보**에 나옵니다.
 Versions are named by date. The version you are using is shown in the app under **Settings → About**.
 
+## 2026-12-30
+
+이름을 Roomphony(룸포니)로 바꾸고, 귀 뜨기와 국악기 도감을 더함 · A new name, an ear quiz and Korean instruments
+
+**한국어**
+- 앱의 이름을 OpenKapell(오픈카펠)에서 **Roomphony(룸포니)** 로 바꾸었습니다. 앱은 그대로이고, 전에 내보낸 기록 파일과 `.orchestra` 곡 파일도 그대로 열립니다
+- 영상과 귀 뜨기 카드의 오른쪽 아래에는 이제 `roomphony.com`이 작게 들어갑니다
+- 귀 뜨기: 해금과 아쟁처럼 소리가 비슷한 국악기 두 가지를 듣고 어느 쪽인지 맞혀 봅니다. 다섯 짝입니다
+- 악기 도감에 국악기 열 가지를 더했습니다. 소리는 국립국악원의 국악기 디지털 음원입니다
+
+**English**
+- The app is now called **Roomphony** (it was OpenKapell). Nothing else about it changes, and records files you exported before and `.orchestra` piece files still open
+- Videos and ear quiz cards now carry a small `roomphony.com` in the bottom right
+- Ear quiz: five pairs of Korean instruments that sound alike, such as the haegeum and the ajaeng. Listen and tell them apart
+- Ten Korean instruments join the instrument guide, with sounds from the National Gugak Center
+
 ## 2026-12-29
 
 여섯 곡을 더하고, 모든 곡을 영상으로 저장 · Six more pieces, and any piece saved as a video

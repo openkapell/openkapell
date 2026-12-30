@@ -2,7 +2,7 @@
 
 **[한국어](install.md)**
 
-OpenKapell was made and checked on a Mac. It has not been tried on Windows or Linux yet.
+Roomphony was made and checked on a Mac. It has not been tried on Windows or Linux yet.
 
 ## What you need
 | To do this | Minimum | Recommended |

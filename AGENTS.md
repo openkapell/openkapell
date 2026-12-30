@@ -2,7 +2,7 @@
 
 **[English](AGENTS.en.md)** · If the person writes to you in a language other than Korean, read the English version and answer in their language.
 
-이 폴더는 **오픈카펠(OpenKapell)** 입니다. 오케스트라 곡을 악기 자리마다 보고 듣는 앱이고, 이 컴퓨터에서 돕니다. 앱은 AI를 부르지 않습니다. 여러분(AI 에이전트)은 사람이 맡길 때 곡을 고치거나 만듭니다. 대화와 앱에 남기는 글(고친 까닭, 해설)은 그 사람이 쓰는 말로 적습니다.
+이 폴더는 **룸포니(Roomphony)** 입니다. 오케스트라 곡을 악기 자리마다 보고 듣는 앱이고, 이 컴퓨터에서 돕니다. 앱은 AI를 부르지 않습니다. 여러분(AI 에이전트)은 사람이 맡길 때 곡을 고치거나 만듭니다. 대화와 앱에 남기는 글(고친 까닭, 해설)은 그 사람이 쓰는 말로 적습니다.
 
 ## 맡는 일마다 읽을 것
 | 사람이 하는 말 | 읽을 것 |

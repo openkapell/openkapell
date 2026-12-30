@@ -1029,3 +1029,20 @@ html[data-text="2"] :is(.man .in,.pas .tt,.pas .bd,.now p,.memo p,.rev p,.ab .le
 body[data-layout=phone] #fresh{bottom:calc(env(safe-area-inset-bottom) + 212px)}
 #fresh button{height:44px;padding:0 12px;border-radius:10px;color:var(--ink);font-size:14px}#fresh span{margin-right:8px}#fresh .g{color:var(--gold);font-weight:600}
 body.full #fresh,body.tiny #fresh{display:none}
+
+/* ===== 귀 뜨기 (ear.js) ===== */
+.ear{outline:none}.ear .steps{display:flex;gap:6px;align-items:center;font-size:13px;color:var(--mut);font-variant-numeric:tabular-nums}.ear .steps i{width:18px;height:4px;border-radius:2px;background:var(--line2,#2a3040)}.ear .steps i.ok{background:var(--gold)}.ear .steps i.no{background:#5a6378}.ear .steps i.now{background:var(--ink)}.ear .steps span{margin-left:6px}
+.ear-wait{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;color:var(--ink2)}.ear-wait .btn{flex:none;min-width:150px;height:52px}
+.ear .quiz{flex:1;min-height:0;display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:14px;width:100%;max-width:1080px;margin:0 auto}
+.ear .ask h1,.ear .res h1{margin:0;font-size:26px;line-height:34px;letter-spacing:-.03em;text-wrap:balance;outline:none}.ear .ask p{margin:4px 0 0;font-size:15px;line-height:22px;color:var(--mut)}
+.ear .est{position:relative;min-height:200px;border-radius:18px;background:#0a0c12;overflow:hidden}.ear .est canvas{position:absolute;inset:0;width:100%;height:100%}
+.ear .half{position:absolute;top:0;bottom:0;width:50%}.ear .half.l{left:0}.ear .half.r{right:0}
+.ear .pl{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);height:44px;padding:0 16px 0 10px;border-radius:22px;background:rgba(28,34,45,.92);color:var(--ink);font-size:15px;font-weight:600;display:flex;align-items:center;gap:4px;white-space:nowrap}.ear .pl svg{width:20px;height:20px;fill:currentColor;stroke:none}.ear .half.on .pl{background:var(--ink);color:#0b0d13}
+.ear .btns{display:flex;gap:10px}.ear .btns .btn{height:52px;border-radius:14px;font-size:16px}.lib.ear .btns .btn svg{width:18px;height:18px;fill:none;stroke:currentColor}
+.ear .efoot{display:flex;flex-direction:column;gap:12px}.ear .how{margin:0;font-size:16px;line-height:26px;color:var(--ink2)}.ear .credit{margin:6px 0 0}
+.ear .res{width:100%;max-width:1080px;margin:0 auto;display:grid;gap:22px}.ear .res>div{display:flex;flex-direction:column;gap:16px;min-width:0}
+.ear .pairs button{width:100%;display:flex;align-items:center;gap:12px;min-height:54px;border-bottom:1px solid var(--line);text-align:left}.ear .pairs svg{flex:none;width:22px;height:22px;color:#76809a}.ear .pairs .ok svg{color:var(--gold)}.ear .pairs .n{flex:1;min-width:0;font-size:16px;font-weight:600}.ear .pairs .r{font-size:13px;color:var(--mut)}.ear .pairs .no .r{color:var(--gold)}
+.ear .ecard{display:block;width:100%;max-width:360px;aspect-ratio:4/5;border-radius:14px;margin:0 auto;align-self:center}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+body:not([data-layout=phone]) .ear .ask h1,body:not([data-layout=phone]) .ear .res h1{font-size:32px;line-height:42px}body:not([data-layout=phone]) .ear .quiz{gap:20px}body:not([data-layout=phone]) .ear .how{font-size:18px;line-height:30px}
+body[data-layout=pc] .ear .res{grid-template-columns:minmax(0,1fr) 380px;align-items:start}body[data-layout=pc] .ear .efoot{display:grid;grid-template-columns:minmax(0,1fr) 420px;gap:28px;align-items:end}
+body[data-short="1"] .ear .quiz{gap:8px}body[data-short="1"] .ear .est{min-height:120px}

@@ -33,7 +33,7 @@ const Tiny = (() => {
     if (T.win) { T.win.close(); return; } if (!can()) { toast(tr('이 브라우저에서는 항상 위에 띄우는 창을 쓸 수 없습니다. 크롬에서 열어 주세요.', 'This browser cannot keep a window on top. Please open the app in Chrome.'), 4000); return; }
     let w; try { w = await window.documentPictureInPicture.requestWindow({ width: 300, height: 300 }); } catch (e) { toast(tr('작은 창을 열지 못했습니다.', 'Could not open the small window.')); return; }
     const d = w.document; document.querySelectorAll('link[rel=stylesheet]').forEach((l) => { const c = d.createElement('link'); c.rel = 'stylesheet'; c.href = l.href; c.addEventListener('load', shape); d.head.append(c); });
-    d.documentElement.lang = document.documentElement.lang; d.title = tr('오픈카펠', 'OpenKapell'); d.body.className = 'tiny'; d.body.dataset.play = state.playing ? '1' : '0'; T.inline = false; show(d.body); T.win = w; T.list = false;
+    d.documentElement.lang = document.documentElement.lang; d.title = tr('룸포니', 'Roomphony'); d.body.className = 'tiny'; d.body.dataset.play = state.playing ? '1' : '0'; T.inline = false; show(d.body); T.win = w; T.list = false;
     d.addEventListener('click', onAct); d.addEventListener('keydown', (e) => { if (e.key === ' ' && e.target.tagName !== 'BUTTON') { e.preventDefault(); togglePlay(); } if (e.key === 'ArrowRight') skip(1); if (e.key === 'ArrowLeft') skip(-1); });
     w.addEventListener('resize', shape); w.addEventListener('pagehide', () => { T.win = null; T.root.remove(); kick(); auto(); mark(); if (state.parsed) renderFrame(true); }); mark(); shape(); kick();
   }

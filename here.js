@@ -5,7 +5,7 @@ const fs = require('fs'), path = require('path'), crypto = require('crypto'), { 
 const DO = { 'meno-forte': 3, marcato: 3, stringendo: 3, hauptstimme: 3, basso: 3, casting: 1 }, IDLE = 10 * 60 * 1000, KEEP = 7 * 86400000;
 module.exports = ({ root, audioDir, dataDir, bin, run, readStore, writeStore, readBody, sendJson, stream }) => {
   const out = path.join(dataDir, 'here'), songs = new Map(); fs.mkdirSync(out, { recursive: true });
-  try { for (const d of fs.readdirSync(path.join(root, 'songs'))) { try { const s = JSON.parse(fs.readFileSync(path.join(root, 'songs', d, 'song.json'), 'utf8')); if ([...s.packs, ...s.rock].every((p) => fs.existsSync(path.join(root, 'packs', `${p}.flac`)))) s.scores.forEach((f) => songs.set(f, s)); else console.warn(`[openkapell] 여기 바꾸기: ${d} 의 소리 묶음(packs/*.flac)이 없어 쉽니다.`); } catch (e) { console.warn(`[openkapell] 여기 바꾸기: ${d} 를 열지 못했습니다. ${e.message}`); } } } catch (e) { /* 곡 자료가 없으면 이 기능만 쉰다 */ }
+  try { for (const d of fs.readdirSync(path.join(root, 'songs'))) { try { const s = JSON.parse(fs.readFileSync(path.join(root, 'songs', d, 'song.json'), 'utf8')); if ([...s.packs, ...s.rock].every((p) => fs.existsSync(path.join(root, 'packs', `${p}.flac`)))) s.scores.forEach((f) => songs.set(f, s)); else console.warn(`[roomphony] 여기 바꾸기: ${d} 의 소리 묶음(packs/*.flac)이 없어 쉽니다.`); } catch (e) { console.warn(`[roomphony] 여기 바꾸기: ${d} 를 열지 못했습니다. ${e.message}`); } } } catch (e) { /* 곡 자료가 없으면 이 기능만 쉰다 */ }
 
   // ── 일꾼. 한 번에 하나씩 하고, 10분 쉬면 내보내 메모리를 비운다
   let worker = null, line = Promise.resolve(), idle = null, no = 0; const wait = new Map();
@@ -60,7 +60,7 @@ module.exports = ({ root, audioDir, dataDir, bin, run, readStore, writeStore, re
         sendJson(res, 200, { ok: true, rec: await save(s, path.basename(b.score), L) }); return;
       }
       sendJson(res, 404, { ok: false, error: 'Not found' });
-    } catch (e) { if (!e.status) console.warn(`[openkapell] 여기 바꾸기: ${e.message}`); sendJson(res, e.status || 500, { ok: false, error: e.message }); }
+    } catch (e) { if (!e.status) console.warn(`[roomphony] 여기 바꾸기: ${e.message}`); sendJson(res, e.status || 500, { ok: false, error: e.message }); }
   }
   return { can: (f) => songs.has(f), handle };
 };

@@ -2,22 +2,22 @@
 <html lang="ko">
 <head>
   <meta charset="UTF-8" />
-  <script src="/lang.js?v=20261229h2"></script>
+  <script src="/lang.js?v=20261230b1"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title data-en="OpenKapell">오픈카펠</title>
+  <title data-en="Roomphony">룸포니</title>
   <meta name="theme-color" content="#0f1117" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <meta name="apple-mobile-web-app-title" content="오픈카펠" data-en-content="OpenKapell" />
+  <meta name="apple-mobile-web-app-title" content="룸포니" data-en-content="Roomphony" />
   <link rel="apple-touch-icon" href="/icon-180.png?v=20261227a" />
   <link rel="icon" href="/icon-180.png?v=20261227a" />
   <link rel="manifest" href="/manifest.json" data-en-href="/manifest.en.json" />
-  <link rel="stylesheet" href="/app.css?v=20261229h2" />
+  <link rel="stylesheet" href="/app.css?v=20261230b1" />
 </head>
 <body data-layout="phone">
-  <noscript>오픈카펠은 자바스크립트를 켜야 열립니다. 브라우저 설정에서 켠 뒤 다시 열어 주세요.<br />OpenKapell needs JavaScript. Turn it on in your browser settings and open this page again.</noscript>
-  <script src="/ready.js?v=20261229h2"></script>
+  <noscript>룸포니는 자바스크립트를 켜야 열립니다. 브라우저 설정에서 켠 뒤 다시 열어 주세요.<br />Roomphony needs JavaScript. Turn it on in your browser settings and open this page again.</noscript>
+  <script src="/ready.js?v=20261230b1"></script>
   <audio id="main-audio" preload="auto"></audio>
   <audio id="sample-audio" preload="none"></audio>
 
@@ -113,6 +113,7 @@
   <div id="sheet-lib" class="sheet" role="dialog" aria-modal="true" aria-label="음악 고르기" hidden data-en-label="Choose music"></div>
   <div id="sheet-cmp" class="sheet" role="dialog" aria-modal="true" aria-label="버전 비교" hidden data-en-label="Compare versions"></div>
   <div id="sheet-two" class="sheet" role="dialog" aria-modal="true" aria-label="지휘 전과 후" hidden data-en-label="Before and after conducting"></div>
+  <div id="sheet-ear" class="sheet" role="dialog" aria-modal="true" aria-label="귀 뜨기" hidden data-en-label="Ear quiz"></div>
   <div id="sheet-marks" class="sheet" role="dialog" aria-modal="true" aria-label="메모와 표시" hidden data-en-label="Memos and marks"></div>
   <div id="sheet-here" class="sheet" role="dialog" aria-modal="true" aria-label="여기 바꾸기" hidden data-en-label="Change this part"></div>
   <div id="sheet-notes" class="sheet" role="dialog" aria-modal="true" aria-label="해설과 메모" hidden data-en-label="Guide and memos"></div>
@@ -126,44 +127,45 @@
   <input id="f-midi" type="file" accept=".mid,.midi,audio/midi" hidden />
   <input id="f-audio" type="file" accept=".mp3,.m4a,.wav,.ogg,audio/*" hidden />
 
-  <script src="/instruments-db.js?v=20261229h2"></script>
-  <script src="/midi-parser.js?v=20261229h2"></script>
-  <script src="/songs.js?v=20261229h2"></script>
-  <script src="/library.js?v=20261229h2"></script>
-  <script src="/texts.js?v=20261229h2"></script>
-  <script src="/scenes.js?v=20261229h2"></script>
-  <script src="/specials.js?v=20261229h2"></script>
-  <script src="/ask.js?v=20261229h2"></script>
-  <script src="/clip.js?v=20261229h2"></script>
-  <script src="/drums.js?v=20261229h2"></script>
-  <script src="/jacket.js?v=20261229h2"></script>
-  <script src="/stage.js?v=20261229h2"></script>
-  <script src="/versions.js?v=20261229h2"></script>
-  <script src="/lead.js?v=20261229h2"></script>
-  <script src="/sort.js?v=20261229h2"></script>
-  <script src="/sleep.js?v=20261229h2"></script>
-  <script src="/player.js?v=20261229h2"></script>
-  <script src="/settings.js?v=20261229h2"></script>
-  <script src="/manual-shots.js?v=20261229h2"></script>
-  <script src="/manual.js?v=20261229h2"></script>
-  <script src="/playlist.js?v=20261229h2"></script>
-  <script src="/tiny.js?v=20261229h2"></script>
-  <script src="/offline.js?v=20261229h2"></script>
-  <script src="/sync.js?v=20261229h2"></script>
-  <script src="/compare.js?v=20261229h2"></script>
-  <script src="/two.js?v=20261229h2"></script>
-  <script src="/ensemble.js?v=20261229h2"></script>
-  <script src="/layers.js?v=20261229h2"></script>
-  <script src="/marks.js?v=20261229h2"></script>
-  <script src="/search.js?v=20261229h2"></script>
-  <script src="/here.js?v=20261229h2"></script>
-  <script src="/seats.js?v=20261229h2"></script>
-  <script src="/about.js?v=20261229h2"></script>
-  <script src="/now.js?v=20261229h2"></script>
-  <script src="/openfile.js?v=20261229h2"></script>
-  <script src="/export.js?v=20261229h2"></script>
-  <script src="/start.js?v=20261229h2"></script>
-  <script src="/tutorial.js?v=20261229h2"></script>
-  <script src="/app.js?v=20261229h2"></script>
+  <script src="/instruments-db.js?v=20261230b1"></script>
+  <script src="/midi-parser.js?v=20261230b1"></script>
+  <script src="/songs.js?v=20261230b1"></script>
+  <script src="/library.js?v=20261230b1"></script>
+  <script src="/texts.js?v=20261230b1"></script>
+  <script src="/scenes.js?v=20261230b1"></script>
+  <script src="/specials.js?v=20261230b1"></script>
+  <script src="/ask.js?v=20261230b1"></script>
+  <script src="/clip.js?v=20261230b1"></script>
+  <script src="/drums.js?v=20261230b1"></script>
+  <script src="/jacket.js?v=20261230b1"></script>
+  <script src="/stage.js?v=20261230b1"></script>
+  <script src="/versions.js?v=20261230b1"></script>
+  <script src="/lead.js?v=20261230b1"></script>
+  <script src="/sort.js?v=20261230b1"></script>
+  <script src="/sleep.js?v=20261230b1"></script>
+  <script src="/player.js?v=20261230b1"></script>
+  <script src="/settings.js?v=20261230b1"></script>
+  <script src="/manual-shots.js?v=20261230b1"></script>
+  <script src="/manual.js?v=20261230b1"></script>
+  <script src="/playlist.js?v=20261230b1"></script>
+  <script src="/tiny.js?v=20261230b1"></script>
+  <script src="/offline.js?v=20261230b1"></script>
+  <script src="/sync.js?v=20261230b1"></script>
+  <script src="/compare.js?v=20261230b1"></script>
+  <script src="/two.js?v=20261230b1"></script>
+  <script src="/ear.js?v=20261230b1"></script>
+  <script src="/ensemble.js?v=20261230b1"></script>
+  <script src="/layers.js?v=20261230b1"></script>
+  <script src="/marks.js?v=20261230b1"></script>
+  <script src="/search.js?v=20261230b1"></script>
+  <script src="/here.js?v=20261230b1"></script>
+  <script src="/seats.js?v=20261230b1"></script>
+  <script src="/about.js?v=20261230b1"></script>
+  <script src="/now.js?v=20261230b1"></script>
+  <script src="/openfile.js?v=20261230b1"></script>
+  <script src="/export.js?v=20261230b1"></script>
+  <script src="/start.js?v=20261230b1"></script>
+  <script src="/tutorial.js?v=20261230b1"></script>
+  <script src="/app.js?v=20261230b1"></script>
 </body>
 </html>

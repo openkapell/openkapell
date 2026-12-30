@@ -1,4 +1,4 @@
-// 오픈카펠의 화면. 아이폰 · 아이패드 · PC 공용
+// 룸포니의 화면. 아이폰 · 아이패드 · PC 공용
 
 const $ = (id) => document.getElementById(id);
 const audioEl = $('main-audio'), sampleEl = $('sample-audio');
@@ -49,7 +49,7 @@ function recall() { try { return JSON.parse(localStorage.getItem('orchestra-last
 
 function photo(id, cls = '') {
   const p = CAT[id] && CAT[id].photo, m = p && window.INSTRUMENT_PHOTOS[p];
-  if (!m) return '';
+  if (!m) return CAT[id] && CAT[id].family === '국악기' && window.Ear ? `<span class="ph cover ${cls}"><img src="${window.Ear.pic(id)}" alt="${tr(`${esc(CAT[id].name)} 그림`, `Drawing of ${esc(CAT[id].name)}`)}" /></span>` : '';
   return `<span class="ph ${m.fit === 'cover' ? 'cover' : ''} ${cls}"><img src="/instruments/${p}.jpg" alt="${tr(`${esc(CAT[id].name)} 사진`, `Photo of ${esc(CAT[id].name)}`)}" loading="lazy" /></span>`;
 }
 
@@ -496,7 +496,7 @@ function mediaInfo() { // 잠금 화면에 곡 이름과 표지
   if (!('mediaSession' in navigator)) return;
   const p = pieceOf(state.scoreName); if (!p) return;
   try {
-    navigator.mediaSession.metadata = new MediaMetadata({ title: p.title, artist: state.rec ? state.rec.label : window.Seats && window.Seats.seat ? `${tr(`${window.Seats.seat} 자리 · ${p.full}`, `Seat: ${window.Seats.seat} · ${p.full}`)}` : p.full, album: tr('오픈카펠', 'OpenKapell'), artwork: p.img ? [{ src: new URL(p.img, location.href).href, sizes: '560x560' }] : [] });
+    navigator.mediaSession.metadata = new MediaMetadata({ title: p.title, artist: state.rec ? state.rec.label : window.Seats && window.Seats.seat ? `${tr(`${window.Seats.seat} 자리 · ${p.full}`, `Seat: ${window.Seats.seat} · ${p.full}`)}` : p.full, album: tr('룸포니', 'Roomphony'), artwork: p.img ? [{ src: new URL(p.img, location.href).href, sizes: '560x560' }] : [] });
     navigator.mediaSession.setActionHandler('play', () => { if (!held && audioEl.paused) togglePlay(); });
     navigator.mediaSession.setActionHandler('pause', () => { if (getting()) togglePlay(); else audioEl.pause(); });
     navigator.mediaSession.setActionHandler('previoustrack', () => skip(-1));
@@ -1100,7 +1100,7 @@ function renderHead() {
   $('f-title').innerHTML = `${esc(p.title)}${by}`; $('f-sub').textContent = [p.who, many ? '' : state.rec ? tr('실제 연주', 'Recording') : verName(ver)].filter(Boolean).join(' · ');
   $('title-btn').setAttribute('aria-label', `${tr(`${p.title}, ${p.full}. 곡과 작곡가 이야기 보기`, `${p.title}, ${p.full}. Read about the piece and the composer`)}`);
   if (p.img) { $('title-cover').src = p.img; $('title-cover').hidden = false; } else $('title-cover').hidden = true;
-  document.title = `${tr(`${p.title} · 오픈카펠`, `${p.title} · OpenKapell`)}`; renderPlayer();
+  document.title = `${tr(`${p.title} · 룸포니`, `${p.title} · Roomphony`)}`; renderPlayer();
   document.querySelectorAll('#style-seg button,#ring-seg button,#full-seg button').forEach((b) => b.setAttribute('aria-pressed', String(!spec.on && !(window.Seats && window.Seats.on) && (b.dataset.v === state.streamStyle || (b.dataset.v === 'ring' && isRing())))));
 }
 const split = (title) => { const i = title.indexOf(' · '); return i < 0 ? [title, ''] : [title.slice(0, i), title.slice(i + 3)]; };
@@ -1173,7 +1173,7 @@ function playSample(id) { // 곡이 나오는 중이면 잠깐 멈췄다가 이�
   sampleEl.src = src; sampleEl.play().catch(sorry);
 }
 function openInstSheet(id) {
-  const c = CAT[id], m = c.photo && window.INSTRUMENT_PHOTOS[c.photo], songs = pieces().filter((p) => p.seen[id]).sort((a, b) => b.seen[id][0] - a.seen[id][0]);
+  const c = CAT[id], m = c.photo && window.INSTRUMENT_PHOTOS[c.photo], from = (window.INSTRUMENT_SOUND_FROM || {})[c.family], songs = pieces().filter((p) => p.seen[id]).sort((a, b) => b.seen[id][0] - a.seen[id][0]);
   $('sheet-inst').innerHTML = `<div class="box scroll" style="--c:${c.tone}"><button class="x" type="button" data-act="sheet-close" aria-label="${tr('닫기', 'Close')}">${icon.x}</button>
     ${photo(id)}
     <div><h2>${esc(c.name)}</h2><span class="fam">${esc(c.fam)}${tr(` · ${esc(c.en)}`, '')}</span></div>
@@ -1181,7 +1181,7 @@ function openInstSheet(id) {
     <div class="btns"><button class="btn gold" type="button" data-act="sample" data-v="${id}">${icon.ear}${tr('소리 듣기', 'Hear it')}</button></div>
     ${c.standIn ? `<span class="credit">${tr(`이 악기의 음색 자료가 없어 비슷한 ${esc(c.standIn)} 음색으로 대신 들려줍니다.`, `There is no sample of this instrument here, so you will hear a similar sound: ${esc(c.standIn)}.`)}</span>` : ''}
     ${songs.length ? `<div><div class="lab">${tr('이 악기가 나오는 곡', 'Pieces with this instrument')}</div><div class="used">${songs.map((p) => `<button type="button" data-act="piece" data-v="${esc(p.id)}"><img src="${p.img}" alt="" />${esc(p.short)}</button>`).join('')}</div></div>` : `<span class="credit">${tr('아직 이 악기가 나오는 곡이 없습니다. 악보를 추가하면 여기에 모입니다.', 'No piece uses this instrument yet. Add a score and it will appear here.')}</span>`}
-    ${m ? `<span class="credit">${tr(`사진 ${esc(m.by)} · ${esc(m.lic)}${m.note ? ` · ${esc(m.note)}` : ''} ·`, `Photo ${esc(m.by)} · ${esc(m.lic)}${m.note ? ` · ${esc(m.note)}` : ''} ·`)} <a href="${esc(m.url)}" target="_blank" rel="noopener noreferrer">${tr('위키미디어 공용', 'Wikimedia Commons')}</a></span>` : ''}</div>`;
+    ${m ? `<span class="credit">${tr(`사진 ${esc(m.by)} · ${esc(m.lic)}${m.note ? ` · ${esc(m.note)}` : ''} ·`, `Photo ${esc(m.by)} · ${esc(m.lic)}${m.note ? ` · ${esc(m.note)}` : ''} ·`)} <a href="${esc(m.url)}" target="_blank" rel="noopener noreferrer">${tr('위키미디어 공용', 'Wikimedia Commons')}</a></span>` : ''}${from ? `<span class="credit">${tr('소리', 'Sound')} ${esc(from.by)} · ${esc(from.lic)} · <a href="${esc(from.url)}" target="_blank" rel="noopener noreferrer">${tr('국악기 디지털 음원', 'Gugak digital sound')}</a></span>` : ''}</div>`;
   openSheet('sheet-inst');
 }
 
@@ -1270,7 +1270,7 @@ function libraryHtml() {
   if (V.view === 'person') return AB.personHtml(V); // 작곡가(about.js)
   if (V.view === 'manual') return `<div class="lib"><div class="lib-h"><button class="back" type="button" data-act="lib-back">${icon.back}${tr('음악', 'Music')}</button></div><div class="body scroll"><h1 class="mh">${tr('사용 설명서', 'Manual')}</h1>${window.Manual.html()}</div></div>`;
   if (V.view === 'settings') return `<div class="lib"><div class="lib-h"><button class="back" type="button" data-act="lib-back">${icon.back}${tr('음악', 'Music')}</button></div><div class="body scroll"><h1 class="mh">${tr('설정', 'Settings')}</h1>${window.Settings.html()}</div></div>`;
-  if (V.view === 'guide') return `<div class="lib"><div class="lib-h"><button class="back" type="button" data-act="lib-back">${icon.back}${tr('악기', 'Instruments')}</button></div><div class="sub"><h1 style="font-size:22px">${tr('악기 도감', 'Instrument guide')}</h1><span class="lab" style="margin:0">${tr(`${window.INSTRUMENT_ORDER.length}종`, `${tr.n(window.INSTRUMENT_ORDER.length, 'instrument')}`)}</span></div><div class="body scroll">${[[tr('현악기', 'Strings'), (c) => c.row === 1 && c.family !== '밴드 악기'], [tr('목관악기', 'Woodwinds'), (c) => c.row === 2], [tr('금관악기', 'Brass'), (c) => c.row === 3], [tr('타악기', 'Percussion'), (c) => c.family === '타악기'], [tr('건반 · 성악', 'Keyboards · Voices'), (c) => c.family === '건반악기' || c.family === '성악' || c.id === 'solo_piano'], [tr('밴드 악기', 'Band instruments'), (c) => c.family === '밴드 악기'], [tr('협주 독주자', 'Soloists'), (c) => c.row === 0 && c.id !== 'solo_piano']].map(([n, f]) => `<div class="grp"><h2>${n}</h2><div class="guide">${window.INSTRUMENT_ORDER.filter((id) => f(CAT[id])).map((id) => `<button type="button" data-act="inst-more" data-v="${id}">${photo(id) || `<span class="ph none">${tr('사진 없음', 'No photo')}</span>`}<span class="n">${esc(CAT[id].name)}</span></button>`).join('')}</div></div>`).join('')}</div></div>`;
+  if (V.view === 'guide') return `<div class="lib"><div class="lib-h"><button class="back" type="button" data-act="lib-back">${icon.back}${tr('악기', 'Instruments')}</button></div><div class="sub"><h1 style="font-size:22px">${tr('악기 도감', 'Instrument guide')}</h1><span class="lab" style="margin:0">${tr(`${window.INSTRUMENT_ORDER.length}종`, `${tr.n(window.INSTRUMENT_ORDER.length, 'instrument')}`)}</span></div><div class="body scroll">${[[tr('현악기', 'Strings'), (c) => c.row === 1 && c.family !== '밴드 악기'], [tr('목관악기', 'Woodwinds'), (c) => c.row === 2], [tr('금관악기', 'Brass'), (c) => c.row === 3], [tr('타악기', 'Percussion'), (c) => c.family === '타악기'], [tr('건반 · 성악', 'Keyboards · Voices'), (c) => c.family === '건반악기' || c.family === '성악' || c.id === 'solo_piano'], [tr('밴드 악기', 'Band instruments'), (c) => c.family === '밴드 악기'], [tr('국악기', 'Korean instruments'), (c) => c.family === '국악기', window.Ear ? `<button class="link" type="button" data-act="ear-open">${tr('귀 뜨기', 'Ear quiz')}</button>` : ''], [tr('협주 독주자', 'Soloists'), (c) => c.row === 0 && c.id !== 'solo_piano' && c.family !== '국악기']].map(([n, f, link]) => `<div class="grp">${link ? `<div class="sub"><h2>${n}</h2>${link}</div>` : `<h2>${n}</h2>`}<div class="guide">${window.INSTRUMENT_ORDER.filter((id) => f(CAT[id])).map((id) => `<button type="button" data-act="inst-more" data-v="${id}">${photo(id) || `<span class="ph none">${tr('사진 없음', 'No photo')}</span>`}<span class="n">${esc(CAT[id].name)}</span></button>`).join('')}</div></div>`).join('')}</div></div>`;
   let body = '';
   if (V.view === 'lists') body = listsBody();
   else if (V.view === 'album' || V.view === 'time') {
@@ -1413,7 +1413,7 @@ function sure(el, label) {
   return false;
 }
 const actions = {
-  ...playerActions, ...AB.acts, ...(window.Now ? window.Now.acts : {}), ...(window.Marks ? window.Marks.acts : {}), ...(window.Start ? window.Start.acts : {}), ...(window.Settings ? window.Settings.acts : {}), ...(window.Tour ? window.Tour.acts : {}), ...(window.Two ? window.Two.acts : {}), // 목록·이어 듣기·반복 (player.js), 곡 이야기 (about.js), 지금 곡 (now.js), 고칠 곳 표시 (marks.js)
+  ...playerActions, ...AB.acts, ...(window.Now ? window.Now.acts : {}), ...(window.Marks ? window.Marks.acts : {}), ...(window.Start ? window.Start.acts : {}), ...(window.Settings ? window.Settings.acts : {}), ...(window.Tour ? window.Tour.acts : {}), ...(window.Two ? window.Two.acts : {}), ...(window.Ear ? window.Ear.acts : {}), // 목록·이어 듣기·반복 (player.js), 곡 이야기 (about.js), 지금 곡 (now.js), 고칠 곳 표시 (marks.js)
   'open-library': () => { if (state.layout === 'pc') { openHome(); return; } state.lib.view = state.lib.tab; openSheet('sheet-lib'); renderLibrary(); },
   'sheet-close': (v, el) => closeSheet(el.closest('.sheet') ? el.closest('.sheet').id : 'sheet-lib'),
   special: () => setSpecial(!spec.on), ask: () => window.Ask.open(), clip: () => window.Clip.open(), 'ask-no': () => window.Ask.close(), 'ask-clear': () => window.Ask.clear(), seats: () => { if (window.Seats.on) window.Seats.close(); else window.Seats.open(); if (anyFull()) showUi(true); }, 'seat-walk': () => window.Seats.walk(), 'seat-pick': (v) => { window.Seats.pick(v); if (anyFull()) showUi(true); },
@@ -1473,6 +1473,7 @@ function bind() {
     if (window.Start && window.Start.key(e)) return;
     if (window.Tour && window.Tour.key(e)) return;
     if (window.Two && window.Two.key(e)) return;
+    if (window.Ear && window.Ear.key(e)) return;
     if (e.key === 'Escape') { if (anyFull()) { if (Playlist.on) Playlist.open(false); else setFull(false); return; } if (!closeTop() && state.sel) actions['inst-close'](); return; }
     if (e.key === 'Enter' && e.target.id === 'list-name' && !e.isComposing) { document.querySelector('#sheet-menu [data-act=list-save]').click(); return; }
     if (/^(INPUT|TEXTAREA)$/.test(e.target.tagName) || e.metaKey || e.ctrlKey || e.altKey) return;

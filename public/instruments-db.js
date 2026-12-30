@@ -571,6 +571,18 @@ window.INSTRUMENT_PHOTOS = {
   add('rock_organ', '록 오르간', tr('록 오르간', 'Rock Organ'), 'Rock Organ', '밴드 악기', 4, '#ffd36e', tr('관 대신 톱니바퀴를 돌려 전기로 소리 내는 오르간입니다. 회전하는 스피커를 지나며 물결처럼 떨립니다.', 'An organ that turns gear-like wheels to make sound with electricity. A rotating speaker makes it ripple like waves.'), tr('두텁게 깔리며 출렁이는 전기 오르간', 'A thick electric organ that sways underneath'), { sampleNote: 261.63 });
   add('drum_kit', '드럼 세트', tr('드럼', 'Drums'), 'Drum Kit', '밴드 악기', 4, '#ff7fa8', tr('큰북, 작은북, 탐, 심벌을 한 사람이 두 손과 두 발로 연주합니다. 오케스트라의 타악기 줄을 한자리에 모아 놓은 셈입니다.', 'One person plays bass drum, snare, toms and cymbals with two hands and two feet, like a whole row of orchestra percussion in one seat.'), tr('쿵 하고 받치고 짝 하고 때리는 힘찬 박자', 'A strong beat, boom below and crack on top'), { sampleNote: 110 });
 
+  // 국악기 (2026-12-29, 마루). 가락 악기는 협주할 때 맨 앞(0줄), 타악기는 4줄에 선다. 글의 사실은 한국민족문화대백과사전에서 확인했다
+  add('haegeum', '해금', tr('해금', 'Haegeum'), 'Haegeum', '국악기', 0, '#f4a259', tr('대나무 기둥에 두 줄만 걸고, 그 두 줄 사이에 활을 끼워 켭니다. 짚는 판이 없어 줄을 당기고 놓는 힘으로 음을 만들며, 소리가 길게 이어져 관악기들과 함께 앉아 왔습니다.', 'Two strings on a bamboo post, with the bow caught between them. There is no fingerboard, so the player makes each note by squeezing the strings. Its long, unbroken tone has traditionally placed it among the winds.'), tr('코끝에서 나는 듯 가늘고 높게 울다가 웃는 소리', 'A thin, high voice that seems to cry, then laugh'), { sampleNote: 554.37 });
+  add('ajaeng', '아쟁', tr('아쟁', 'Ajaeng'), 'Ajaeng', '국악기', 0, '#b79bff', tr('바닥에 눕혀 놓고 굵은 줄을 활로 켜는 악기입니다. 궁중 음악에서는 개나리 나무로 만든 활을, 민속 음악에서는 첼로 활을 씁니다.', 'It lies flat, and its thick strings are bowed. Court music uses a bow made from a forsythia branch; folk music uses a cello bow.'), tr('목이 쉰 사람이 낮게 흐느끼는 듯한 거친 소리', 'A rough, low sob, like a hoarse voice'), { sampleNote: 277.18 });
+  add('piri', '피리', tr('피리', 'Piri'), 'Piri', '국악기', 0, '#8fd694', tr('한 뼘 남짓한 대나무 관에 큼직한 겹서를 끼워 붑니다. 몸은 작아도 소리가 커서 합주에서 가락을 이끕니다.', 'A short bamboo pipe with a large double reed. Small as it is, its sound is strong, and it leads the melody in ensembles.'), tr('사람이 힘주어 말하는 듯 굵고 곧은 소리', 'Thick and direct, like someone speaking with force'), { sampleNote: 261.63 });
+  add('taepyeongso', '태평소', tr('태평소', 'Taepyeongso'), 'Taepyeongso', '국악기', 0, '#ffcf5c', tr('나무 관 끝에 쇠 나팔을 단 겹서 악기입니다. 임금의 행차와 군대의 행진, 농악처럼 넓은 바깥에서 불었고 날라리라고도 부릅니다.', 'A wooden pipe with a double reed and a metal bell. It was played outdoors, in royal and military processions and in farmers’ bands. It is also called the nallari.'), tr('북과 징을 뚫고 나오는 쨍하고 눈부신 소리', 'A dazzling, piercing sound that cuts through drums and gongs'), { sampleNote: 659.26 });
+  add('daegeum', '대금', tr('대금', 'Daegeum'), 'Daegeum', '국악기', 0, '#5fd3c4', tr('옆으로 부는 긴 대나무 피리입니다. 부는 구멍과 손가락 구멍 사이에 갈대 속껍질을 붙여, 세게 불면 이 얇은 막이 함께 떨립니다.', 'A long bamboo flute held to the side. A thin reed membrane covers a hole between the mouth and the fingers, and it trembles when the player blows hard.'), tr('대숲의 바람처럼 부드럽다가 갑자기 까슬하게 갈라지는 소리', 'Soft as wind in bamboo, then suddenly splitting into a buzz'), { sampleNote: 311.13 });
+  add('sogeum', '소금', tr('소금', 'Sogeum'), 'Sogeum', '국악기', 0, '#a5dcff', tr('가로로 부는 대나무 피리 가운데 가장 작고 높습니다. 신라 때부터 이름이 전하지만 한동안 쓰이지 않다가 1950년대에 다시 만들어졌습니다.', 'The smallest and highest of the bamboo flutes. Its name goes back to the Silla kingdom, but it fell out of use and was made anew in the 1950s.'), tr('합주 맨 위에서 새소리처럼 맑게 반짝이는 소리', 'Clear and sparkling, like a bird above the ensemble'), { sampleNote: 739.99 });
+  add('gayageum', '가야금', tr('가야금', 'Gayageum'), 'Gayageum', '국악기', 0, '#ff9db0', tr('오동나무 판에 열두 줄을 걸고 손가락으로 뜯고 튕깁니다. 왼손으로 줄을 누르고 흔들어 음을 구부립니다. 요즘은 줄이 스물다섯인 것도 많이 씁니다.', 'Twelve strings over a paulownia board, plucked and flicked with the fingers. The left hand presses and shakes the strings to bend the notes. A newer kind with twenty-five strings is common today.'), tr('물방울이 구르듯 맑고 끝이 살짝 흔들리는 소리', 'Clear as rolling drops of water, with a small shake at the end'), { sampleNote: 392 });
+  add('geomungo', '거문고', tr('거문고', 'Geomungo'), 'Geomungo', '국악기', 0, '#d6ab7c', tr('굵은 여섯 줄을 술대라는 막대로 내리치고 뜯습니다. 나무 받침 열여섯 개 위에서 줄을 밀어 음을 만듭니다. 고구려에서 시작되었습니다.', 'Six thick strings struck and plucked with a small bamboo stick. The left hand pushes the strings across sixteen wooden frets. It began in the Goguryeo kingdom.'), tr('나무판을 ‘탁’ 치며 시작하는 굵고 묵직한 소리', 'Deep and heavy, each note starting with a knock on wood'), { sampleNote: 116.54 });
+  add('janggu', '장구', tr('장구', 'Janggu'), 'Janggu', '국악기', 4, '#ff916b', tr('허리가 잘록한 통 양쪽에 두께가 다른 가죽을 씌웠습니다. 한쪽은 가는 채로, 다른 쪽은 손이나 둥근 채로 쳐서 장단을 이끕니다.', 'A drum with a narrow waist and two heads of different thickness. One side is struck with a thin stick, the other with the hand or a round mallet, and it leads the rhythm.'), tr('높은 ‘덕’과 낮은 ‘궁’이 주고받는 소리', 'A high crack and a low boom answering each other'), { sampleNote: 220 });
+  add('buk', '북', tr('북', 'Buk'), 'Buk', '국악기', 4, '#f07f9c', tr('둥근 나무통 양쪽에 가죽을 팽팽하게 씌운 북입니다. 농악에서는 큰 박을 짚어 주고, 판소리에서는 소리꾼 곁에서 장단을 칩니다.', 'A round wooden barrel with skin stretched over both ends. It marks the main beats in farmers’ bands and accompanies the singer in pansori.'), tr('가슴께를 울리는 둥글고 낮은 한 소리', 'A single round, low note you feel in your chest'), { sampleNote: 98 });
+
   const old = {
     solo_violin: [tr('독주 바이올린', 'Solo Violin'), '#f7b955'], solo_piano: [tr('피아노', 'Piano'), '#f3cf94'], violin1: [tr('1바이올린', 'Violin 1'), '#7db4ff'], violin2: [tr('2바이올린', 'Violin 2'), '#9fc6ff'], viola: [tr('비올라', 'Viola'), '#abaeff'],
     cello: [tr('첼로', 'Cello'), '#bda6ff'], contrabass: [tr('베이스', 'Bass'), '#d0b8ff'], strings_ens: [tr('현악 합주', 'Strings'), '#8cbcff'], harp: [tr('하프', 'Harp'), '#d9a8ff'], piccolo: [tr('피콜로', 'Piccolo'), '#5fe0cf'], flute: [tr('플루트', 'Flute'), '#5ddfa6'],
@@ -584,7 +596,8 @@ window.INSTRUMENT_PHOTOS = {
     'piccolo', 'flute', 'alto_flute', 'oboe', 'english_horn', 'clarinet', 'bass_clarinet', 'saxophone', 'bassoon', 'contrabassoon',
     'horn', 'wagner_tuba', 'cornet', 'trumpet', 'trombone', 'bass_trombone', 'euphonium', 'tuba',
     'celesta', 'harpsichord', 'glockenspiel', 'xylophone', 'marimba', 'vibraphone', 'tubular_bells', 'triangle', 'tambourine', 'castanets', 'wood_block', 'sleigh_bells',
-    'snare', 'timpani', 'bass_drum', 'cymbals', 'tamtam', 'percussion_other', 'drum_kit', 'organ', 'rock_organ', 'choir'];
+    'snare', 'timpani', 'bass_drum', 'cymbals', 'tamtam', 'percussion_other', 'drum_kit', 'organ', 'rock_organ', 'choir',
+    'haegeum', 'ajaeng', 'piri', 'taepyeongso', 'daegeum', 'sogeum', 'gayageum', 'geomungo', 'janggu', 'buk'];
   ORDER.forEach((id, i) => { C[id].ord = i; });
   window.INSTRUMENT_ORDER = ORDER;
   // 같은 악기를 다른 자리에서 연주하는 경우 사진과 소리를 함께 쓴다
@@ -592,7 +605,9 @@ window.INSTRUMENT_PHOTOS = {
   // 소리 자료에 그 악기만의 녹음이 없어 비슷한 악기로 대신한 것 (화면에 밝힌다)
   const STAND_IN = { alto_flute: 'flute', bass_clarinet: 'clarinet', contrabassoon: 'bassoon', cornet: 'trumpet', bass_trombone: 'trombone', euphonium: 'tuba', wagner_tuba: 'horn', tamtam: 'cymbals' };
   // name 은 화면의 언어로 보이는 이름, ko 는 언제나 한국어 이름(찾기가 함께 본다). family 는 갈래를 가리는 열쇠라 바꾸지 않고, 보일 때는 fam 을 쓴다
-  const FAM = { '협주 독주자': 'Soloist', '건반 · 협주': 'Keyboard · Soloist', 현악기: 'Strings', 목관악기: 'Woodwinds', 금관악기: 'Brass', 타악기: 'Percussion', 건반악기: 'Keyboards', 성악: 'Voices', '밴드 악기': 'Band' };
+  const FAM = { '협주 독주자': 'Soloist', '건반 · 협주': 'Keyboard · Soloist', 현악기: 'Strings', 목관악기: 'Woodwinds', 금관악기: 'Brass', 타악기: 'Percussion', 건반악기: 'Keyboards', 성악: 'Voices', '밴드 악기': 'Band', 국악기: 'Korean' };
+  // 도감의 소리가 우리가 만든 것이 아니라 남의 녹음인 갈래. 소리 곁에 출처를 적는다
+  window.INSTRUMENT_SOUND_FROM = { 국악기: { by: tr('국립국악원', 'National Gugak Center'), lic: tr('공공누리 제1유형', 'KOGL Type 1'), url: 'https://www.gugak.go.kr/digitaleum/front/phrase/list.do' } };
   ORDER.forEach((id) => { const c = C[id]; c.ko = c.name; c.name = tr(c.ko, c.en); c.fam = tr(c.family, FAM[c.family]); });
   Object.entries(STAND_IN).forEach(([id, like]) => { C[id].standIn = C[like].name; });
   ORDER.forEach((id) => { const p = SAME[id] || id; if (window.INSTRUMENT_PHOTOS[p]) C[id].photo = p; C[id].sound = p; });
@@ -610,6 +625,8 @@ window.resolveInstrumentId = function resolveInstrumentId({ trackName = '', prog
   if (/(palm.?)?muted? guitar/.test(lower)) return 'muted_guitar';
   if (/(lead|electric|distortion|overdrive).*guitar/.test(lower)) return 'lead_guitar';
   if (/rock organ|hammond/.test(lower)) return 'rock_organ';
+  // 국악기도 이름으로만 가린다(MIDI 번호가 없다). 짧은 이름은 낱말 전체가 맞을 때만
+  const gugak = /\b(haegeum|ajaeng|piri|taepyeongso|daegeum|sogeum|gayageum|geomungo|janggu|buk)\b/.exec(lower); if (gugak) return gugak[1];
 
   // 1. 타악기 채널(MIDI 10번 = index 9)은 음높이로 나눈다
   if (channel === 9) {

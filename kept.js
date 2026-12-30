@@ -23,7 +23,7 @@ module.exports = ({ root, run, sendJson, taken = () => [] }) => { // taken: 앱�
         if (M.cover) mine.set(`pkg--${id}.webp`, path.join(home, M.cover.file)); const pic = path.join(dir, id, 'people', `${path.basename(M.composer.id)}.webp`), face = Boolean(k.person && k.person.face && fs.existsSync(pic)); if (face) mine.set(`pkg--${id}--who.webp`, pic);
         for (const f of mine.values()) fs.accessSync(f);
         for (const [n, f] of mine) files.set(n, f); songs.push({ ...k, data: Object.fromEntries(Object.entries(k.data).map(([q, x]) => [q, { ...x, solo: solo[q] || [] }])), ...(Object.keys(tones).length ? { tones } : {}), sound, ...(face ? { face } : {}) });
-      } catch (e) { console.warn(`[openkapell] 넣은 곡을 읽지 못했습니다 (${id}): ${e.message}`); }
+      } catch (e) { console.warn(`[roomphony] 넣은 곡을 읽지 못했습니다 (${id}): ${e.message}`); }
     }
     body = JSON.stringify({ ok: true, kept: songs }); etag = `W/"${crypto.createHash('sha1').update(body).digest('hex').slice(0, 16)}"`;
   }
@@ -36,7 +36,7 @@ module.exports = ({ root, run, sendJson, taken = () => [] }) => { // taken: 앱�
       const put = async (i, c) => { got[i] += c.length; const most = i ? MORE : LIMIT; if (got[i] > most) fail(413, `파일이 너무 큽니다(한도 ${most / MB}MB)`); out[i] = out[i] || await fsp.open(up[i], 'w'); await out[i].appendFile(c); };
       try { for await (const c of req) { const a = cut ? c.subarray(0, Math.max(0, cut - got[0])) : c; if (a.length) await put(0, a); if (a.length < c.length) await put(1, c.subarray(a.length)); } } finally { for (const f of out) if (f) await f.close(); }
       if (!got[0] || cut && !got[1]) fail(400, '받은 파일이 비어 있습니다');
-      try { await run('python3', [path.join(root, 'tools/package/keep.py'), up[0], '--root', box, '--name', name, ...(cut ? ['--extra', up[1]] : [])]); } catch (e) { const m = /✗ ([^\n]+(?:\n {2}[^\n]+)?)/.exec(e.message); if (!m) console.warn(`[openkapell] 곡 파일을 넣지 못했습니다: ${e.message}`); fail(m ? 422 : 500, m ? m[1].replace(/\s*\n\s*/, ': ').replaceAll(`${stage}/`, '').replace(/: (?:up|more)\.orchestra.*$/, '').replaceAll(`${root}/`, '') : '앱이 설치된 컴퓨터에서 파일을 확인하지 못했습니다'); }
+      try { await run('python3', [path.join(root, 'tools/package/keep.py'), up[0], '--root', box, '--name', name, ...(cut ? ['--extra', up[1]] : [])]); } catch (e) { const m = /✗ ([^\n]+(?:\n {2}[^\n]+)?)/.exec(e.message); if (!m) console.warn(`[roomphony] 곡 파일을 넣지 못했습니다: ${e.message}`); fail(m ? 422 : 500, m ? m[1].replace(/\s*\n\s*/, ': ').replaceAll(`${stage}/`, '').replace(/: (?:up|more)\.orchestra.*$/, '').replaceAll(`${root}/`, '') : '앱이 설치된 컴퓨터에서 파일을 확인하지 못했습니다'); }
       const k = JSON.parse(fs.readFileSync(path.join(box, 'kept.json'), 'utf8')), M = k.manifest, id = M.id, w = app(), had = new Set([...fs.readdirSync(path.join(root, 'scores')), ...taken()].map(nfc));
       if (fs.existsSync(path.join(dir, id)) || w.Library.PIECES.some((p) => p.id === id) || M.performances.some((p) => p.legacyId && had.has(nfc(p.legacyId)))) fail(409, '이미 내 음악에 있는 곡입니다');
       k.at = new Date().toISOString(); k.data = {};

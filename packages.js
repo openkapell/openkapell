@@ -20,10 +20,10 @@ module.exports = ({ root }) => {
     for (const f of [...F.values(), ...(pic ? [pic[1]] : [])]) fs.accessSync(f, fs.constants.R_OK); return { F, S, pic };
   }
   function read(ids) {
-    files = new Map(); pics = new Map(); scores = []; let off = []; try { off = json(path.join(dir, 'order.json')).off || []; } catch (e) { console.warn(`[openkapell] packages/order.json 을 읽지 못해 모든 곡을 패키지에서 읽습니다: ${e.message}`); }
+    files = new Map(); pics = new Map(); scores = []; let off = []; try { off = json(path.join(dir, 'order.json')).off || []; } catch (e) { console.warn(`[roomphony] packages/order.json 을 읽지 못해 모든 곡을 패키지에서 읽습니다: ${e.message}`); }
     for (const id of ids) {
       if (off.includes(id)) continue;
-      try { const x = song(id), twice = [...x.F.keys()].find((n) => files.has(n)); if (twice) throw new Error(`다른 곡과 이름이 겹칩니다: ${twice}`); for (const [n, f] of x.F) files.set(n, f); scores.push(...x.S); if (x.pic) pics.set(...x.pic); } catch (e) { console.warn(`[openkapell] 패키지를 읽지 못해 예전 자리에서 읽습니다 (${id}): ${e.message}`); }
+      try { const x = song(id), twice = [...x.F.keys()].find((n) => files.has(n)); if (twice) throw new Error(`다른 곡과 이름이 겹칩니다: ${twice}`); for (const [n, f] of x.F) files.set(n, f); scores.push(...x.S); if (x.pic) pics.set(...x.pic); } catch (e) { console.warn(`[roomphony] 패키지를 읽지 못해 예전 자리에서 읽습니다 (${id}): ${e.message}`); }
     }
     for (const f of fs.existsSync(who) ? fs.readdirSync(who) : []) if (/^[a-z0-9-]+\.webp$/.test(f)) pics.set(`/covers/faces/${f}`, path.join(who, f));
   }
@@ -39,7 +39,7 @@ module.exports = ({ root }) => {
 
 // 앱의 글을 한 번에(에이전트 통로, 도구): songs.js 를 돌린 w 에 public/texts/ 의 해설과 이야기를 채운다. 화면은 그 곡을 열 때 하나씩 받는다(public/texts.js). 읽지 못한 글은 건너뛴다
 module.exports.whole = (pub, w) => {
-  const S = w.SONGS, get = (n) => { try { return JSON.parse(fs.readFileSync(path.join(pub, 'texts', `${n}.json`), 'utf8')); } catch (e) { console.warn(`[openkapell] 글을 읽지 못했습니다: ${n}`); return {}; } }; if (!S || !S.texts) return w;
+  const S = w.SONGS, get = (n) => { try { return JSON.parse(fs.readFileSync(path.join(pub, 'texts', `${n}.json`), 'utf8')); } catch (e) { console.warn(`[roomphony] 글을 읽지 못했습니다: ${n}`); return {}; } }; if (!S || !S.texts) return w;
   S.essays = get('all').essays || {}; for (const id of Object.keys(S.about.pieces)) Object.assign(S.about.pieces[id], get(id).about); for (const c of Object.keys(S.about.people)) S.about.people[c] = get(`who-${c}`); // face 자리표를 그림의 정보로 바꾼다
   w.ABOUT = S.about; w.DEFAULT_ESSAYS = S.essays; return w;
 };

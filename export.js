@@ -22,7 +22,7 @@ module.exports = ({ root, run, readBody, sendJson, stream, keep = HOUR }) => {
     const h = home(id), name = `${id}${kind === 'extra' ? '.extra' : ''}.orchestra`, f = path.join(dir, name);
     if (kind === 'extra' && !look(id).extra) fail(404, '악기별 소리가 없는 곡입니다');
     if (made.has(name)) made.set(name, Date.now()); // 묶는 동안 치우지 않게
-    try { await run('python3', [path.join(root, 'tools/package/pack.py'), h, '--out', dir, '--replace', `--${kind}-only`]); } catch (e) { console.warn(`[openkapell] 곡 파일로 묶지 못했습니다 (${id}): ${e.message}`); fail(500, '앱이 설치된 컴퓨터에서 파일을 만들지 못했습니다'); }
+    try { await run('python3', [path.join(root, 'tools/package/pack.py'), h, '--out', dir, '--replace', `--${kind}-only`]); } catch (e) { console.warn(`[roomphony] 곡 파일로 묶지 못했습니다 (${id}): ${e.message}`); fail(500, '앱이 설치된 컴퓨터에서 파일을 만들지 못했습니다'); }
     made.set(name, Date.now()); const s = fs.statSync(f); return { name, bytes: s.size, url: `/api/export/file/${name}?v=${Math.floor(s.mtimeMs).toString(36)}` };
   }
   function sweep() { for (const [n, t] of made) if (Date.now() - t > keep) { made.delete(n); fs.rmSync(path.join(dir, n), { force: true }); } }

@@ -113,8 +113,8 @@ def build():
     people = sorted(f[:-8] for f in os.listdir(f'{ROOT}/people') if f.endswith('.ko.json'))
     for cid in [c for c in O['composers'] if c in people] + [c for c in people if c not in O['composers']]:
         W = load(f'{ROOT}/people/{cid}.ko.json'); N = W.get('name') or {}
-        if not (N.get('ko') and N.get('short') and W.get('years')): raise Stop(f'people/{cid}.ko.json: 이름(name.ko, name.short)과 해(years)를 적습니다')
-        S['composers'][cid] = [N['short'], N['ko'], *(W['years'] + [''])[:2], *born(cid, W)]; S['about']['people'].update({cid: {**({'name': N['en']} if N.get('en') else {}), **life(W)}} if 'lead' in W else {})   # 이름과 해만 적은 작곡가는 글이 없다
+        if not (N.get('ko') and N.get('short') and (W.get('years') or 'lead' in W)): raise Stop(f'people/{cid}.ko.json: 이름(name.ko, name.short)과 해(years)를 적습니다. 전해 오는 가락처럼 해가 없으면 글(lead)이 있어야 합니다')
+        S['composers'][cid] = [N['short'], N['ko'], *(W.get('years', []) + ['', ''])[:2], *born(cid, W)]; S['about']['people'].update({cid: {**({'name': N['en']} if N.get('en') else {}), **life(W)}} if 'lead' in W else {})   # 이름과 해만 적은 작곡가는 글이 없다
         f = f'{ROOT}/people/{cid}.en.json'
         if os.path.isfile(f):
             Y = load(f); bare = lambda x: {k: v for k, v in (x.get('face') or {}).items() if k != 'note'}; bad = [k for k in ('id', 'years', 'birthday', 'search') if Y.get(k) != W.get(k)] + (['face'] if bare(Y) != bare(W) or bool((Y.get('face') or {}).get('note')) != bool((W.get('face') or {}).get('note')) else []) + (['path'] if [(x['year'], x.get('piece')) for x in Y['path']] != [(x['year'], x.get('piece')) for x in W['path']] else [])

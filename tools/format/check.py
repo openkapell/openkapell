@@ -441,7 +441,10 @@ def performance(root, base, p, M, score, files, have, J, tie, err):
         if 'solo' in A and safe(A['solo'].get('dir')):
             o = {os.path.splitext(os.path.basename(f))[0] for f in inside if os.path.dirname(f) == A['solo']['dir']}
             if o - apps: err(base, f'이름표에 없는 악기의 크게 듣기 {sorted(o - apps)}')
-            for x in sorted(apps - o): err(base, f'파일이 없음: 이름표에 있는 악기 {x} 의 크게 듣기')
+            only = A['solo'].get('only')                                    # 국악기만 듣기처럼 몇 악기만 둔 곡. 그 소리에는 완성본이 깔려 있지 않다(tools/balance.py 도 읽는다)
+            if only is not None and (not isinstance(only, list) or not only or not all(isinstance(x, str) for x in only) or len(set(only)) != len(only) or set(only) - apps): err(base, f'solo.only 는 이름표에 있는 악기의 목록: {only!r:.80}'); only = None
+            for x in sorted((apps if only is None else set(only)) - o): err(base, f'파일이 없음: 이름표에 있는 악기 {x} 의 크게 듣기')
+            for x in sorted(o - set(only) if only is not None else ()): err(base, f'solo.only 에 없는 악기의 소리: {x}')
 
     # 현악 독주의 활. 이음줄을 가져온 악보가 score.mid 와 다를 수 있어 권리 칸을 공연마다 따로 적는다
     if full('bowing.json') in have or 'bowing' in p:

@@ -87,7 +87,7 @@ function backupStore() {
       fs.writeFileSync(`${file}.tmp`, text, 'utf8'); fs.renameSync(`${file}.tmp`, file);
       const old = fs.readdirSync(dir).filter((f) => /^store-\d{4}-\d\d-\d\d\.json$/.test(f)).sort();
       old.slice(0, Math.max(0, old.length - KEEP_DAYS)).forEach((f) => fs.unlinkSync(path.join(dir, f)));
-    } catch (e) { console.warn(`[openkapell] 메모 백업 실패 (${dir}): ${e.message}`); }
+    } catch (e) { console.warn(`[roomphony] 메모 백업 실패 (${dir}): ${e.message}`); }
   }
 }
 function newestBackup() {
@@ -101,7 +101,7 @@ function readStore() {
   try { return parseStore(text); } catch (e) {
     const b = newestBackup(); if (!b) throw new Error('메모 파일을 읽지 못했고 백업도 없습니다. data/store.json 을 확인해 주세요.');
     fs.renameSync(STORE_FILE, path.join(DATA_DIR, `store.broken-${Date.now()}.json`));
-    console.warn(`[openkapell] 메모 파일이 상해 백업으로 되살렸습니다: ${b.file}`);
+    console.warn(`[roomphony] 메모 파일이 상해 백업으로 되살렸습니다: ${b.file}`);
     writeStore(b.store); return b.store;
   }
 }
@@ -537,5 +537,5 @@ const server = http.createServer(async (req, res) => {
 backupStore(); setInterval(backupStore, 6 * 3600 * 1000).unref();
 server.requestTimeout = 60 * 60 * 1000; // 느린 연결에서도 곡 파일(5~150MB)과 악기별 소리(~1GB)를 다 받게. 기본은 5분
 server.listen(PORT, HOST, () => {
-  console.log(`[openkapell] http://${HOST}:${PORT} 에서 실행 중`);
+  console.log(`[roomphony] http://${HOST}:${PORT} 에서 실행 중`);
 });

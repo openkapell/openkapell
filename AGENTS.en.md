@@ -2,7 +2,7 @@
 
 **[한국어](AGENTS.md)**
 
-This folder is **OpenKapell**, an app for watching and hearing orchestral music seat by seat. It runs on this computer and never calls an AI. You, the AI agent, fix or make pieces when a person asks you to.
+This folder is **Roomphony**, an app for watching and hearing orchestral music seat by seat. It runs on this computer and never calls an AI. You, the AI agent, fix or make pieces when a person asks you to.
 
 **Speak to the person in the language they use.** Text you leave in the app (what you fixed, the guide to a piece) is also written in their language. The tools and the app's answers to agents are in Korean; the guides below explain the words you need.
 

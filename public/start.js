@@ -15,11 +15,11 @@ window.Start = (() => {
   // ===== 글. 화면의 언어는 <html lang> 을 따른다 =====
   const EN = document.documentElement.lang.startsWith('en'), SEASONS = ['겨울', '봄', '여름', '가을'];
   const T = EN ? {
-    name: 'OpenKapell', head: ['Haydn had Esterháza.', 'Now anyone can', 'command an orchestra', 'from home.'], light: 'Lights up', wait: 'The orchestra is waiting', play: 'Start playing', tour: 'Show me around first', two: 'Before / after conducting', all: 'All pieces', keep: 'Resume last piece', from: (t) => `Resume from ${t}`, since: (x) => `Play from ${x}`, today: 'Today’s concert',
+    name: 'Roomphony', head: ['Haydn had Esterháza.', 'Now anyone can', 'command an orchestra', 'from home.'], light: 'Lights up', wait: 'The orchestra is waiting', play: 'Start playing', tour: 'Show me around first', two: 'Before / after conducting', all: 'All pieces', keep: 'Resume last piece', from: (t) => `Resume from ${t}`, since: (x) => `Play from ${x}`, today: 'Today’s concert',
     enter: (n, m) => `Enter, ${n} piece${n > 1 ? 's' : ''}, ${m} min`, sum: (t, n, m) => `${t}, ${n} piece${n > 1 ? 's' : ''}, ${m} min`, date: (d) => d.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' }), span: (m, s) => (m ? `${m} min${s ? ` ${s} sec` : ''}` : `${s} sec`),
     season: ['Winter', 'Spring', 'Summer', 'Autumn'].map((x) => [x, 'Concert']), day: ['Today’s', 'Concert'], piano: ['Piano', 'Recital'], waltz: ['Waltz', 'Concert'], strings: ['String', 'Concert'], night: ['Music', 'at Night'], film: ['Film Music', 'Concert'], newyear: ['New Year', 'Concert'], christmas: ['Christmas', 'Concert'], one: (w) => [w, 'Concert'], born: (w) => [`${w}’s`, 'Birthday']
   } : {
-    name: '오픈카펠', head: ['하이든에겐 에스테르하지가 있었다.', '이제는 누구나 집에서', '오케스트라를 부린다.'], light: '불 켜기', wait: '악단이 기다리고 있습니다', play: '연주 시작', tour: '먼저 둘러보기', two: '지휘 전후 비교', all: '모든 곡', keep: '듣던 곡 이어 듣기', from: (t) => `${t}부터 이어 듣기`, since: (x) => `${x}부터 듣기`, today: '오늘의 연주회',
+    name: '룸포니', head: ['하이든에겐 에스테르하지가 있었다.', '이제는 누구나 집에서', '오케스트라를 부린다.'], light: '불 켜기', wait: '악단이 기다리고 있습니다', play: '연주 시작', tour: '먼저 둘러보기', two: '지휘 전후 비교', all: '모든 곡', keep: '듣던 곡 이어 듣기', from: (t) => `${t}부터 이어 듣기`, since: (x) => `${x}부터 듣기`, today: '오늘의 연주회',
     enter: (n, m) => `입장하기, ${['', '한', '두', '세'][n]} 곡 ${m}분`, sum: (t, n, m) => `${t}, ${n}곡 ${m}분`, date: (d) => `${d.getMonth() + 1}월 ${d.getDate()}일 ${'일월화수목금토'[d.getDay()]}요일`, span: (m, s) => (m ? `${m}분${s ? ` ${s}초` : ''}` : `${s}초`),
     season: SEASONS.map((x) => [x, '연주회']), day: ['오늘의', '연주회'], piano: ['피아노', '연주회'], waltz: ['왈츠', '연주회'], strings: ['현악', '연주회'], night: ['밤의', '연주회'], film: ['영화', '음악회'], newyear: ['새해', '연주회'], christmas: ['성탄', '연주회'], one: (w) => [w, '연주회'], born: (w) => [`${w}의`, '생일']
   };
