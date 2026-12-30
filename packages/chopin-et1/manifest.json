@@ -88,16 +88,16 @@
   "tables": {
    "status": "open",
    "license": "CC0-1.0",
-   "credit": "OpenKapell",
-   "source": "오픈카펠이 만듦",
+   "credit": "Roomphony",
+   "source": "룸포니가 만듦",
    "checkedAt": "2026-12-28",
    "note": "우리가 만든 목차와 표"
   },
   "story": {
    "status": "open",
    "license": "CC-BY-4.0",
-   "credit": "OpenKapell",
-   "source": "오픈카펠이 만듦",
+   "credit": "Roomphony",
+   "source": "룸포니가 만듦",
    "checkedAt": "2026-12-28",
    "note": "앱 해설과 곡 이야기"
   },
@@ -120,8 +120,8 @@
   "cover": {
    "status": "open",
    "license": "CC-BY-4.0",
-   "credit": "OpenKapell",
-   "source": "오픈카펠이 만듦",
+   "credit": "Roomphony",
+   "source": "룸포니가 만듦",
    "checkedAt": "2026-12-28",
    "note": "악보의 음표로 그린 표지"
   }

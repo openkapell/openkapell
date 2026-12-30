@@ -1,4 +1,4 @@
-// 정오의 오케스트라 — 오프라인 저장 & 자동 캐시 Service Worker (2026-12-22 나래)
+// 룸포니 — 오프라인 저장 & 자동 캐시 Service Worker (2026-12-22 나래)
 // iOS Safari <audio>의 Range(206 Partial Content) 요청을 캐시에서 직접 응답해
 // 오프라인·셀룰러 재재생 시 데이터 0 MB로 즉시 재생·탐색이 동작한다.
 

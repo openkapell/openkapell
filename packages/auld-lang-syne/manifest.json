@@ -130,24 +130,24 @@
  "rights": {
   "score": {
    "status": "open",
-   "credit": "OpenKapell",
-   "source": "오픈카펠이 만듦",
+   "credit": "Roomphony",
+   "source": "룸포니가 만듦",
    "checkedAt": "2026-12-28",
    "license": "CC-BY-4.0",
-   "note": "가락은 저작권이 없는 스코틀랜드 옛 노래. 관현악 편곡은 오픈카펠이 새로 씀"
+   "note": "가락은 저작권이 없는 스코틀랜드 옛 노래. 관현악 편곡은 룸포니가 새로 씀"
   },
   "tables": {
    "status": "open",
-   "credit": "OpenKapell",
-   "source": "오픈카펠이 만듦",
+   "credit": "Roomphony",
+   "source": "룸포니가 만듦",
    "checkedAt": "2026-12-28",
    "license": "CC0-1.0",
    "note": "우리가 만든 목차와 표"
   },
   "story": {
    "status": "open",
-   "credit": "OpenKapell",
-   "source": "오픈카펠이 만듦",
+   "credit": "Roomphony",
+   "source": "룸포니가 만듦",
    "checkedAt": "2026-12-28",
    "license": "CC-BY-4.0",
    "note": "앱 해설과 곡 이야기"
@@ -170,8 +170,8 @@
   },
   "cover": {
    "status": "open",
-   "credit": "OpenKapell",
-   "source": "오픈카펠이 만듦",
+   "credit": "Roomphony",
+   "source": "룸포니가 만듦",
    "checkedAt": "2026-12-28",
    "license": "CC-BY-4.0",
    "note": "악보의 음표로 그린 표지"

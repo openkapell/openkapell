@@ -17,6 +17,11 @@ window.Ready = (function () {
     fresh: '새 판이 나왔습니다.', reload: '새로 열기', wait: '나중에'
   };
 
+  // ===== 기기에 맞는 틀 =====
+  // 첫 그림 전에 정한다. app.js 가 읽힐 때까지 두면 폰 틀로 그렸다가 PC 틀로 통째로 옮겨 앉는다(2026-12-30: 화면 밀림 0.9). 그 뒤로는 app.js 의 applyLayout 이 맡는다
+  function shape() { var w = window.innerWidth, h = window.innerHeight; return w >= 1240 && h >= 560 ? 'pc' : w > h && w >= 640 ? 'padL' : w >= 640 ? 'padP' : 'phone'; }
+  document.body.setAttribute('data-layout', shape()); document.body.setAttribute('data-short', window.innerHeight < 500 ? '1' : '0');
+
   function make(tag, css, text) { var e = document.createElement(tag); e.style.cssText = css; if (text) e.textContent = text; return e; }
   function reload() { location.reload(); }
 
@@ -66,7 +71,7 @@ window.Ready = (function () {
 
   return {
     done: function () { opened = true; asked = Date.now(); if (wall && wall.kind !== 'old') clear(); document.addEventListener('visibilitychange', look); setInterval(look, 1800000); },
-    stop: stop, clear: clear, able: able, look: function () { asked = 0; return look(); },
+    shape: shape, stop: stop, clear: clear, able: able, look: function () { asked = 0; return look(); },
     installed: installed, where: where, canInstall: function () { return Boolean(prompt); }, install: function () { if (!prompt) return; var p = prompt; prompt = null; p.prompt(); }
   };
 })();

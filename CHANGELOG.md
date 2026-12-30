@@ -3,6 +3,20 @@
 판은 날짜로 부릅니다. 쓰고 있는 판은 앱의 **설정 → 정보**에 나옵니다.
 Versions are named by date. The version you are using is shown in the app under **Settings → About**.
 
+## 2027-01-01
+
+화면을 꺼도 다음 곡으로 이어짐 · The next piece now plays with the screen off
+
+**한국어**
+- 화면을 끄고 듣다가 곡이 끝나면 다음 곡으로 넘어가지 않고 듣던 곡의 중간으로 돌아가던 문제를 고쳤습니다. 이제 다음 곡으로 이어집니다
+- 앱을 열 때 화면이 한 번 밀리던 것을 고쳤습니다. PC와 아이패드에서 특히 컸습니다
+- 곡 파일의 만든 이 표시에 남아 있던 옛 이름을 룸포니로 바꾸었습니다
+
+**English**
+- When a piece ended with the screen off, the app could jump back to the middle of it instead of going on. It now goes on to the next piece
+- The screen no longer shifts while the app is opening. This was most visible on computers and iPads
+- The credits inside the piece files now say Roomphony instead of the old name
+
 ## 2026-12-31
 
 웹 체험판에서 좋아한 곡을 알려 줄 수 있음 · Tell us which pieces you liked, in the web trial

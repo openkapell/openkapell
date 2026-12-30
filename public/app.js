@@ -443,7 +443,7 @@ function passageIndex(L) { let k = -1; L.forEach((p, i) => { if (state.t >= p.ti
 let lastSave = 0;
 // 화면 시계. 아이폰 홈 화면 앱은 뒤로 갔다가 돌아오면 그리기 반복이나 재생 신호가 끊긴 채 남을 수 있다.
 // 그래서 (1) 재생 여부는 소리에게 직접 묻고 (2) 그리다 오류가 나도 반복은 잇고 (3) 1초쯤 멈추면 스스로 다시 움직인다.
-const beat = { id: 0, at: 0, ct: -1, ctAt: 0, bad: 0, badAt: 0, told: -1e9 };
+const beat = { id: 0, at: 0, drew: -1e9, ct: -1, ctAt: 0, bad: 0, badAt: 0, told: -1e9 };
 function healed(code, say) { // 되살린 까닭을 짧게 알린다. 같은 일이 되풀이되면 원인을 찾을 실마리가 된다
   const now = performance.now(); if (now - beat.told < 20000) return; beat.told = now; toast(say || `${tr(`멈춘 화면을 다시 움직였습니다. (${code})`, `The screen had stopped and is moving again. (${code})`)}`, 3500);
   try { const L = JSON.parse(localStorage.getItem('orchestra-heal') || '[]'); L.push([new Date().toISOString(), code]); localStorage.setItem('orchestra-heal', JSON.stringify(L.slice(-10))); } catch (e) { /* 기록 못 해도 된다 */ }
@@ -464,9 +464,17 @@ function tick(now) {
   if (jump.hush) settled();
   const was = state.t; let a = audioClock(now);
   if (state.wantSeek === null && state.mode === 'orchestra' && a < 0.4 && was > 5 && jump.tries < 3) { a = was; beat.ctAt = now; relink(was); } // 옮기라고 하지 않았는데 소리가 처음으로 돌아갔다. 듣던 자리로 되돌린다
-  if (state.wantSeek === null) { const m = state.sync ? audioToMidi(a) : a; state.t = state.parsed ? clamp(m, 0, state.parsed.durationSec) : m; } // 옮기는 중이면 화면은 갈 자리에서 기다린다
+  beat.drew = now; if (state.wantSeek === null) { const m = state.sync ? audioToMidi(a) : a; state.t = state.parsed ? clamp(m, 0, state.parsed.durationSec) : m; } // 옮기는 중이면 화면은 갈 자리에서 기다린다
   if (document.hidden && Tiny.win) Tiny.draw(); else renderFrame(false);
   if (now - lastSave > 5000) { lastSave = now; markSpot(); }
+}
+// 화면이 꺼지거나 가려지면 그리기가 멈춰 듣던 자리(state.t)도 그 순간에 굳는다. 그 자리를 믿고 끝과 오류를 다루면, 곡이 끝나도 다음 곡으로 가지 않고 화면이 꺼진 자리로 되돌아간다(2026-12-30)
+// 그래서 그리지 않는 동안에는 소리에게 물어 맞춘다
+function follow() {
+  const now = performance.now(), a = audioEl.currentTime || 0; if (now - beat.drew < 500 || held || state.wantSeek !== null || audioEl.seeking || !state.parsed || !audioEl.getAttribute('src')) return;
+  if (state.mode === 'orchestra' && a < 0.4 && state.t > 5) return; // 새로 이은 소리는 자리를 옮기기 전에 0에서 시작한다
+  if (jump.tries && now - jump.at > 8000) jump.tries = 0;
+  state.t = clamp(state.sync ? audioToMidi(a) : a, 0, state.parsed.durationSec);
 }
 function safeTick() {
   const now = performance.now(); try { tick(now); } catch (e) { // 한 장을 못 그렸다고 화면 전체가 멈추면 안 된다
@@ -1105,8 +1113,9 @@ function renderHead() {
 }
 const split = (title) => { const i = title.indexOf(' · '); return i < 0 ? [title, ''] : [title.slice(0, i), title.slice(i + 3)]; };
 let nowKey = null, cardKey = '';
+const textsLate = () => Boolean(window.Texts && !state.store.essays[state.scoreName] && !window.Texts.ready(state.scoreName)); // 해설을 받는 중. 이때나 곡을 고르기 전에 칸을 줄이면 해설이 온 뒤 다시 커져 화면이 두 번 밀린다
 function fitCard(L) { // 폰: 해설 칸 높이를 이 곡에서 가장 긴 해설에 맞춘다. 대목이 바뀌어도 무대 크기는 그대로다
-  if (state.layout !== 'phone') return; const w = $('side').clientWidth, key = `${w}|${window.innerHeight}|${L.map((p) => p.title.length + p.body.length).join()}`; if (!w || key === cardKey) return; cardKey = key;
+  if (state.layout !== 'phone' || !state.scoreName || (!L.length && textsLate())) return; const w = $('side').clientWidth, key = `${w}|${window.innerHeight}|${L.map((p) => p.title.length + p.body.length).join()}`; if (!w || key === cardKey) return; cardKey = key;
   const box = document.createElement('div'); box.className = 'panel now'; box.style.cssText = `position:absolute;visibility:hidden;left:0;top:0;width:${w}px;box-sizing:border-box`; $('side').append(box); let h = 0;
   for (const p of L) { const [x, y] = split(p.title), a = /도슨트/.test(x) && y ? y : x; box.innerHTML = `<div class="meta"><span>·</span><span class="pas-nav"><button type="button">${plIcon(PI.left)}</button></span></div><h2>${esc(a)}</h2><p>${esc(p.body)}</p>`; h = Math.max(h, box.offsetHeight); } box.remove();
   $('app').style.setProperty('--cardh', `${Math.round(clamp(h + 2, 132, Math.min(246, window.innerHeight * 0.285)))}px`);
@@ -1118,7 +1127,7 @@ function renderNow(force) { // 지금 대목 (폰은 카드 하나, 넓은 화�
   const show = state.layout === 'phone' && !state.sel, card = $('now-card'); card.hidden = !show;
   if (show) {
     const p = L[Math.max(0, k)];
-    if (!p && window.Texts && !state.store.essays[state.scoreName] && !window.Texts.ready(state.scoreName)) card.innerHTML = '<div class="panel now"><p></p></div>'; // 해설을 받는 중
+    if (!p && textsLate()) card.innerHTML = '<div class="panel now"><p></p></div>'; // 해설을 받는 중
     else if (!p) card.innerHTML = `<div class="panel now"><p>${tr('이 곡에는 해설이 없습니다. 아래 해설을 눌러 직접 적어 보세요.', 'There is no guide for this piece yet. Press Guide below to write your own.')}</p></div>`;
     else { const [x, y] = split(p.title), [a, b] = /도슨트/.test(x) && y ? [y, x] : [x, y]; card.innerHTML = `<div class="panel now" aria-live="off"><div class="meta"><span>${esc(touched ? `${tr(`바꾼 곳 · ${touched}`, `Changes · ${touched}`)}` : b)}</span><span class="num">${mm(p.time)} · ${Math.max(0, k) + 1}/${L.length}</span><span class="pas-nav"><button type="button" data-act="pas-prev" aria-label="${tr('앞 대목', 'Previous passage')}">${plIcon(PI.left)}</button><button type="button" data-act="pas-next" aria-label="${tr('다음 대목', 'Next passage')}">${plIcon(PI.right)}</button></span></div>${window.Here && window.Here.can() ? `<div class="hw"><h2>${esc(a)}</h2><button class="here-go" type="button" data-act="here">${tr('여기 바꾸기', 'Change this part')}</button></div>` : `<h2>${esc(a)}</h2>`}<p>${esc(p.body)}</p></div>`; }
   }
@@ -1377,13 +1386,7 @@ function closeSheet(id) { const s = $(id); if (s.hidden) return; s.hidden = true
 function closeTop() { if (window.Ask && window.Ask.on) { window.Ask.close(); return true; } if (window.Marks && window.Marks.on) { window.Marks.close(); return true; } const s = ['sheet-menu', 'sheet-inst', 'sheet-notes', 'sheet-lib'].find((x) => !$(x).hidden); if (s) closeSheet(s); return Boolean(s); }
 
 // ===== 화면 크기에 맞춘 배치 =====
-function layoutNow() {
-  const w = window.innerWidth, h = window.innerHeight;
-  if (w >= 1240 && h >= 560) return 'pc';
-  if (w > h && w >= 640) return 'padL';
-  if (w >= 640) return 'padP';
-  return 'phone';
-}
+const layoutNow = () => (window.Ready ? window.Ready.shape() : 'phone'); // 나누는 자리는 ready.js 한곳에만 둔다
 function applyFlow() { // 원형 보기는 악보 자리를 넓히고 무대를 줄인다
   const c = isRing(), box = $('ring-seg'); document.body.dataset.flow = c ? 'circle' : state.streamStyle === 'fall' || isJacket() ? 'fall' : 'line'; document.body.dataset.fstage = stageOn() ? '1' : '0'; box.hidden = !c; document.body.dataset.jacket = isJacket() ? '1' : '0';
   $('scene-seg').hidden = state.streamStyle !== 'fall' || spec.on || Boolean(window.Seats && window.Seats.on);
@@ -1490,6 +1493,7 @@ function bind() {
   window.addEventListener('dragleave', (e) => { if (!e.relatedTarget) $('drop').hidden = true; });
   window.addEventListener('drop', (e) => { e.preventDefault(); $('drop').hidden = true; const L = e.dataTransfer ? [...e.dataTransfer.files] : []; if (L.length) (/\.midi?$/i.test(L[0].name) ? uploadMidi(L[0]) : PKG.take(L)); });
   $('f-pkg').addEventListener('change', (e) => { const L = [...e.target.files]; e.target.value = ''; PKG.take(L); });
+  ['timeupdate', 'pause', 'ended', 'error'].forEach((n) => audioEl.addEventListener(n, follow)); // 아래의 끝과 오류보다 먼저 듣는다
   audioEl.addEventListener('play', () => { if (getting()) return; state.playing = true; renderPlay(); trackStarted(); kick(); });
   audioEl.addEventListener('pause', () => { if (getting()) return; state.playing = false; renderPlay(); markSpot(); });
   audioEl.addEventListener('waiting', () => { link.stall = performance.now(); });

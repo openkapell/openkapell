@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""정오의 오케스트라 원샷 음향·파트 진단 도구 (100% 읽기 전용 · 쓰기 없음).
+"""룸포니 원샷 음향·파트 진단 도구 (100% 읽기 전용 · 쓰기 없음).
 
 에이전트가 Bash 명령을 수십 번 쪼개거나 스펙트럼 PNG를 20~30장 열기 전에,
 단 1회 호출로 품질 검사에 필요한 핵심 숫자를 한 화면에 요약해 의심 구간만 좁힌다.
@@ -379,7 +379,7 @@ def print_report(res):
 
 
 def main():
-    ap = argparse.ArgumentParser(description='정오의 오케스트라 원샷 음향·파트 진단 (읽기 전용)')
+    ap = argparse.ArgumentParser(description='룸포니 원샷 음향·파트 진단 (읽기 전용)')
     ap.add_argument('target', help='완성 음원 파일(mp3/wav/flac) 또는 파트별 WAV/FLAC 폴더')
     ap.add_argument('--midi', help='대조할 MIDI 경로(미지정 시 synth-<slug>에서 자동 탐색)')
     ap.add_argument('--at', default='', help='총주 계단 검사 시각(초, 쉼표 구분 예: 120.5,310.0)')
