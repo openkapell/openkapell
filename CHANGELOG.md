@@ -3,6 +3,20 @@
 판은 날짜로 부릅니다. 쓰고 있는 판은 앱의 **설정 → 정보**에 나옵니다.
 Versions are named by date. The version you are using is shown in the app under **Settings → About**.
 
+## 2026-12-31
+
+웹 체험판에서 좋아한 곡을 알려 줄 수 있음 · Tell us which pieces you liked, in the web trial
+
+**한국어**
+- 웹 체험판에서 하트를 처음 누르면, 좋아한 곡을 룸포니에 알려 줄지 한 번 묻습니다. 원할 때만 알리고, 설정에서 언제든 바꿀 수 있습니다
+- 날마다 곡별로 누른 수와 뺀 수만 저장하고, 누가 눌렀는지는 저장하지 않습니다. 다음에 어떤 곡을 넣을지 고를 때 봅니다
+- 설치하는 앱은 묻지도 보내지도 않습니다
+
+**English**
+- The first time you tap a heart in the web trial, it asks once whether to tell Roomphony which pieces you like. It is up to you, and you can change it in Settings at any time
+- Only the daily number of hearts for each piece is stored, never who gave them. It helps us choose which pieces to add next
+- The app you install never asks and never sends anything
+
 ## 2026-12-30
 
 이름을 Roomphony(룸포니)로 바꾸고, 귀 뜨기와 국악기 도감을 더함 · A new name, an ear quiz and Korean instruments

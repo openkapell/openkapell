@@ -1046,3 +1046,8 @@ body.full #fresh,body.tiny #fresh{display:none}
 body:not([data-layout=phone]) .ear .ask h1,body:not([data-layout=phone]) .ear .res h1{font-size:32px;line-height:42px}body:not([data-layout=phone]) .ear .quiz{gap:20px}body:not([data-layout=phone]) .ear .how{font-size:18px;line-height:30px}
 body[data-layout=pc] .ear .res{grid-template-columns:minmax(0,1fr) 380px;align-items:start}body[data-layout=pc] .ear .efoot{display:grid;grid-template-columns:minmax(0,1fr) 420px;gap:28px;align-items:end}
 body[data-short="1"] .ear .quiz{gap:8px}body[data-short="1"] .ear .est{min-height:120px}
+/* 좋아한 곡 알리기: 처음 하트를 누를 때 한 번 묻는 창(체험판). 두 단추의 크기와 색을 같게 두어 어느 쪽으로도 밀지 않는다 */
+.hq{display:flex;flex-direction:column;gap:14px}.hq h2{color:var(--ink);font-size:22px;line-height:31px;text-wrap:balance;word-break:keep-all}.hq p{word-break:keep-all}
+.hq .hq-ok{display:flex;align-items:center;gap:8px;font-size:14px;line-height:20px;color:var(--gold-2)}.hq-ok svg{flex:none;width:20px;height:20px;fill:var(--gold);stroke:var(--gold)}
+.hq dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:0;padding:14px 16px;border-radius:12px;background:var(--bg);font-size:15px;line-height:23px}.hq dt{color:var(--mut)}.hq dd{margin:0;color:var(--ink2);word-break:keep-all;text-wrap:balance}
+.hq-b{display:grid;grid-template-columns:1fr 1fr;gap:8px}.hq-b .btn{min-height:50px;font-size:16px;font-weight:600}.hq .hq-s{font-size:13.5px;line-height:21px;color:var(--mut);text-wrap:balance}

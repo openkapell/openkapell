@@ -2,7 +2,7 @@
 
 ## 한국어
 
-**룸포니는 무엇을 듣는지 모으거나 보내지 않습니다.** 계정이 없고, 광고도 없습니다. 내 컴퓨터에 설치한 앱에는 방문을 세는 도구가 없고, 웹 체험판은 방문 수만 셉니다. 화면은 제 주소 말고 다른 곳으로 글을 보내지 못하게 막아 두었습니다.
+**룸포니는 들은 곡의 기록을 모으거나 보내지 않습니다.** 계정이 없고, 광고도 없습니다. 내 컴퓨터에 설치한 앱은 아무것도 세거나 보내지 않습니다. 웹 체험판은 방문 수를 세고, 알리기로 한 분이 하트를 누른 곡의 개수를 셉니다. 화면은 제 주소 말고 다른 곳으로 글을 보내지 못하게 막아 두었습니다.
 
 ### 내 컴퓨터에 설치했을 때
 | 무엇 | 어디에 남나 |
@@ -21,6 +21,7 @@
 
 ### 웹 체험판
 - 메모, 즐겨찾기, 목록, 연 곡 파일, 저장한 곡, 설정은 모두 지금 쓰는 브라우저 안에만 있습니다. **설정 → 내 기록 → 모두 지우기**로 지웁니다.
+- **좋아한 곡 알리기**는 켠 분만 해당합니다. 처음 하트를 누를 때 한 번 묻고, 답하지 않으면 꺼져 있습니다. 켜면 그때 누른 하트부터 곡의 이름을 룸포니에 보내고, 하트를 빼면 뺐다고 보냅니다. 받는 쪽에는 곡마다 날마다 누른 수와 뺀 수만 저장합니다. 접속 주소, 기기 정보, 누가 눌렀는지 알아볼 번호는 저장하지 않습니다. 한 곳에서 거듭 보내는 것을 막으려고 접속 주소를 메모리에서 잠깐 견주기만 합니다. 전에 누른 하트, 메모, 내가 연 곡 파일의 이름은 보내지 않습니다. 어떤 곡을 더하고 다듬을지 고르는 데 씁니다. **설정 → 내 기록 → 좋아한 곡 알리기**에서 언제든 끕니다. 이미 센 개수는 누구 것인지 알 수 없어 따로 찾아 지울 수 없습니다.
 - 화면과 소리는 Cloudflare에서 받습니다. 다른 웹 페이지와 마찬가지로 Cloudflare는 접속 주소(IP)와 어떤 파일을 받았는지를 볼 수 있습니다. 저는 이름이나 메모를 받지 않습니다.
 - 방문 수를 세려고 Cloudflare Web Analytics를 씁니다. `roomphony.app`에서 화면을 내보낼 때 Cloudflare가 넣습니다. 연 페이지, 들어온 곳, 나라, 기기와 브라우저 종류, 화면이 뜨는 속도를 봅니다. 속도를 재느라 처음 보인 가장 큰 그림(곡 표지일 수 있습니다)과 늦게 반응한 단추의 자리도 들어갑니다. 쿠키는 쓰지 않고, 들은 곡의 기록과 메모는 들어가지 않습니다.
 
@@ -32,7 +33,7 @@
 
 ## English
 
-**Roomphony does not collect or send what you listen to.** There are no accounts and no ads. The app installed on your computer has no visit counter, and the web trial only counts visits. The app's pages are blocked from sending data to any address but their own.
+**Roomphony does not collect or send your listening history.** There are no accounts and no ads. The app installed on your computer counts and sends nothing. The web trial counts visits, and counts hearts from people who chose to share them. The app's pages are blocked from sending data to any address but their own.
 
 ### Installed on your computer
 | What | Where it stays |
@@ -51,6 +52,7 @@
 
 ### Web trial
 - Memos, favorites, lists, piece files you opened, saved pieces and settings all stay inside the browser you are using. Remove them with **Settings → My records → Delete everything**.
+- **Share your hearts** applies only if you turn it on. The trial asks once, the first time you give a piece a heart, and it stays off if you do not answer. Once it is on, the name of the piece is sent to Roomphony each time you give a heart, starting with that first one, and so is taking a heart back. Only the daily number of hearts given and taken back is stored for each piece. Your address, device details and anything that could identify you are not stored. To stop repeated sending from one place, the address is compared briefly in memory and never written down. Earlier hearts, memos and the names of piece files you opened are never sent. The counts help choose which pieces to add and improve. Turn it off at any time in **Settings → My records → Share your hearts**. Hearts already counted cannot be found and removed one by one, because nothing shows whose they were.
 - The app and its sound come from Cloudflare. As with any website, Cloudflare can see the address you connect from (IP) and which files you fetched. I do not receive your name or memos.
 - Visits are counted with Cloudflare Web Analytics, which Cloudflare adds when it serves the app from `roomphony.app`. It shows the page opened, where the visit came from, the country, the type of device and browser, and how fast the page loaded. To measure speed it also notes the largest picture first shown (which can be a cover) and the place of a button that was slow to respond. It uses no cookies, and your listening history and memos are never part of it.
 

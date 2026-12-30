@@ -60,7 +60,8 @@ function moveIn(id, key, d) {
   const want = [...l]; want[i] = other; want[i + d] = key; // 다른 기기에서 더한 곡은 뒤에 남긴다
   changeList(id, (x) => ({ ...x, l: [...want.filter((k) => x.l.includes(k)), ...x.l.filter((k) => !want.includes(k))] }));
 }
-function like(key) { const on = !isFav(key); if (on) putIn('fav', key); else takeOut('fav', [key]); toast(on ? tr('즐겨찾기에 넣었습니다.', 'Added to favorites.') : tr('즐겨찾기에서 뺐습니다.', 'Removed from favorites.'), 1800); afterList(); }
+function like(key) { const on = !isFav(key); if (on) putIn('fav', key); else takeOut('fav', [key]); toast(on ? tr('즐겨찾기에 넣었습니다.', 'Added to favorites.') : tr('즐겨찾기에서 뺐습니다.', 'Removed from favorites.'), 1800); afterList(); hearted('fav', key, on); }
+function hearted(id, key, on) { if (id === 'fav' && window.Trial && window.Trial.heart) window.Trial.heart.press(key, on); } // 체험판에서 '좋아한 곡 알리기'를 켠 때만 센다(trial.js)
 function afterList() { renderLibrary(); renderPlayer(); }
 
 // ===== 삭제와 되살리기 =====
@@ -270,9 +271,9 @@ const playerActions = {
   repeat: () => { pl.rep = (pl.rep + 1) % 3; renderPlayer(); qChanged(); toast([tr('반복을 껐습니다.', 'Repeat is off.'), tr('목록 전체를 반복합니다.', 'Repeating the whole list.'), tr('이 곡만 반복합니다.', 'Repeating this piece.')][pl.rep], 1800); },
   'like-now': () => like(curKey()), like: (v) => like(v), 'track-menu': (v, el) => { $('sheet-menu').dataset.from = el.closest('.trk') ? 'list' : ''; trackMenu(v); },
   'ask-remove': removeSheet, remove: (v, el) => removeTracks(v, el.dataset.all === '1'), pgone: () => goLib({ view: 'pgone' }), restore: (v) => { const t = goneInfo(v); takeOut('gone', [v]); toast(`${tr(`${t ? t.p.short : tr('곡', 'Piece')} · 되살렸습니다.`, `${t ? t.p.short : tr('곡', 'Piece')} · Brought back.`)}`, 1800); afterList(); },
-  'menu-out': (v) => { closeSheet('sheet-menu'); takeOut(state.lib.pl, [v]); toast(tr('목록에서 뺐습니다.', 'Removed from the list.'), 1800); afterList(); }, 'rec-clear': (v, el) => { if (!sure(el, tr('모두 비우기', 'Clear all'))) return; takeOut('rec', listOf('rec').l); pl.edit = false; renderLibrary(); },
+  'menu-out': (v) => { closeSheet('sheet-menu'); takeOut(state.lib.pl, [v]); toast(tr('목록에서 뺐습니다.', 'Removed from the list.'), 1800); afterList(); hearted(state.lib.pl, v, false); }, 'rec-clear': (v, el) => { if (!sure(el, tr('모두 비우기', 'Clear all'))) return; takeOut('rec', listOf('rec').l); pl.edit = false; renderLibrary(); },
   plist: (v) => { pl.edit = false; goLib({ view: 'plist', pl: v }); }, 'plist-play': (v) => playList(v), 'plist-inorder': (v) => playList(v, null, false), 'plist-mix': (v) => playList(v, null, true), 'plist-track': (v) => playList(state.lib.pl, v),
-  'plist-edit': () => { pl.edit = !pl.edit; renderLibrary(); }, 'plist-up': (v) => { moveIn(state.lib.pl, v, -1); renderLibrary(); }, 'plist-down': (v) => { moveIn(state.lib.pl, v, 1); renderLibrary(); }, 'plist-out': (v) => { takeOut(state.lib.pl, [v]); renderLibrary(); }, 'plist-add': () => goLib({ view: 'padd' }),
+  'plist-edit': () => { pl.edit = !pl.edit; renderLibrary(); }, 'plist-up': (v) => { moveIn(state.lib.pl, v, -1); renderLibrary(); }, 'plist-down': (v) => { moveIn(state.lib.pl, v, 1); renderLibrary(); }, 'plist-out': (v) => { takeOut(state.lib.pl, [v]); renderLibrary(); hearted(state.lib.pl, v, false); }, 'plist-add': () => goLib({ view: 'padd' }),
   padd: (v) => { const x = listOf(state.lib.pl), p = pieceOf(v.split('|')[0]), had = x.l.filter((k) => p.files.some(([f]) => f === k.split('|')[0])); if (had.length) takeOut(x.id, had); else putIn(x.id, v); renderLibrary(); },
   'list-new': (v, el) => nameSheet('', el.dataset.k || ''), 'list-rename': (v) => nameSheet(v), 'list-save': (v, el) => saveName(v, el.dataset.k),
   'list-del': (v, el) => { if (!sure(el, tr('목록 지우기', 'Delete list'))) return; changeList(v, () => null); if (pl.from === v) { pl.from = 'all'; savePl(); } goLib({ view: 'lists' }); },
