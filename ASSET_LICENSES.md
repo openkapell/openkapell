@@ -141,6 +141,14 @@ We kept the notes of the scores and turned them into performances; Roomphony dec
 | 악보 · Score | Keith OHara | Public Domain | [mutopiaproject.org](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1778) | Mutopia 1778. 악보의 음을 연주로 바꿈(빠르기, 세기, 호흡은 우리가 정함). 잘못 적힌 것으로 보이는 음 셋을 고침<br>Mutopia 1778. The notes were turned into a performance (we decided tempo, dynamics and breathing). Three notes that appeared to be misprints were corrected |
 | 소리 · Sound<br>마루 · Maru | Alexander Holm | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [freepats.zenvoid.org](https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html) | Salamander Grand Piano V3. 음마다 뽑아 연주로 엮음.<br>Salamander Grand Piano V3. Taken note by note and joined into a performance. |
 
+### 능게 · Neungge
+`packages/neungge/`
+
+| 무엇 · What | 만든 이 · By | 조건 · License | 온 곳 · Source | 고친 것 · Changes |
+|---|---|---|---|---|
+| 악보 · Score | Roomphony | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Roomphony | 가락은 저작권이 없는 전통 가락. 태평소의 음은 녹음에서 재어 적었고, 밴드 편곡은 룸포니가 새로 씀<br>The tune is traditional and in the public domain. The taepyeongso notes were measured from the recording, and the band arrangement was newly written by Roomphony |
+| 소리 · Sound | National Gugak Center (recorded phrases: taepyeongso, janggu) · National Gugak Center (single strokes: big drums) · EG-IPT (Fiorini, Brochec, Borg, Pasini) · METAL-GTX (Unreal Instruments) · Tim R JCM2000 (Neural Amp Modeler) · MuseSounds (Muse Group) | [공공누리 제1유형 · KOGL Type 1](https://www.kogl.or.kr/info/licenseType1.do), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), **[감상 전용 · Listening only](#listening-only)** | [sounds.musescore.org](https://sounds.musescore.org/)<br>[gugak.go.kr](https://www.gugak.go.kr/digitaleum/front/phrase/list.do)<br>[gugak.go.kr](https://www.gugak.go.kr/digitaleum/front/monotone/list.do)<br>[doi.org](https://doi.org/10.5281/zenodo.15205644)<br>[unreal-instruments.wixsite.com](https://unreal-instruments.wixsite.com/unreal-instruments) | 완성된 연주를 듣기만 할 수 있습니다. 악기별 소리는 싣지 않습니다. 태평소는 녹음한 대로 쓰고, 장구는 빠르기를 맞추고, 큰 북은 낱소리를 새 장단으로 놓음. 기타 스피커와 방의 울림은 EG-IPT 녹음에서 재어 씀<br>You can only listen to the finished performance. Single-instrument sounds are not included. The taepyeongso is used as recorded, the janggu was adjusted in speed, and the big drums were placed stroke by stroke in new patterns. The guitar speaker and room were measured from the EG-IPT recordings |
+
 <a id="listening-only"></a>
 ## 감상 전용 · Listening only
 

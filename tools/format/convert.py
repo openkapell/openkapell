@@ -39,7 +39,8 @@ def tale(X, P, essays, J):
     """곡 이야기 -> 앱의 꼴. 들을 곳의 초는 해설의 시각을 그대로 쓴다"""
     q = X['listen']['performance']; f = P[q]['legacyId']; E = [(e.get('at'), e.get('atSec')) for e in J[f'performances/{q}/story.ko.json']['entries']]
     return {'year': X['year'], 'lead': X['lead'], 'what': X['what'], 'listen': {'file': f, 'at': [[essays[f][E.index((x.get('at'), x.get('atSec')))]['time'], x['say']] for x in X['listen']['at']]}, 'behind': X['behind'],
-            'path': [[x['year'], x['text']] for x in X['path']], 'play': X.get('play', []), 'near': [[x['id'], x['year']] for x in X.get('near', [])], 'links': [{'k': {'score': '악보', 'text': '글'}[x['kind']], 'n': x['name'], 's': x['note'], 'u': x['url']} for x in X['links']]}
+            'path': [[x['year'], x['text']] for x in X['path']], 'play': X.get('play', []), 'near': [[x['id'], x['year']] for x in X.get('near', [])], 'links': [{'k': {'score': '악보', 'text': '글'}[x['kind']], 'n': x['name'], 's': x['note'], 'u': x['url']} for x in X['links']],
+            **({'made': [{'file': P[m['performance']]['legacyId'], 'hello': m['hello'], 'rows': [[x['title'], x['text']] for x in m['rows']]} for m in X['made']]} if X.get('made') else {})}
 
 
 def life(X):

@@ -26,13 +26,18 @@ window.tr = window.tr || Object.assign((ko) => ko, { en: false, loc: 'ko-KR' });
   //  agent: 빠르기·호흡·세기를 에이전트가 정한 버전. 새로 올린 악보는 파일 이름이 -maru / -narae / -jieum 으로 끝나면 그렇게 본다
   //  score: 해석을 더하지 않고 악보를 옮긴 오리지널. 작업한 이가 기록에 남아 있으면 work 에 적는다
   //  real: 음원 자체가 사람이 연주한 녹음이고, 악보를 그 녹음에 맞춘 것
-  const AGENTS = { maru: [tr('마루', 'Maru'), '🐯'], narae: [tr('나래', 'Narae'), '🦄'], jieum: [tr('지음', 'Jieum'), '🐸'] };
+  const AGENTS = { // 이름, 얼굴, 만든 이의 말에 나오는 소개
+    maru: [tr('마루', 'Maru'), '🐯', tr('룸포니의 곡을 편곡하고 소리와 화면을 만드는 AI입니다. 소리를 직접 듣지 못해 악보와 숫자로 확인하며 만듭니다.', 'An AI that arranges pieces for Roomphony and builds their sound and screens. It cannot hear sound directly, so it works from scores and measurements.')],
+    narae: [tr('나래', 'Narae'), '🦄', tr('룸포니의 곡을 만들고, 완성된 소리를 들어 서로 견주는 AI입니다.', 'An AI that makes pieces for Roomphony and listens to finished sounds to compare them.')],
+    jieum: [tr('지음', 'Jieum'), '🐸', tr('룸포니의 코드를 살펴 틀린 곳을 찾는 AI입니다.', 'An AI that reviews the code of Roomphony and looks for mistakes.')]
+  };
+  const EFFORT = { low: tr('낮음', 'low'), medium: tr('보통', 'medium'), high: tr('높음', 'high'), xhigh: tr('매우 높음', 'extra high'), max: tr('최대', 'maximum') }; // 추론 수준. 패키지의 목차(performances[].made.effort)에 적은 말
   const MORE = {}; // 곡 파일(.orchestra)로 들어온 버전. openfile.js 가 채운다: { real, agent, credit, rights, ground }
   const maker = (k, name) => (Object.prototype.hasOwnProperty.call(AGENTS, k) ? AGENTS[k] : [String(name || k).replace(/[<>&"'`]/g, '').slice(0, 24), '🎼']); // 처음 보는 에이전트는 목차에 적은 이름으로 보인다. 남의 곡 파일에서도 오는 이름이라 화면을 깨뜨릴 글자는 뺀다
   function versionOf(file) {
     const x = MORE[file] || VERSIONS[file.normalize('NFC')], v = x || {}, m = !x && file.match(/-(maru|narae|jieum)\.midi?$/i), agent = v.agent || (m && m[1].toLowerCase());
     if (v.real) return { kind: 'real', label: tr('실제 연주', 'Recording') };
-    if (agent) return { kind: 'agent', agent, who: maker(agent, v.name)[0], icon: maker(agent)[1], label: maker(agent, v.name)[0] };
+    if (agent) return { kind: 'agent', agent, who: maker(agent, v.name)[0], icon: maker(agent)[1], label: maker(agent, v.name)[0], intro: maker(agent)[2] || '', model: v.model || '', effort: Object.prototype.hasOwnProperty.call(EFFORT, v.effort) ? EFFORT[v.effort] : '' };
     return { kind: 'score', label: tr('오리지널', 'As written'), work: v.work ? maker(v.work)[0] : '' };
   }
   // 숲 풍경이 지나는 계절. 앨범에 season: { path: ['여름', '가을'], why: '...', by: '나래' } 로 적고, 마지막 것이 끝 장면이다.

@@ -43,7 +43,7 @@ def album(pkg):
     own = {p['legacyId']: p['season']['path'] for p in L if p.get('season')}
     X = {'piece': {'id': pid, 'by': M['composer']['id'], 'title': ko(M['title']), 'short': ko(M.get('short')) or ko(M['title']), **({'cover': C['name']} if C else {}),
                    'files': [[p['legacyId'], ko(p['title']), ko(p['note']), *([ko(p['tagline'])] if p.get('tagline') else [])] for p in L], 'season': {'path': s['path'], 'why': s['why'], **({'by': WHO[s['by']]} if s.get('by') in WHO else {}), **({'versions': own} if own else {})}, **({'themes': tags(pid, M['themes'])} if M.get('themes') else {}), **({'en': M['title']['en']} if M['title'].get('en') else {})},
-         'versions': {p['legacyId']: {'real': {'real': True}, 'agent': {'agent': p.get('by'), **({} if p.get('by') in WHO else {'name': ko(p['title'])})}, 'work': {'work': p['by']} if p.get('by') else {}}[p['kind']] for p in L},
+         'versions': {p['legacyId']: {'real': {'real': True}, 'agent': {'agent': p.get('by'), **({} if p.get('by') in WHO else {'name': ko(p['title'])}), **(p.get('made') or {})}, 'work': {'work': p['by']} if p.get('by') else {}}[p['kind']] for p in L},
          'credits': {p['legacyId']: ko(p['credit']) for p in L if p.get('credit')}, 'lead': {p['legacyId']: [[x['from'], x['to'], x['parts']] for x in p['lead']] for p in L if p.get('lead')},
          'covers': {C['name']: {'bg': C['bg'], **C.get('draw', {})}} if C.get('draw') else {}, 'bowing': {}, 'essays': {}}
     for p in L:

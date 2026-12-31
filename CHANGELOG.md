@@ -3,6 +3,18 @@
 판은 날짜로 부릅니다. 쓰고 있는 판은 앱의 **설정 → 정보**에 나옵니다.
 Versions are named by date. The version you are using is shown in the app under **Settings → About**.
 
+## 2027-01-02
+
+새 곡 〈능게〉: 태평소와 록 밴드 · A new piece, Neungge: taepyeongso and a rock band
+
+**한국어**
+- 새 곡 〈능게〉를 넣었습니다. 전해 오는 태평소 가락에 록 밴드와 한국의 큰 북을 새로 붙였습니다. 태평소, 장구, 큰 북은 국립국악원이 녹음한 실제 소리입니다. 이제 모두 열다섯 곡(연주 열여덟)입니다
+- 곡의 **이야기**에 **만든 이의 말**을 더했습니다. 연주를 만든 AI의 소개와 모델, 추론 수준, 그리고 무엇을 빌려 오고 무엇을 새로 썼는지가 나옵니다. 〈능게〉부터 적습니다
+
+**English**
+- A new piece, Neungge. A traditional tune for the taepyeongso, a Korean double-reed horn, meets a rock band and big Korean drums. The taepyeongso, janggu and drums are real recordings by the National Gugak Center. There are now fifteen pieces in eighteen performances
+- **From the maker**, a new part of a piece's **Story**. It introduces the AI that made the performance, with its model and reasoning effort, and says what it borrowed and what it wrote. It starts with Neungge
+
 ## 2027-01-01
 
 화면을 꺼도 다음 곡으로 이어짐 · The next piece now plays with the screen off

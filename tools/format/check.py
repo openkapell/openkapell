@@ -156,6 +156,7 @@ def tier(rights, have, link, err):
         if not safe(f): err(where, f'패키지 밖을 가리키거나 잘못된 경로: {f!r}'); return False
         if key is None: err(where, f'권리 칸이 없음: {f}')
         elif key not in rights: err(where, f'rights 에 없는 권리 칸 {key!r}: {f}')
+        elif link.get(f, key) != key: err(where, f'한 파일에 권리 칸이 둘임({link[f]!r}, {key!r}): {f}')   # 나중 것이 앞의 것을 덮으면 비공개 소리가 공개로 읽힌다
         else: link[f] = key
         if f not in have: err(where, f'파일이 없음: {f}'); return False
         return True
@@ -201,6 +202,20 @@ def misfit(X, score, S):
     return bad
 
 
+def kin(root, M, names, err):
+    """작곡가 글과 초상의 자리 {'ko.json': 경로, 'webp': 경로, …}. 있는 것만 담는다. 패키지 밖(people/)이라 scan 이 보지 않으므로 여기서 본다.
+    작곡가 id 가 이상하거나, people 이나 그 안의 볼 파일이 링크 같은 것이면 None. 이름의 목록을 읽지 않고 실제로 열 경로를 하나씩 본다(대소문자를 가리지 않는 디스크에서도 같은 파일을 본다)"""
+    C, home, out = M.get('composer'), os.path.join(os.path.dirname(os.path.dirname(root)), 'people'), {}; cid = C.get('id') if isinstance(C, dict) else None
+    if not (isinstance(cid, str) and ID.fullmatch(cid)): err('manifest.json', f'작곡가 id(composer.id)는 [a-z0-9-]+ 로 꼭 적는다: {cid!r:.60}'); return None
+    for e in [None, 'ko.json', 'en.json', 'webp'] + [f[6:] for f in names if isinstance(f, str) and ABOUT.fullmatch(f) and f not in ('about.ko.json', 'about.en.json')]:
+        p = f'{home}/{cid}.{e}' if e else home
+        try: m = os.lstat(p).st_mode
+        except FileNotFoundError: continue
+        if not (stat.S_ISREG(m) if e else stat.S_ISDIR(m)): err(f'people/{cid}.{e}' if e else 'people', '작곡가 글과 초상은 보통 폴더와 보통 파일로만 둔다(링크는 쓸 수 없음)'); return None
+        if e: out[e] = p
+    return out
+
+
 def check(root):
     """(문제 목록, 알림 목록, 권리 대장, 읽은 자료) 를 돌려준다"""
     root = os.path.abspath(root); bad, say, ledger, J = [], [], [], {}
@@ -228,21 +243,23 @@ def check(root):
         elif tie('manifest.about', f, 'story') and f in J: about(f, J[f], M, J, err)
     for f in files:
         if ABOUT.fullmatch(f) and f not in names: err(f, '목차의 about 에 없는 파일')
-    who = os.path.join(os.path.dirname(os.path.dirname(root)), 'people', f'{(M.get("composer") or {}).get("id")}.ko.json')
-    other = [f'{who[:-8]}.{ABOUT.fullmatch(f).group(1)}.json' for f in names if isinstance(f, str) and ABOUT.fullmatch(f) and f != 'about.ko.json']   # 다른 언어의 작곡가 글. 있으면 같은 눈으로 본다
-    for w in [x for x in other if os.path.isfile(x)]:
+    life = kin(root, M, names, err)                                       # 작곡가 글은 패키지 밖에 있다. 이상하면 None 이고, 그때는 하나도 열지 않는다
+    for e in sorted(set(life or {}) - {'ko.json', 'webp'}):                # 다른 언어의 작곡가 글. 곡 이야기에 그 언어가 있으면 같은 눈으로 본다
+        w = f'people/{os.path.basename(life[e])}'
+        if f'about.{e}' not in names: continue
         try:
-            X = load(w); person(f'people/{os.path.basename(w)}', X, M['composer']['id'], err)
-            if X.get('lang') != w.rsplit('.', 2)[1]: err(f'people/{os.path.basename(w)}', f'lang 이 파일 이름과 다름: {X.get("lang")!r}')
-        except (ValueError, RecursionError, AttributeError) as e: err(f'people/{os.path.basename(w)}', f'읽지 못함: {e}')
-    if names and not os.path.isfile(who): say.append(f'작곡가 글이 없음: people/{os.path.basename(who)}')
-    elif names:
+            X = load(life[e]); person(w, X, M['composer']['id'], err)
+            if X.get('lang') != e[:-5]: err(w, f'lang 이 파일 이름과 다름: {X.get("lang")!r}')
+        except (ValueError, RecursionError, AttributeError) as x: err(w, f'읽지 못함: {x}')
+    if life is not None and names and 'ko.json' not in life: say.append(f'작곡가 글이 없음: people/{M["composer"]["id"]}.ko.json')
+    elif life and names:
+        w = f'people/{M["composer"]["id"]}'
         try:
-            X = load(who); person(f'people/{os.path.basename(who)}', X, M['composer']['id'], err); pic = f'{os.path.dirname(who)}/{M["composer"]["id"]}.webp'
-            if X.get('face') and not os.path.isfile(pic): say.append(f'초상 그림이 없음: people/{os.path.basename(pic)}')
+            X = load(life['ko.json']); person(f'{w}.ko.json', X, M['composer']['id'], err)
+            if X.get('face') and 'webp' not in life: say.append(f'초상 그림이 없음: {w}.webp')
             elif X.get('face'):
-                with open(pic, 'rb') as g: HEAD['.webp'](g.read(64)) or err(f'people/{os.path.basename(pic)}', '확장자와 실제 내용이 다름')
-        except (ValueError, RecursionError, AttributeError) as e: err(f'people/{os.path.basename(who)}', f'읽지 못함: {e}')
+                with open(life['webp'], 'rb') as g: HEAD['.webp'](g.read(64)) or err(f'{w}.webp', '확장자와 실제 내용이 다름')
+        except (ValueError, RecursionError, AttributeError) as x: err(f'{w}.ko.json', f'읽지 못함: {x}')
     if score is not None and (score.get('id') != S.get('id') or score.get('bars') != S.get('bars')): err('score.json', '목차의 score 와 id 나 마디 수가 다름')
     P = M.get('performances') or []; ids = [p.get('id') for p in P]
     if not P: err('manifest.json', '공연이 없음')
@@ -256,7 +273,7 @@ def check(root):
                 for x in load(q).get('performances', []): owner[unicodedata.normalize('NFC', str(x.get('legacyId')))] = n
             except (ValueError, AttributeError): say.append(f'이웃 패키지 {n} 의 목차를 읽지 못해 legacyId 를 견주지 못함')
     for p in P:
-        l = p.get('legacyId')
+        model(p, err); l = p.get('legacyId')
         if l is None: continue
         if not isinstance(l, str) or not LEGACY.fullmatch(l): err(f'공연 {p.get("id")}', f'legacyId 가 .mid 이름이 아님: {l!r}'); continue
         l = unicodedata.normalize('NFC', l)
@@ -317,6 +334,36 @@ def links(f, L, err):
         if not isinstance(x, dict) or not x.get('name') or not re.fullmatch(r'https://[^\s<>"]+', str(x.get('url'))): err(f, f'링크는 이름과 https 주소: {x!r:.80}')
 
 
+EFFORT = ('low', 'medium', 'high', 'xhigh', 'max')
+
+
+def spoken(X):
+    """만든 이의 말이 있는 연주와 칸 수. 한국어와 영어가 같아야 한다"""
+    L = X.get('made') if isinstance(X, dict) else None; return [(str(m.get('performance')), len(m['rows']) if isinstance(m.get('rows'), list) else 0) for m in L if isinstance(m, dict)] if isinstance(L, list) else []
+
+
+def told(f, lang, L, P, err):
+    """만든 이의 말: 연주를 만든 에이전트가 스스로 적은 글. 그 연주에는 만든 모델도 적혀 있어야 한다"""
+    if not isinstance(L, list) or not L or not all(isinstance(m, dict) and isinstance(m.get('performance'), str) for m in L): err(f, 'made 는 비어 있지 않은 목록이고, 칸마다 연주(performance)의 id 를 적는다'); return
+    if len({m.get('performance') for m in L}) != len(L): err(f, 'made 에 같은 연주가 두 번 있음')
+    for m in L:
+        p = P.get(m.get('performance')) or {}; R = m.get('rows'); prose(f, m, ('hello',), err)
+        if p.get('kind') != 'agent': err(f, f'made 는 에이전트가 만든 연주를 가리킨다: {m.get("performance")!r}'); continue
+        if not isinstance(p.get('made'), dict) or not p['made'].get('model'): err(f, f'만든 이의 말이 있는데 목차에 만든 모델(made.model)이 없음: {p.get("id")}')
+        if not isinstance(R, list) or not R or not all(isinstance(x, dict) and all(isinstance(x.get(k), str) and x[k].strip() for k in ('title', 'text')) for x in R): err(f, 'made 의 rows 는 title 과 text 의 목록'); continue
+        if len(R) > 8: err(f, f'made 의 rows 는 여덟 칸까지(곡 파일을 열 때 앱이 그만큼만 보인다): {len(R)}칸')
+        if lang == 'en' and re.search('[가-힣]', json.dumps(m, ensure_ascii=False)): err(f, f'영어 글에 한글이 있음: {p.get("id")}')
+
+
+def model(p, err):
+    """목차의 performances[].made: 만든 모델의 이름과 추론 수준"""
+    if 'made' not in p: return
+    x = p['made']; w = f'공연 {p.get("id")}'
+    if not isinstance(x, dict) or set(x) - {'model', 'effort'} or not isinstance(x.get('model'), str) or not 0 < len(x['model'].strip()) <= 60: err(w, f'made 는 model(60자까지)과 effort 만: {x!r:.80}'); return
+    if p.get('kind') != 'agent': err(w, 'made 는 에이전트가 만든 연주에만')
+    if 'effort' in x and x['effort'] not in EFFORT: err(w, f'made.effort 는 {EFFORT} 가운데 하나: {x["effort"]!r}')
+
+
 def about(f, X, M, J, err):
     """곡 이야기(orchestra-about/0). 들을 곳은 해설의 자리를 가리키기만 한다"""
     lang = ABOUT.fullmatch(f).group(1); P = {p.get('id'): p for p in M.get('performances') or []}
@@ -333,6 +380,8 @@ def about(f, X, M, J, err):
         for x in L.get('at') or [{}]:
             if (x.get('at'), x.get('atSec')) not in spots: err(f, f'그 자리에 해설이 없음: {x.get("at", x.get("atSec"))!r}')
             if not x.get('say'): err(f, 'listen 의 say 가 비었음')
+    if 'made' in X: told(f, lang, X['made'], P, err)
+    if lang == 'ko' and 'about.en.json' in (M.get('about') or []) and spoken(X) != spoken(J.get('about.en.json')): err(f, f'만든 이의 말(made)의 연주와 칸 수가 영어 글과 다름: {spoken(X)} / {spoken(J.get("about.en.json"))}')
     for x in X.get('near') or []:
         if not isinstance(x, dict) or not ID.fullmatch(str(x.get('id'))) or x.get('id') == M.get('id') or type(x.get('year')) is not int: err(f, f'near 는 다른 곡의 id 와 year: {x!r:.60}')
     can = P.get(q) or {}

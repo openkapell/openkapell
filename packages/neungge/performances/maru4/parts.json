@@ -1,0 +1,34 @@
+{
+ "format": "orchestra-parts/0",
+ "score": "neungge@1",
+ "parts": [
+  {
+   "id": "Taepyeongso",
+   "app": "taepyeongso"
+  },
+  {
+   "id": "Janggu",
+   "app": "janggu"
+  },
+  {
+   "id": "Buk",
+   "app": "buk"
+  },
+  {
+   "id": "Rhythm Guitar",
+   "app": "rhythm_guitar"
+  },
+  {
+   "id": "Lead Guitar",
+   "app": "lead_guitar"
+  },
+  {
+   "id": "Electric Bass",
+   "app": "bass_guitar"
+  },
+  {
+   "id": "Drum Kit",
+   "app": "drum_kit"
+  }
+ ]
+}

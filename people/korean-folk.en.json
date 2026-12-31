@@ -1,0 +1,63 @@
+{
+ "format": "orchestra-person/0",
+ "lang": "en",
+ "id": "korean-folk",
+ "name": {
+  "ko": "전해 오는 우리 가락",
+  "short": "Traditional",
+  "en": "Korean Traditional"
+ },
+ "from": "Korea",
+ "lead": "Not the work of one person, but tunes that many people sang, played and polished.",
+ "who": "Folk songs and farmers’ band tunes usually carry no composer’s name. They passed from mouth to mouth, changing a little with each region and each singer, so there is never just one right version. In this app you can hear real performances recorded by the National Gugak Center, together with a newly written band and string orchestra.",
+ "path": [
+  {
+   "year": 1493,
+   "text": "The royal music book Akhak gwebeom records instruments and music in words and pictures"
+  },
+  {
+   "year": 1934,
+   "text": "Jindo Arirang first appears on a gramophone record"
+  },
+  {
+   "year": 2012,
+   "text": "Arirang joins UNESCO’s list of intangible cultural heritage"
+  },
+  {
+   "year": 2014,
+   "text": "Farmers’ band music joins UNESCO’s list of intangible cultural heritage"
+  }
+ ],
+ "next": [
+  {
+   "name": "Miryang Arirang",
+   "orig": "Miryang Arirang",
+   "note": "A song that left its mark on the refrain of Jindo Arirang"
+  },
+  {
+   "name": "Nongbuga",
+   "orig": "Nongbuga",
+   "note": "The field song that slips into the middle of Jindo Arirang"
+  }
+ ],
+ "links": [
+  {
+   "name": "Gugak Dictionary: Jindo Arirang (in Korean)",
+   "url": "https://www.gugak.go.kr/ency/topic/view/872"
+  },
+  {
+   "name": "Gugak Dictionary: Taepyeongso (in Korean)",
+   "url": "https://www.gugak.go.kr/ency/topic/view/112"
+  },
+  {
+   "name": "Encyclopedia of Korean Culture: Akhak gwebeom (in Korean)",
+   "url": "https://encykorea.aks.ac.kr/Article/E0034481"
+  },
+  {
+   "name": "Newsis, 27 November 2014 (in Korean)",
+   "url": "https://www.newsis.com/view/NISX20141127_0013323091"
+  }
+ ],
+ "search": "Korean traditional",
+ "noFace": "This is not the work of one person, so there is no portrait"
+}

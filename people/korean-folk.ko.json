@@ -1,0 +1,63 @@
+{
+ "format": "orchestra-person/0",
+ "lang": "ko",
+ "id": "korean-folk",
+ "name": {
+  "ko": "전해 오는 우리 가락",
+  "short": "우리 가락",
+  "en": "Korean Traditional"
+ },
+ "from": "한국",
+ "lead": "한 사람의 작품이 아니라 여러 사람이 부르고 불며 다듬어 온 가락입니다.",
+ "who": "민요와 농악 가락에는 대개 작곡가의 이름이 없습니다. 고장에 따라, 부르는 사람에 따라 조금씩 달라지며 입에서 입으로 이어졌습니다. 그래서 같은 노래에도 정답이 하나가 아닙니다. 이 앱에서는 국립국악원이 녹음한 실제 연주를 그대로 듣고, 그 곁에 새로 쓴 밴드와 현악 합주를 함께 들을 수 있습니다.",
+ "path": [
+  {
+   "year": 1493,
+   "text": "나라의 음악 책 《악학궤범》이 나와 악기와 음악을 글과 그림으로 남김"
+  },
+  {
+   "year": 1934,
+   "text": "진도아리랑이 유성기 음반에 처음 모습을 보임"
+  },
+  {
+   "year": 2012,
+   "text": "아리랑이 유네스코 인류무형유산에 오름"
+  },
+  {
+   "year": 2014,
+   "text": "농악이 유네스코 인류무형유산에 오름"
+  }
+ ],
+ "next": [
+  {
+   "name": "밀양아리랑",
+   "orig": "Miryang Arirang",
+   "note": "진도아리랑의 받는소리에 자취를 남긴 노래"
+  },
+  {
+   "name": "농부가",
+   "orig": "Nongbuga",
+   "note": "〈진도아리랑〉 가운데에 끼어드는 들일 노래"
+  }
+ ],
+ "links": [
+  {
+   "name": "국악사전 〈진도아리랑〉",
+   "url": "https://www.gugak.go.kr/ency/topic/view/872"
+  },
+  {
+   "name": "국악사전 〈태평소〉",
+   "url": "https://www.gugak.go.kr/ency/topic/view/112"
+  },
+  {
+   "name": "한국민족문화대백과 〈악학궤범〉",
+   "url": "https://encykorea.aks.ac.kr/Article/E0034481"
+  },
+  {
+   "name": "뉴시스 2014년 11월 27일",
+   "url": "https://www.newsis.com/view/NISX20141127_0013323091"
+  }
+ ],
+ "search": "Korean traditional",
+ "noFace": "한 사람의 작품이 아니라 초상이 없습니다"
+}

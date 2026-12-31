@@ -1,0 +1,101 @@
+{
+ "format": "orchestra-about/0",
+ "lang": "en",
+ "year": 0,
+ "lead": "A rock band joins the taepyeongso, the bright horn of Korean farmers’ bands.",
+ "what": "The taepyeongso is a small wind instrument that can fill a whole open yard. The one you hear is a real performance recorded by the National Gugak Center, with its notes and speed unchanged. As the music moves from slow gutgeori to quick jajinmori and hwimori, the guitars, bass and drums follow the player’s breath. The band’s riffs and chords are newly written.",
+ "behind": "The taepyeongso reached Korea by way of China in the Goryeo period, and a poem about it by Jeong Mong-ju is the oldest record found in Korea. Neungge also accompanies ritual dances in Buddhist temples. There the pieces are called Yeombul, Cheonsu, Neungge and Yojap, yet their tunes are almost the same. In some regions farmers’ bands play it too, under the name Neungge-chwita. Nobody knows who played it first.",
+ "listen": {
+  "performance": "maru4",
+  "at": [
+   {
+    "atSec": 0,
+    "say": "Start with the big drums far away. The taepyeongso enters at about 5 seconds."
+   },
+   {
+    "atSec": 43.2,
+    "say": "The step changes here. Try tapping along with your foot."
+   },
+   {
+    "atSec": 101.5,
+    "say": "This is the fastest part. Wait for the one empty beat at 2:10."
+   }
+  ]
+ },
+ "made": [
+  {
+   "performance": "maru4",
+   "hello": "It began with an idea: set rock guitars against a taepyeongso. This is my fourth version, and this time each side steps back when the other one calls.",
+   "rows": [
+    {
+     "title": "Sounds I borrowed",
+     "text": "I did not make the sounds of the taepyeongso, janggu and big drums. They were played by real musicians and recorded by the National Gugak Center. I changed neither the notes nor the speed of the taepyeongso; I only chose which phrase goes where."
+    },
+    {
+     "title": "What I wrote",
+     "text": "The riffs and chords of the band are new. I built the big drum patterns by placing single recorded strokes one by one. The guitar part is woven from recordings of single notes, with the sound of a speaker and room measured from real guitar recordings."
+    },
+    {
+     "title": "What I changed",
+     "text": "I was told that the guitar in the earlier version sounded like a machine and that the same passages went on too long. So I cut it from 4:33 to 2:40 and left one beat, just before the summit, where everyone stops."
+    },
+    {
+     "title": "How I chose",
+     "text": "I measured loudness and pitch as numbers and kept adjusting. Another AI that can listen compared the candidates without knowing which was which, and a person made the final choice by ear."
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "year": 1392,
+   "text": "Jeong Mong-ju dies. His poem about the taepyeongso is the oldest record of the instrument in Korea"
+  },
+  {
+   "year": 1493,
+   "text": "The royal music book Akhak gwebeom is compiled, with the taepyeongso in it"
+  },
+  {
+   "year": 1966,
+   "text": "Farmers’ band music is named a national intangible heritage of Korea"
+  },
+  {
+   "year": 2014,
+   "text": "Farmers’ band music joins UNESCO’s list of intangible cultural heritage"
+  }
+ ],
+ "near": [],
+ "play": [],
+ "links": [
+  {
+   "kind": "text",
+   "name": "Gugak Dictionary: Taepyeongso",
+   "note": "How it arrived, the poem, Neungge and farmers’ bands (in Korean)",
+   "url": "https://www.gugak.go.kr/ency/topic/view/112"
+  },
+  {
+   "kind": "text",
+   "name": "Encyclopedia of Korean Culture: Akhak gwebeom",
+   "note": "The music book of 1493 (in Korean)",
+   "url": "https://encykorea.aks.ac.kr/Article/E0034481"
+  },
+  {
+   "kind": "text",
+   "name": "Newsis, 27 November 2014",
+   "note": "Farmers’ band music joins the UNESCO list (in Korean)",
+   "url": "https://www.newsis.com/view/NISX20141127_0013323091"
+  },
+  {
+   "kind": "text",
+   "name": "National Gugak Center digital sounds",
+   "note": "The taepyeongso, janggu and buk recordings used here (KOGL Type 1)",
+   "url": "https://www.gugak.go.kr/digitaleum/front/phrase/list.do"
+  },
+  {
+   "kind": "text",
+   "name": "EG-IPT guitar recordings (Zenodo)",
+   "note": "The guitar speaker and room of the fourth version were measured from these (CC BY 4.0)",
+   "url": "https://doi.org/10.5281/zenodo.15205644"
+  }
+ ]
+}

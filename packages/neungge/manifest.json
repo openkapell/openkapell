@@ -1,0 +1,159 @@
+{
+ "format": "orchestra-package/0",
+ "id": "neungge",
+ "title": {
+  "ko": "능게",
+  "en": "Neungge"
+ },
+ "short": {
+  "ko": "능게",
+  "en": "Neungge"
+ },
+ "composer": {
+  "id": "korean-folk",
+  "ko": "전해 오는 우리 가락",
+  "en": "Korean Traditional"
+ },
+ "season": {
+  "path": [
+   "여름"
+  ],
+  "why": "한낮의 마당에서 나팔이 울리고 장단이 점점 빨라져 끝까지 식지 않는다",
+  "by": "maru"
+ },
+ "cover": {
+  "file": "cover.webp",
+  "name": "neungge-maru",
+  "bg": "#17100f",
+  "draw": {
+   "glow": "#7c2417",
+   "c": {
+    "solo": "#ffd05a",
+    "s": "#c8503c",
+    "w": "#c8503c",
+    "b": "#c8503c",
+    "p": "#cdb79a"
+   },
+   "own": {
+    "taepyeongso": "#ffd05a",
+    "lead_guitar": "#ff7a4d",
+    "rhythm_guitar": "#b23a34",
+    "bass_guitar": "#8a4a6b",
+    "janggu": "#f0dcc0",
+    "buk": "#e09a6a",
+    "drum_kit": "#8f7f74"
+   },
+   "band": {
+    "taepyeongso": [
+     0.345,
+     0.46
+    ]
+   },
+   "r": [
+    0.09,
+    0.32
+   ],
+   "w": 2.6,
+   "a": 0.82,
+   "fat": {
+    "taepyeongso": 1.15
+   }
+  },
+  "rights": "cover"
+ },
+ "score": {
+  "id": "neungge@1",
+  "grid": null,
+  "rights": "score"
+ },
+ "about": [
+  "about.en.json",
+  "about.ko.json"
+ ],
+ "appMain": "maru4",
+ "performances": [
+  {
+   "id": "maru4",
+   "kind": "agent",
+   "title": {
+    "ko": "마루 넷째 판",
+    "en": "Maru, fourth version"
+   },
+   "note": {
+    "ko": "태평소, 한국의 큰 북, 록 밴드 · 한 장단씩 부르고 받기",
+    "en": "Taepyeongso, big Korean drums and rock band · Call and answer"
+   },
+   "by": "maru",
+   "made": {
+    "model": "Claude Opus 5.6",
+    "effort": "xhigh"
+   },
+   "legacyId": "neungge-4-maru.mid",
+   "credit": {
+    "ko": "소리: 태평소, 장구, 큰 북(진고, 건고, 교방고, 좌고, 용고)은 국립국악원의 연주 녹음 (공공누리 제1유형), 기타는 METAL-GTX (Unreal Instruments), 기타 앰프는 Tim R JCM2000 (Neural Amp Modeler, GPL-3.0), 기타 스피커와 방의 울림은 EG-IPT 녹음에서 재어 씀 (Fiorini, Brochec, Borg, Pasini, CC BY 4.0), 베이스와 드럼은 MuseSounds · 가락: 전해 오는 능게 (저작권 없음) · 밴드 편곡과 큰 북 장단: 새로 씀",
+    "en": "Sound: taepyeongso, janggu and the big drums (jingo, geongo, gyobanggo, jwago, yonggo) recorded by the National Gugak Center (KOGL Type 1); guitars by METAL-GTX (Unreal Instruments); guitar amp Tim R JCM2000 (Neural Amp Modeler, GPL-3.0); guitar speaker and room measured from the EG-IPT recordings (Fiorini, Brochec, Borg, Pasini, CC BY 4.0); bass and drums by MuseSounds · Tune: traditional Neungge (public domain) · Band arrangement and drum patterns: newly written"
+   },
+   "audio": {
+    "main": {
+     "file": "audio/main.mp3",
+     "rights": "mix-listen",
+     "rev": "85ea0e30"
+    },
+    "small": {
+     "file": "audio/small.m4a",
+     "rights": "mix-listen",
+     "rev": "392e2929"
+    }
+   },
+   "seconds": 160.84,
+   "files": [
+    "parts.json",
+    "score.mid",
+    "story.en.json",
+    "story.ko.json"
+   ]
+  }
+ ],
+ "rights": {
+  "score": {
+   "status": "open",
+   "credit": "Roomphony",
+   "source": "룸포니가 만듦",
+   "checkedAt": "2026-12-29",
+   "license": "CC-BY-4.0",
+   "note": "가락은 저작권이 없는 전통 가락. 태평소의 음은 녹음에서 재어 적었고, 밴드 편곡은 룸포니가 새로 씀"
+  },
+  "tables": {
+   "status": "open",
+   "credit": "Roomphony",
+   "source": "룸포니가 만듦",
+   "checkedAt": "2026-12-29",
+   "license": "CC0-1.0",
+   "note": "우리가 만든 목차와 표"
+  },
+  "story": {
+   "status": "open",
+   "credit": "Roomphony",
+   "source": "룸포니가 만듦",
+   "checkedAt": "2026-12-29",
+   "license": "CC-BY-4.0",
+   "note": "앱 해설과 곡 이야기"
+  },
+  "cover": {
+   "status": "open",
+   "credit": "Roomphony",
+   "source": "룸포니가 만듦",
+   "checkedAt": "2026-12-29",
+   "license": "CC-BY-4.0",
+   "note": "악보의 음표로 그린 표지"
+  },
+  "mix-listen": {
+   "status": "listen",
+   "license": "KOGL-1, CC-BY-4.0, listen-only",
+   "credit": "국립국악원(악구: 태평소, 장구) · 국립국악원(낱음: 큰 북) · EG-IPT (Fiorini, Brochec, Borg, Pasini) · METAL-GTX (Unreal Instruments) · Tim R JCM2000 (Neural Amp Modeler) · MuseSounds (Muse Group)",
+   "source": "https://sounds.musescore.org/",
+   "checkedAt": "2026-12-31",
+   "note": "완성된 연주를 듣기만 할 수 있습니다. 악기별 소리는 싣지 않습니다. 태평소는 녹음한 대로 쓰고, 장구는 빠르기를 맞추고, 큰 북은 낱소리를 새 장단으로 놓음. 기타 스피커와 방의 울림은 EG-IPT 녹음에서 재어 씀"
+  }
+ }
+}

@@ -3,6 +3,7 @@
 "grieg-mountain-king-blaze-maru":{"at":1798096820,"c":0.1771,"w":{"bass_drum":0.341,"bassoon":0.262,"cello":0.312,"clarinet":0.226,"contrabass":0.296,"cymbals":0.218,"flute":0.347,"horn":0.661,"oboe":0.233,"piccolo":0.223,"timpani":0.381,"trombone":0.708,"trumpet":0.306,"tuba":0.5,"viola":0.365,"violin1":0.535,"violin2":0.452},"r":0},
 "grieg-mountain-king-maru":{"at":1797941495,"c":0.1689,"w":{"bass_drum":0.272,"bassoon":0.32,"cello":0.344,"clarinet":0.45,"contrabass":0.313,"cymbals":0.359,"flute":0.669,"horn":0.693,"oboe":0.476,"piccolo":0.475,"timpani":0.57,"trombone":0.615,"trumpet":0.492,"tuba":0.375,"viola":0.466,"violin1":0.704,"violin2":0.568},"r":0},
 "grieg-mountain-king-metal-maru":{"at":1798089944,"c":0.1685,"w":{"bass_guitar":0.352,"drum_kit":1.054,"horn":0.379,"lead_guitar":0.815,"muted_guitar":0.241,"rhythm_guitar":0.67,"rock_organ":0.387,"trombone":0.336,"trumpet":0.247,"tuba":0.214},"r":0},
+"neungge-4-maru":{"at":1798675454,"c":1e-9,"w":{"buk":0.494,"janggu":0.254,"taepyeongso":1.191},"r":0},
 "pachelbel-canon-maru":{"at":1797941496,"c":0.1689,"w":{"cello":0.522,"contrabass":0.359,"harpsichord":0.204,"strings_ens":0.77,"violin1":0.929,"violin2":0.802},"r":0.01},
 "suppe-poet-and-peasant-maru":{"at":1797925167,"c":0.1689,"w":{"bass_drum":0.743,"bassoon":0.213,"cello":0.34,"clarinet":0.425,"contrabass":0.267,"cymbals":0.564,"flute":0.553,"harp":0.153,"horn":0.43,"oboe":0.459,"piccolo":0.431,"solo_cello":0.549,"timpani":0.384,"trombone":0.327,"trumpet":0.411,"tuba":0.305,"viola":0.292,"violin1":0.811,"violin2":0.639},"r":0}
 }
